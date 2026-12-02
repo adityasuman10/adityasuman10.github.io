@@ -644,13 +644,7 @@ a.fa.fa-angle-down:hover{
             <a href="www.linkedin.com/in/aditya-suman-716934360" target="_blank" class="social-link"><i class="fab fa-linkedin"></i></a>
             <a href="https://github.com/adityasuman10" target="_blank" class="social-link"><i class="fab fa-github"></i></a>
             <a href="https://adityasuman1018@gmail.com" target = "_blank "class="social-link"><i class="fas fa-envelope"></i></a>
-            <a href="https://leetcode.com/u/1Traveller/" target = "_blank "class="social-link"><i class="fa-solid fa-file-code"></i></a>
-            
-            
-
-
-          
-          
+            <a href="https://leetcode.com/u/1Traveller/" target = "_blank "class="social-link"><i class="fa-solid fa-file-code"></i></a>  
             <a href="#"><i class=""></i></a>
                 
           
@@ -667,27 +661,49 @@ a.fa.fa-angle-down:hover{
 
 
 <div id="about">
-  <div class="container">
-      <div class="section-title center ">
-
-          <h1>About Me</h1>
-          <div class="line">
-          </div>
-      </div>
-      <p style="text-align: justify;">
-I am a passionate and driven individual with a deep interest in computer science, machine learning, artificial intelligence, and quantum computing. My curiosity fuels my desire to explore the cutting-edge advancements in these fields, pushing me to continually learn, innovate, and expand my understanding of complex systems. I am fascinated by the potential of intelligent algorithms and quantum technologies to revolutionize industries, solve intricate problems, and redefine the way we interact with the digital world. My goal is to leverage my skills, creativity, and technical expertise to develop groundbreaking solutions that contribute to the evolution of computing. Whether it's designing efficient machine learning models, optimizing quantum algorithms, or exploring novel AI architectures, I am committed to pushing the boundaries of technology and shaping a future driven by intelligent and powerful computational systems.
-</p>
-
-
-          </div>
-      </div>
-
-
-
-
-
-<section id="pccounter" class="container my-5">
   <style>
+    #about .container {
+      width: 100%;
+      max-width: 1150px;
+      margin-left: auto;
+      margin-right: auto;
+      box-sizing: border-box;
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+  </style>
+
+  <div class="container">
+    <div class="section-title center">
+
+      <h1>About Me</h1>
+      <div class="line"></div>
+
+    </div>
+
+    <p style="text-align: justify;">
+      I am a passionate and driven individual with a deep interest in computer science, machine learning, artificial intelligence, and quantum computing. My curiosity fuels my desire to explore the cutting-edge advancements in these fields, pushing me to continually learn, innovate, and expand my understanding of complex systems. I am fascinated by the potential of intelligent algorithms and quantum technologies to revolutionize industries, solve intricate problems, and redefine the way we interact with the digital world. My goal is to leverage my skills, creativity, and technical expertise to develop groundbreaking solutions that contribute to the evolution of computing. Whether it's designing efficient machine learning models, optimizing quantum algorithms, or exploring novel AI architectures, I am committed to pushing the boundaries of technology and shaping a future driven by intelligent and powerful computational systems.
+    </p>
+
+  </div>
+</div>
+
+
+
+
+
+<section id="pccounter" class="my-5">
+  <style>
+    #pccounter {
+      width: 100%;
+      max-width: 1130px;
+      margin-left: auto;
+      margin-right: auto;
+      box-sizing: border-box;
+      padding-left: 15px;
+      padding-right: 15px;
+    }
+
     .ascii-art {
       white-space: pre;
       font-size: 10px;
@@ -700,8 +716,10 @@ I am a passionate and driven individual with a deep interest in computer science
       text-align: center;
       display: block;
       margin: 0 auto;
-
-    
+      width: 100%;
+      max-width: 100%;
+      box-sizing: border-box;
+      overflow-x: auto;
     }
 
     .quantum-digit {
@@ -710,24 +728,23 @@ I am a passionate and driven individual with a deep interest in computer science
     }
   </style>
 
-
-  <pre id="art" class="ascii-art center" ></pre>
+  <pre id="art" class="ascii-art center"></pre>
 
   <script>
-const quantumFluxColors = {
-'0': '#110E3B',  
-  '1': '#2C0756',  
-  '2': '#4B0082',  
-  '3': '#800080',  
-  '4': '#9400D3',  
-  '5': '#BA55D3', 
-  '6': '#9932CC',  
-  '7': '#8A2BE2', 
-  '8': '#DA70D6',  
-  '9': '#E6E6FA'  
-};
+    const quantumFluxColors = {
+      '0': '#110E3B',
+      '1': '#2C0756',
+      '2': '#4B0082',
+      '3': '#800080',
+      '4': '#9400D3',
+      '5': '#BA55D3',
+      '6': '#9932CC',
+      '7': '#8A2BE2',
+      '8': '#DA70D6',
+      '9': '#E6E6FA'
+    };
 
-      const asciiArt = `
+    const asciiArt = `
 _____________________________    ____________________________    ____________________________    ____________________________    ____________________________
 /                             \\  /                            \\  /                            \\  /                            \\  /                            \\
 |    _______________________    ||    ______________________    ||    ______________________    ||    ______________________    ||    ______________________    |
@@ -743,44 +760,44 @@ _____________________________    ____________________________    _______________
 \\______________________________/\\______________________________/\\______________________________/\\______________________________/\\______________________________/
 !_________________________!       !________________________!    !________________________!       !________________________!      !________________________!
 
-            
+
                               `;
 
-      function generateQuantumValue() {
-          return Math.floor(Math.random() * 10).toString();
-      }
+    function generateQuantumValue() {
+      return Math.floor(Math.random() * 10).toString();
+    }
 
-      function createQuantumTrain() {
-          const lines = asciiArt.split('\n');
-          let html = '';
-          
-          lines.forEach(line => {
-              let newLine = line.replace(/[01]/g, '<span class="quantum-digit">$&</span>');
-              html += newLine + '\n';
-          });
-          
-          document.getElementById('art').innerHTML = html;
+    function createQuantumTrain() {
+      const lines = asciiArt.split('\n');
+      let html = '';
 
-          const digits = document.querySelectorAll('.quantum-digit');
-          digits.forEach(digit => {
-              const newValue = generateQuantumValue();
-              digit.textContent = newValue;
-              digit.style.color = quantumFluxColors[newValue];
-              quantumFluctuation(digit);
-          });
-      }
+      lines.forEach(line => {
+        let newLine = line.replace(/[01]/g, '<span class="quantum-digit">$&</span>');
+        html += newLine + '\n';
+      });
 
-      function quantumFluctuation(element) {
-          const delay = Math.random() * 600 + 200;
-          setTimeout(() => {
-              const newValue = generateQuantumValue();
-              element.textContent = newValue;
-              element.style.color = quantumFluxColors[newValue];
-              quantumFluctuation(element);
-          }, delay);
-      }
+      document.getElementById('art').innerHTML = html;
 
-      createQuantumTrain();
+      const digits = document.querySelectorAll('.quantum-digit');
+      digits.forEach(digit => {
+        const newValue = generateQuantumValue();
+        digit.textContent = newValue;
+        digit.style.color = quantumFluxColors[newValue];
+        quantumFluctuation(digit);
+      });
+    }
+
+    function quantumFluctuation(element) {
+      const delay = Math.random() * 600 + 200;
+      setTimeout(() => {
+        const newValue = generateQuantumValue();
+        element.textContent = newValue;
+        element.style.color = quantumFluxColors[newValue];
+        quantumFluctuation(element);
+      }, delay);
+    }
+
+    createQuantumTrain();
   </script>
 </section>
 
@@ -793,7 +810,7 @@ _____________________________    ____________________________    _______________
 
 <style>
 #codingprofiles{
-    max-width:1150px;
+    max-width:1110px;
     margin:0 auto 40px auto;
     padding:0;
 }
@@ -893,7 +910,7 @@ _____________________________    ____________________________    _______________
       font-family: Montserrat, "Helvetica Neue", Helvetica, Arial, sans-serif;
       padding: 40px 20px;
       margin: 0 auto;
-      max-width: 1200px;
+      max-width: 1150px;
       text-align: left;
     }
 
@@ -1007,6 +1024,8 @@ _____________________________    ____________________________    _______________
 </section>
 
 
+
+
 <section id="research" class="container my-5">
 
 <style>
@@ -1094,14 +1113,247 @@ _____________________________    ____________________________    _______________
 }
 </style>
 
+
+
+<section id="research" class="container my-5">
+
+<style>
+#research{
+    max-width:1200px;
+    margin:auto;
+}
+
+#research h1{
+    margin-bottom:18px;
+}
+
+/* Paper List */
+#research .paper-list{
+    border:1px solid #ffffff;
+}
+
+/* Each Row */
+#research .paper-item{
+    display:grid;
+    grid-template-columns:260px 1fr 140px;
+    align-items:center;
+    gap:18px;
+
+    padding:12px 18px;
+    border-bottom:1px solid #ffffff;
+}
+
+#research .paper-item:last-child{
+    border-bottom:none;
+}
+
+/* Title */
+#research .paper-item strong{
+    color:#ffffff;
+    font-size:12px;
+    font-weight:600;
+}
+
+/* Description */
+#research .paper-item p{
+    margin:0;
+    color:#e6e6e6;
+    line-height:1.45;
+    font-size:12px;
+}
+
+#research .paper-item var{
+    color:#9d9d9d;
+    font-style:normal;
+}
+
+/* Links */
+#research .links{
+    display:flex;
+    justify-content:flex-end;
+}
+
+#research .links a{
+    display:inline-block;
+    color:rgb(202,61,61);
+    text-decoration:none;
+    font-size:12px;
+    font-weight:500;
+    transition:color .2s ease;
+}
+
+#research .links a:hover{
+    color:#ffffff;
+    text-decoration:underline;
+}
+
+/* Mobile */
+@media(max-width:900px){
+
+    #research .paper-item{
+        grid-template-columns:1fr;
+        gap:8px;
+    }
+
+    #research .links{
+        justify-content:flex-start;
+    }
+
+}
+
+/* =========================================================
+   Architecture animation (started by the script at the bottom)
+   Loop = 13s: eight 1.5-second hops left to right, then a 1-second
+   rest before it starts again. Each skip-connection pulse starts and
+   ends together with the main pulse across the same span, and every
+   block / node lights up as the main pulse reaches it.
+   ========================================================= */
+
+/* sits between paper 1 and paper 2, inside the same bordered list */
+#research .arch{
+    padding:14px 18px 16px;
+    border-bottom:1px solid #ffffff;
+}
+
+#research .arch strong{
+    display:block;
+    margin-bottom:10px;
+    color:#ffffff;
+    font-size:12px;
+    font-weight:600;
+}
+
+/* small screens: let the diagram scroll sideways instead of shrinking to nothing */
+#research .arch-scroll{
+    overflow-x:auto;
+}
+
+#research .arch-svg{
+    --hot:#ff6a6a;
+
+    display:block;
+    width:100%;
+    min-width:760px;
+    height:auto;
+}
+
+#research .arch-svg text{
+    fill:#ffffff;
+    font-family:inherit;
+    font-size:12px;
+    font-weight:600;
+}
+#research .arch-svg text.hd{ font-weight:700; }
+#research .arch-svg text.dark{
+    fill:#111111;
+    font-size:11px;
+    font-weight:700;
+}
+
+/* block colour themes */
+#research .arch-svg .t-grey{ --f1:#f4f4f4; --f2:#dcdcdc; --f3:#bdbdbd; --s:#8a8a8a; }
+#research .arch-svg .t-mb  { --f1:#d9d6ec; --f2:#b9b3d8; --f3:#e8cde9; --s:#5e548e; }
+#research .arch-svg .t-att { --f1:#d6ead2; --f2:#b9d7b2; --f3:#9fc596; --s:#6aa35f; }
+#research .arch-svg .t-ffn { --f1:#cfe6f3; --f2:#a9d1e6; --f3:#86bcd8; --s:#3f8fb5; }
+#research .arch-svg .t-ln  { --f1:#f9dfc4; --f2:#f4c892; --f3:#eeb06a; --s:#e0a000; }
+#research .arch-svg .t-gap { --f1:#f6cfcb; --f2:#eeaaa4; --f3:#e48b84; --s:#d9534f; }
+#research .arch-svg .t-white{ --f1:#ffffff; --s:#ffffff; }
+
+#research .arch-svg .blk{ --w:1.2; }
+#research .arch-svg .node{ --s:#d9d9d9; --w:1.4; }
+
+#research .arch-svg .fc{ fill:var(--f1); }
+#research .arch-svg .tp{ fill:var(--f2); }
+#research .arch-svg .rt{ fill:var(--f3); }
+#research .arch-svg .fc,
+#research .arch-svg .tp,
+#research .arch-svg .rt{
+    stroke:var(--s);
+    stroke-width:var(--w);
+    stroke-linejoin:round;
+}
+
+#research .arch-svg .node circle,
+#research .arch-svg .node path{
+    fill:none;
+    stroke:var(--s);
+    stroke-width:var(--w);
+}
+
+/* static connector lines */
+#research .arch-svg .base path{
+    fill:none;
+    stroke:#d9d9d9;
+    stroke-width:1.4;
+    stroke-linejoin:round;
+}
+
+/* travelling red pulse on top of the connectors: slightly transparent, no hard outline.
+   Hidden until the script below starts it. */
+#research .arch-svg .flow{
+    fill:none;
+    stroke:var(--hot);
+    stroke-width:3;
+    stroke-linecap:round;
+    stroke-dasharray:20 1500;
+    stroke-dashoffset:20;
+    opacity:0;
+}
+
+/* blocks and nodes: the highlight is just a class the script switches on and off,
+   eased by a transition (quick fade in, slower fade out) */
+#research .arch-svg .blk .fc,
+#research .arch-svg .blk .tp,
+#research .arch-svg .blk .rt,
+#research .arch-svg .node circle,
+#research .arch-svg .node path{
+    transition:stroke .9s ease, stroke-width .9s ease;
+}
+
+#research .arch-svg .blk.on .fc,
+#research .arch-svg .blk.on .tp,
+#research .arch-svg .blk.on .rt,
+#research .arch-svg .node.on circle,
+#research .arch-svg .node.on path{
+    stroke:var(--hot);
+    stroke-width:2.4;
+    transition-duration:.25s;
+}
+
+/* legend */
+#research .arch-legend{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px 22px;
+    margin:12px 0 0;
+    padding:0;
+    list-style:none;
+    color:#e6e6e6;
+    font-size:12px;
+}
+#research .arch-legend li{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+#research .arch-legend i{
+    display:inline-block;
+    width:14px;
+    height:14px;
+    background:var(--f);
+    border:1.5px solid var(--s);
+}
+</style>
+
 <h1>Research Papers</h1>
 
 <div class="paper-list">
 
+    <!-- Paper 1 -->
     <div class="paper-item">
 
         <strong>
-            Less is More: Design of Hybrid Convolutional-Attention Networks
+            1. Less is More: Design of Hybrid Convolutional-Attention Networks
         </strong>
 
         <p>
@@ -1115,10 +1367,595 @@ _____________________________    ____________________________    _______________
 
     </div>
 
+    <!-- ================= Architecture animation ================= -->
+    <div class="arch">
+
+        <strong>Network Architecture</strong>
+
+        <div class="arch-scroll">
+        <svg class="arch-svg" viewBox="0 0 1050 316" role="img"
+             aria-label="Hybrid network: stem, two MBConv stages with ECA, two transformer stages, layer normalization, global average pooling and class prediction, with residual skip connections.">
+            <title>Hybrid convolutional-attention network architecture</title>
+
+            <defs>
+                <marker id="arch-arrow" viewBox="0 0 10 10" refX="9" refY="5"
+                        markerWidth="5" markerHeight="5" orient="auto">
+                    <path d="M0 0L10 5L0 10z" fill="#d9d9d9"/>
+                </marker>
+
+                <!-- Pulse visibility: hidden behind every block, shown again only where
+                     a line is really drawn over a block (inner connectors, skip lines). -->
+                <clipPath id="arch-pclip">
+                    <path clip-rule="evenodd" d="M0 0H1050V316H0Z
+                        M130 92L146 75L172 75L172 280L156 297L130 297Z
+                        M240 95L254 75L298 75L298 277L284 297L240 297Z
+                        M360 95L374 75L418 75L418 277L404 297L360 297Z
+                        M490 140L508 122L620 122L620 232L602 250L490 250Z
+                        M680 140L698 122L810 122L810 232L792 250L680 250Z
+                        M874 141H931V241H874Z"/>
+                    <rect x="490" y="189" width="24" height="12"/>
+                    <rect x="544" y="189" width="24" height="12"/>
+                    <rect x="598" y="189" width="30" height="12"/>
+                    <rect x="680" y="189" width="24" height="12"/>
+                    <rect x="734" y="189" width="24" height="12"/>
+                    <rect x="788" y="189" width="30" height="12"/>
+                    <rect x="550" y="118" width="12" height="136"/>
+                    <rect x="740" y="118" width="12" height="136"/>
+                </clipPath>
+            </defs>
+
+            <!-- headings -->
+            <text class="hd" x="330" y="16" text-anchor="middle">MBConv block + ECA</text>
+            <text class="hd" x="650" y="16" text-anchor="middle">Transformer Block</text>
+            <text x="151" y="44" text-anchor="middle">Stem</text>
+            <text x="269" y="44" text-anchor="middle">Stage 1</text>
+            <text x="389" y="44" text-anchor="middle">Stage 2</text>
+            <text x="555" y="44" text-anchor="middle">Stage 3</text>
+            <text x="745" y="44" text-anchor="middle">Stage 4</text>
+
+            <!-- connectors that sit under the blocks -->
+            <g class="base" marker-end="url(#arch-arrow)">
+                <path d="M100 195H128"/>
+                <path d="M172 195H198"/>
+                <path d="M216 195H238"/>
+                <path d="M298 195H322"/>
+                <path d="M338 195H358"/>
+                <path d="M418 195H449"/>
+            </g>
+
+            <!-- input -->
+            <g class="blk t-white" style="--d:0s">
+                <rect class="fc" x="20" y="155" width="80" height="80"/>
+            </g>
+            <text class="dark" x="60" y="199" text-anchor="middle">H x W x 3</text>
+            <text x="60" y="256" text-anchor="middle">160 x 160 x 3</text>
+
+            <!-- stem -->
+            <g class="blk t-grey" style="--d:.6s">
+                <rect class="fc" x="130" y="92" width="26" height="205"/>
+                <polygon class="tp" points="130,92 146,75 172,75 156,92"/>
+                <polygon class="rt" points="156,92 172,75 172,280 156,297"/>
+            </g>
+
+            <!-- stage 1 (MBConv + ECA) -->
+            <g class="blk t-mb" style="--d:2.1s">
+                <rect class="fc" x="240" y="95" width="44" height="202"/>
+                <polygon class="tp" points="240,95 254,75 298,75 284,95"/>
+                <polygon class="rt" points="284,95 298,75 298,277 284,297"/>
+            </g>
+
+            <!-- stage 2 (MBConv + ECA) -->
+            <g class="blk t-mb" style="--d:3.45s">
+                <rect class="fc" x="360" y="95" width="44" height="202"/>
+                <polygon class="tp" points="360,95 374,75 418,75 404,95"/>
+                <polygon class="rt" points="404,95 418,75 418,277 404,297"/>
+            </g>
+
+            <!-- stage 3 block -->
+            <g class="blk t-grey" style="--d:5.1s">
+                <rect class="fc" x="490" y="140" width="112" height="110"/>
+                <polygon class="tp" points="490,140 508,122 620,122 602,140"/>
+                <polygon class="rt" points="602,140 620,122 620,232 602,250"/>
+            </g>
+
+            <!-- stage 4 block -->
+            <g class="blk t-grey" style="--d:8.1s">
+                <rect class="fc" x="680" y="140" width="112" height="110"/>
+                <polygon class="tp" points="680,140 698,122 810,122 792,140"/>
+                <polygon class="rt" points="792,140 810,122 810,232 792,250"/>
+            </g>
+
+            <!-- layer norm -->
+            <g class="blk t-ln" style="--d:11.1s">
+                <rect class="fc" x="874" y="150" width="16" height="90"/>
+                <polygon class="tp" points="874,150 883,141 899,141 890,150"/>
+                <polygon class="rt" points="890,150 899,141 899,231 890,240"/>
+            </g>
+
+            <!-- global average pool -->
+            <g class="blk t-gap" style="--d:11.55s">
+                <rect class="fc" x="905" y="150" width="16" height="90"/>
+                <polygon class="tp" points="905,150 914,141 930,141 921,150"/>
+                <polygon class="rt" points="921,150 930,141 930,231 921,240"/>
+            </g>
+
+            <!-- class prediction -->
+            <g class="blk t-white" style="--d:12.15s">
+                <rect class="fc" x="952" y="173" width="88" height="44"/>
+            </g>
+            <text class="dark" x="996" y="192" text-anchor="middle">class</text>
+            <text class="dark" x="996" y="206" text-anchor="middle">prediction</text>
+
+            <!-- attention + feed-forward cubes inside stages 3 and 4 -->
+            <g class="blk t-att" style="--d:5.55s">
+                <rect class="fc" x="514" y="170" width="22" height="50"/>
+                <polygon class="tp" points="514,170 522,162 544,162 536,170"/>
+                <polygon class="rt" points="536,170 544,162 544,212 536,220"/>
+            </g>
+            <g class="blk t-ffn" style="--d:6.3s">
+                <rect class="fc" x="568" y="170" width="22" height="50"/>
+                <polygon class="tp" points="568,170 576,162 598,162 590,170"/>
+                <polygon class="rt" points="590,170 598,162 598,212 590,220"/>
+            </g>
+            <g class="blk t-att" style="--d:8.55s">
+                <rect class="fc" x="704" y="170" width="22" height="50"/>
+                <polygon class="tp" points="704,170 712,162 734,162 726,170"/>
+                <polygon class="rt" points="726,170 734,162 734,212 726,220"/>
+            </g>
+            <g class="blk t-ffn" style="--d:9.3s">
+                <rect class="fc" x="758" y="170" width="22" height="50"/>
+                <polygon class="tp" points="758,170 766,162 788,162 780,170"/>
+                <polygon class="rt" points="780,170 788,162 788,212 780,220"/>
+            </g>
+
+            <!-- connectors that sit on top of the blocks -->
+            <g class="base" marker-end="url(#arch-arrow)">
+                <path d="M465 195H512"/>
+                <path d="M598 195H643"/>
+                <path d="M660 195H702"/>
+                <path d="M788 195H839"/>
+                <path d="M856 195H872"/>
+                <path d="M930 195H950"/>
+            </g>
+            <g class="base">
+                <path d="M544 195H549"/>
+                <path d="M563 195H568"/>
+                <path d="M734 195H739"/>
+                <path d="M753 195H758"/>
+            </g>
+
+            <!-- skip connections -->
+            <g class="base" marker-end="url(#arch-arrow)">
+                <path d="M208 187V62H330V187"/>
+                <path d="M457 187V92H556V188"/>
+                <path d="M556 202V285H652V203"/>
+                <path d="M652 187V92H746V188"/>
+                <path d="M746 202V285H848V203"/>
+            </g>
+
+            <!-- add nodes -->
+            <g class="node" transform="translate(208 195)" style="--d:1.65s"><circle r="8"/><path d="M-4 0H4M0 -4V4"/></g>
+            <g class="node" transform="translate(330 195)" style="--d:3.15s"><circle r="8"/><path d="M-4 0H4M0 -4V4"/></g>
+            <g class="node" transform="translate(457 195)" style="--d:4.65s"><circle r="8"/><path d="M-4 0H4M0 -4V4"/></g>
+            <g class="node" transform="translate(556 195)" style="--d:6.15s"><circle r="7"/><path d="M-3.5 0H3.5M0 -3.5V3.5"/></g>
+            <g class="node" transform="translate(652 195)" style="--d:7.65s"><circle r="8"/><path d="M-4 0H4M0 -4V4"/></g>
+            <g class="node" transform="translate(746 195)" style="--d:9.15s"><circle r="7"/><path d="M-3.5 0H3.5M0 -3.5V3.5"/></g>
+            <g class="node" transform="translate(848 195)" style="--d:10.65s"><circle r="8"/><path d="M-4 0H4M0 -4V4"/></g>
+
+            <g clip-path="url(#arch-pclip)">
+            <!-- White pulses. The main pulse hops node to node, 1s per hop, and each skip
+                 pulse shares its start time with the main hop it bypasses, so both reach the
+                 add node together. L is the path length in px, d is the start delay. -->
+            <path class="flow" d="M100 195H208"          style="--d:.6s; --L:108"/>
+
+            <path class="flow" d="M208 195H330"          style="--d:2.1s;--L:122"/>
+            <path class="flow" d="M208 187V62H330V187"   style="--d:2.1s;--L:372"/>
+
+            <path class="flow" d="M330 195H457"          style="--d:3.6s;--L:127"/>
+
+            <path class="flow" d="M457 195H556"          style="--d:5.1s;--L:99"/>
+            <path class="flow" d="M457 187V92H556V188"   style="--d:5.1s;--L:290"/>
+
+            <path class="flow" d="M556 195H652"          style="--d:6.6s;--L:96"/>
+            <path class="flow" d="M556 202V285H652V203"  style="--d:6.6s;--L:261"/>
+
+            <path class="flow" d="M652 195H746"          style="--d:8.1s;--L:94"/>
+            <path class="flow" d="M652 187V92H746V188"   style="--d:8.1s;--L:285"/>
+
+            <path class="flow" d="M746 195H848"          style="--d:9.6s;--L:102"/>
+            <path class="flow" d="M746 202V285H848V203"  style="--d:9.6s;--L:267"/>
+
+            <path class="flow" d="M848 195H950"          style="--d:11.1s;--L:102"/>
+                    </g>
+        </svg>
+        </div>
+
+        <ul class="arch-legend">
+            <li><i style="--f:#d9d6ec;--s:#5e548e"></i>MBConv</li>
+            <li><i style="--f:#e8cde9;--s:#8a5a96"></i>ECA</li>
+            <li><i style="--f:#f4f4f4;--s:#8a8a8a"></i>Transformer block</li>
+            <li><i style="--f:#d6ead2;--s:#6aa35f"></i>Attention</li>
+            <li><i style="--f:#cfe6f3;--s:#3f8fb5"></i>Feed forward network</li>
+            <li><i style="--f:#f9dfc4;--s:#e0a000"></i>Layer Normalization</li>
+            <li><i style="--f:#f6cfcb;--s:#d9534f"></i>Global Average Pool</li>
+        </ul>
+
+    </div>
+
+
+
+</div>
+
+<script>
+/* Architecture animation.
+   Instead of dozens of always-running CSS animations, this starts each pulse and each
+   highlight exactly when it is due, so only a few things move at any moment.
+   Start times (seconds into the loop) come from the --d value on each element.
+   It stops completely while the diagram is off-screen or the tab is hidden. */
+(function () {
+    var svg = document.querySelector('#research .arch-svg');
+    if (!svg || !svg.animate) return;
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    var HOP  = 1500;    // ms per hop
+    var LOOP = 13000;   // ms per full loop: eight hops plus a 1s rest
+    var HOLD = 1100;    // ms a block or node stays highlighted
+
+    var flows = [].slice.call(svg.querySelectorAll('.flow'));
+    var lits  = [].slice.call(svg.querySelectorAll('.blk, .node'));
+    var lens  = flows.map(function (p) { return p.getTotalLength(); });
+
+    function at(el) { return parseFloat(el.style.getPropertyValue('--d')) * 1000; }
+
+    var timers = [], playing = false, inView = true;
+
+    function pulse(i) {
+        flows[i].animate(
+            [ { strokeDashoffset: 20,       opacity: .7 },
+              { strokeDashoffset: -lens[i], opacity: .7 } ],
+            { duration: HOP, easing: 'linear' }
+        );
+    }
+
+    function light(el) {
+        el.classList.add('on');
+        setTimeout(function () { el.classList.remove('on'); }, HOLD);
+    }
+
+    function cycle() {
+        timers = [];
+        flows.forEach(function (p, i) { timers.push(setTimeout(function () { pulse(i); }, at(p))); });
+        lits.forEach(function (el)   { timers.push(setTimeout(function () { light(el); }, at(el) + 300)); });
+        timers.push(setTimeout(cycle, LOOP));
+    }
+
+    function stop() {
+        playing = false;
+        timers.forEach(clearTimeout);
+        timers = [];
+        if (svg.getAnimations) {
+            svg.getAnimations({ subtree: true }).forEach(function (a) { a.cancel(); });
+        }
+        lits.forEach(function (el) { el.classList.remove('on'); });
+    }
+
+    function update() {
+        if (inView && !document.hidden) {
+            if (!playing) { playing = true; cycle(); }
+        } else {
+            stop();
+        }
+    }
+
+    if ('IntersectionObserver' in window) {
+        new IntersectionObserver(function (entries) {
+            inView = entries[0].isIntersecting;
+            update();
+        }).observe(svg);
+    } else {
+        update();
+    }
+    document.addEventListener('visibilitychange', update);
+})();
+</script>
+
+</section>
+
+
+
+
+
+
+
+
+
+<br>
+<br>
+
+
+
+
+<section id="radar_unet_publications" class="container my-5">
+
+<style>
+/* Research section styles are intentionally scoped to #radar_unet_publications only. */
+#radar_unet_publications{
+    max-width:1200px;
+    margin:auto;
+}
+
+#radar_unet_publications h1{
+    margin-bottom:18px;
+}
+
+/* Paper List */
+#radar_unet_publications .paper-list{
+    border:1px solid #ffffff;
+}
+
+/* Each Row */
+#radar_unet_publications .paper-item{
+    display:grid;
+    grid-template-columns:260px 1fr 140px;
+    align-items:center;
+    gap:18px;
+
+    padding:12px 18px;
+    border-bottom:1px solid #ffffff;
+}
+
+#radar_unet_publications .paper-item:last-child{
+    border-bottom:none;
+}
+
+/* Title */
+#radar_unet_publications .paper-item strong{
+    color:#ffffff;
+    font-size:12px;
+    font-weight:600;
+}
+
+/* Description */
+#radar_unet_publications .paper-item p{
+    margin:0;
+    color:#e6e6e6;
+    line-height:1.45;
+    font-size:12px;
+}
+
+#radar_unet_publications .paper-item var{
+    color:#9d9d9d;
+    font-style:normal;
+}
+
+/* Links */
+#radar_unet_publications .links{
+    display:flex;
+    justify-content:flex-end;
+}
+
+#radar_unet_publications .links a{
+    display:inline-block;
+    color:rgb(202,61,61);
+    text-decoration:none;
+    font-size:12px;
+    font-weight:500;
+    transition:color .2s ease;
+}
+
+#radar_unet_publications .links a:hover{
+    color:#ffffff;
+    text-decoration:underline;
+}
+
+/* Mobile */
+@media(max-width:900px){
+
+    #radar_unet_publications .paper-item{
+        grid-template-columns:1fr;
+        gap:8px;
+    }
+
+    #radar_unet_publications .links{
+        justify-content:flex-start;
+    }
+
+}
+
+/* =========================================================
+   Architecture animation (started by the script at the bottom)
+   Loop = 13s: eight 1.5-second hops left to right, then a 1-second
+   rest before it starts again. Each skip-connection pulse starts and
+   ends together with the main pulse across the same span, and every
+   block / node lights up as the main pulse reaches it.
+   ========================================================= */
+
+/* sits between paper 1 and paper 2, inside the same bordered list */
+#radar_unet_publications .arch{
+    padding:14px 18px 16px;
+    border-bottom:1px solid #ffffff;
+}
+
+#radar_unet_publications .arch:last-child{
+    border-bottom:none;
+}
+
+#radar_unet_publications .arch strong{
+    display:block;
+    margin-bottom:10px;
+    color:#ffffff;
+    font-size:12px;
+    font-weight:600;
+}
+
+/* small screens: let the diagram scroll sideways instead of shrinking to nothing */
+#radar_unet_publications .arch-scroll{
+    overflow-x:auto;
+}
+
+#radar_unet_publications .arch-svg{
+    --hot:#ff6a6a;
+
+    display:block;
+    width:80%;
+    min-width:620px;
+    height:auto;
+    margin:0 auto;
+}
+
+#radar_unet_publications .arch-svg text{
+    fill:#ffffff;
+    font-family:inherit;
+    font-size:12px;
+    font-weight:600;
+}
+#radar_unet_publications .arch-svg text.hd{ font-weight:700; }
+#radar_unet_publications .arch-svg text.dark{
+    fill:#111111;
+    font-size:11px;
+    font-weight:700;
+}
+#radar_unet_publications .arch-svg text.rot{
+    font-size:11px;
+    font-weight:700;
+}
+#radar_unet_publications .arch-svg text.lbl{
+    font-size:13px;
+    font-weight:700;
+}
+
+/* block colour themes */
+#radar_unet_publications .arch-svg .t-grey{ --f1:#f4f4f4; --f2:#dcdcdc; --f3:#bdbdbd; --s:#8a8a8a; }
+#radar_unet_publications .arch-svg .t-mb  { --f1:#d9d6ec; --f2:#b9b3d8; --f3:#e8cde9; --s:#5e548e; }
+#radar_unet_publications .arch-svg .t-att { --f1:#d6ead2; --f2:#b9d7b2; --f3:#9fc596; --s:#6aa35f; }
+#radar_unet_publications .arch-svg .t-ffn { --f1:#cfe6f3; --f2:#a9d1e6; --f3:#86bcd8; --s:#3f8fb5; }
+#radar_unet_publications .arch-svg .t-ln  { --f1:#f9dfc4; --f2:#f4c892; --f3:#eeb06a; --s:#e0a000; }
+#radar_unet_publications .arch-svg .t-gap { --f1:#f6cfcb; --f2:#eeaaa4; --f3:#e48b84; --s:#d9534f; }
+#radar_unet_publications .arch-svg .t-white{ --f1:#ffffff; --s:#ffffff; }
+
+/* attention U-Net themes */
+#radar_unet_publications .arch-svg .t-teal{ --f1:#ffffff; --f2:#ffffff; --f3:#ffffff; --s:#b8b8b8; }
+#radar_unet_publications .arch-svg .t-conv{ --f1:#f2f2f2; --s:#9a9a9a; }
+#radar_unet_publications .arch-svg .t-pool{ --f1:#c98bb0; --s:#8d5576; }
+#radar_unet_publications .arch-svg .t-up  { --f1:#e0392b; --s:#a62318; }
+#radar_unet_publications .arch-svg .t-gate{ --f1:#4f9a4f; --s:#2f6b2f; }
+#radar_unet_publications .arch-svg .t-skip{ --f1:#b9783a; --s:#7a4a1e; }
+#radar_unet_publications .arch-svg .t-attn{ --f1:#3b5b92; --s:#1d2c4d; }
+#radar_unet_publications .arch-svg .t-dash{ --f1:none;    --s:#d9d9d9; }
+#radar_unet_publications .arch-svg .dash{ stroke-dasharray:6 4; }
+
+/* Make all small directional triangles cleaner and more compact */
+#radar_unet_publications .arch-svg .t-conv polygon,
+#radar_unet_publications .arch-svg .t-pool polygon,
+#radar_unet_publications .arch-svg .t-up polygon,
+#radar_unet_publications .arch-svg .t-gate polygon,
+#radar_unet_publications .arch-svg .t-skip polygon{
+    transform-box:fill-box;
+    transform-origin:center;
+    transform:scale(0.68);
+}
+
+#radar_unet_publications .arch-svg .blk{ --w:1.2; }
+#radar_unet_publications .arch-svg .node{ --s:#d9d9d9; --w:1.4; }
+
+#radar_unet_publications .arch-svg .fc{ fill:var(--f1); }
+#radar_unet_publications .arch-svg .tp{ fill:var(--f2); }
+#radar_unet_publications .arch-svg .rt{ fill:var(--f3); }
+#radar_unet_publications .arch-svg .fc,
+#radar_unet_publications .arch-svg .tp,
+#radar_unet_publications .arch-svg .rt{
+    stroke:var(--s);
+    stroke-width:var(--w);
+    stroke-linejoin:round;
+}
+
+#radar_unet_publications .arch-svg .node circle,
+#radar_unet_publications .arch-svg .node path{
+    fill:none;
+    stroke:var(--s);
+    stroke-width:var(--w);
+}
+
+/* static connector lines */
+#radar_unet_publications .arch-svg .base path{
+    fill:none;
+    stroke:#d9d9d9;
+    stroke-width:1.4;
+    stroke-linejoin:round;
+}
+
+/* dashed skip-connection lines */
+#radar_unet_publications .arch-svg .base.dashed path{
+    stroke-dasharray:4 4;
+}
+
+/* travelling red pulse on top of the connectors: slightly transparent, no hard outline.
+   Hidden until the script below starts it. */
+#radar_unet_publications .arch-svg .flow{
+    fill:none;
+    stroke:var(--hot);
+    stroke-width:2.8;
+    stroke-linecap:round;
+    stroke-dasharray:11 1500;
+    filter:drop-shadow(0 0 2px var(--hot));
+    stroke-dashoffset:7;
+    opacity:0;
+}
+
+/* blocks and nodes: the highlight is just a class the script switches on and off,
+   eased by a transition (quick fade in, slower fade out) */
+#radar_unet_publications .arch-svg .blk .fc,
+#radar_unet_publications .arch-svg .blk .tp,
+#radar_unet_publications .arch-svg .blk .rt,
+#radar_unet_publications .arch-svg .node circle,
+#radar_unet_publications .arch-svg .node path{
+    transition:stroke .9s ease, stroke-width .9s ease;
+}
+
+#radar_unet_publications .arch-svg .blk.on .fc,
+#radar_unet_publications .arch-svg .blk.on .tp,
+#radar_unet_publications .arch-svg .blk.on .rt,
+#radar_unet_publications .arch-svg .node.on circle,
+#radar_unet_publications .arch-svg .node.on path{
+    stroke:var(--hot);
+    stroke-width:2.4;
+    transition-duration:.25s;
+}
+
+/* legend */
+#radar_unet_publications .arch-legend{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px 22px;
+    margin:12px 0 0;
+    padding:0;
+    list-style:none;
+    color:#e6e6e6;
+    font-size:12px;
+}
+#radar_unet_publications .arch-legend li{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+#radar_unet_publications .arch-legend i{
+    display:inline-block;
+    width:14px;
+    height:14px;
+    background:var(--f);
+    border:1.5px solid var(--s);
+}
+</style>
+
+<h1> </h1>
+
+<div class="paper-list">
+
+    <!-- Paper 2 -->
     <div class="paper-item">
 
         <strong>
-            Attention Enhanced U-Net for Radar Target Detection
+            2. Attention Enhanced U-Net for Radar Target Detection
         </strong>
 
         <p>
@@ -1132,13 +1969,288 @@ _____________________________    ____________________________    _______________
 
     </div>
 
+    <!-- ================= Attention U-Net architecture animation ================= -->
+    <div class="arch">
+
+        <strong>Network Architecture</strong>
+
+        <div class="arch-scroll">
+        <svg class="arch-svg" id="radar-unet-architecture-svg" viewBox="0 0 1000 480" role="img"
+             aria-label="Attention U-Net: three encoder levels with max pooling, a decoder with upsampling, and attention-gated skip connections that feed the decoder, ending in an output mask.">
+            <title>Attention-enhanced U-Net architecture</title>
+
+            <!-- static connector lines (under everything) -->
+            <g class="base">
+                <path d="M135 112H158"/>
+                <path d="M209 112H221V164H243"/>
+                <path d="M295 236H323"/>
+                <path d="M375 236H392V303H417"/>
+                <path d="M469 375H492"/>
+                <path d="M510 277V221"/>
+                <path d="M544 375H632V350"/>
+                <path d="M658 236H681"/>
+                <path d="M700 140V94"/>
+                <path d="M733 236H828V223"/>
+                <path d="M853 112H875"/>
+            </g>
+            <g class="base dashed">
+                <path d="M375 207H566"/>
+                <path d="M209 80H759"/>
+            </g>
+
+            <!-- travelling pulses: drawn before the blocks and triangles so they pass underneath them.
+                 --d = start (s), --T = duration (s, default 1.5) -->
+            <!-- encoder + bottleneck -->
+            <path class="flow" d="M135 112H158"               style="--d:.4s"/>
+            <path class="flow" d="M209 112H221V164H243"       style="--d:1.4s"/>
+            <path class="flow" d="M295 236H323"               style="--d:2.4s"/>
+            <path class="flow" d="M375 236H392V303H417"       style="--d:3.4s"/>
+            <path class="flow" d="M469 375H492"               style="--d:4.4s"/>
+
+            <!-- level 2: skip connection, gating signal and upsampling reach the decoder together (6.9s) -->
+            <path class="flow" d="M375 207H566"               style="--d:4.4s; --T:2.5"/>
+            <path class="flow" d="M510 277V221"               style="--d:5.4s"/>
+            <path class="flow" d="M544 375H632V332"           style="--d:5.4s"/>
+
+            <!-- decoder, level 2 -->
+            <path class="flow" d="M658 236H681"               style="--d:7.4s"/>
+
+            <!-- level 1: skip connection, gating signal and upsampling reach the decoder together (9.9s) -->
+            <path class="flow" d="M209 80H759"                style="--d:7.4s; --T:2.5"/>
+            <path class="flow" d="M700 140V94"                style="--d:8.4s"/>
+            <path class="flow" d="M733 236H828V207"           style="--d:8.4s"/>
+
+            <!-- decoder, level 1 -->
+            <path class="flow" d="M853 112H875"               style="--d:9.7s"/>
+
+            <!-- INPUT / OUTPUT labels -->
+            <text class="lbl" x="56" y="114" text-anchor="middle" transform="rotate(-90 56 110)">INPUT</text>
+            <text class="lbl" x="950" y="114" text-anchor="middle" transform="rotate(-90 950 110)">OUTPUT MASK</text>
+
+            <!-- encoder, level 1 -->
+            <g class="blk t-teal" style="--d:0s">
+                <rect class="fc" x="84" y="18" width="42" height="183"/>
+                <polygon class="tp" points="84,18 93,9 135,9 126,18"/>
+                <polygon class="rt" points="126,18 135,9 135,192 126,201"/>
+            </g>
+            <text class="dark" x="105" y="114" text-anchor="middle" transform="rotate(-90 105 110)">N x H1 x W1 x D</text>
+
+            <g class="blk t-teal" style="--d:1.1s">
+                <rect class="fc" x="158" y="18" width="42" height="183"/>
+                <polygon class="tp" points="158,18 167,9 209,9 200,18"/>
+                <polygon class="rt" points="200,18 209,9 209,192 200,201"/>
+            </g>
+            <text class="dark" x="179" y="114" text-anchor="middle" transform="rotate(-90 179 110)">N x H1 x W1 x D</text>
+
+            <!-- encoder, level 2 -->
+            <g class="blk t-teal" style="--d:2.1s">
+                <rect class="fc" x="244" y="145" width="42" height="183"/>
+                <polygon class="tp" points="244,145 253,136 295,136 286,145"/>
+                <polygon class="rt" points="286,145 295,136 295,319 286,328"/>
+            </g>
+            <text class="dark" x="265" y="241" text-anchor="middle" transform="rotate(-90 265 237)">N x H2 x W2 x D</text>
+
+            <g class="blk t-teal" style="--d:3.1s">
+                <rect class="fc" x="324" y="145" width="42" height="183"/>
+                <polygon class="tp" points="324,145 333,136 375,136 366,145"/>
+                <polygon class="rt" points="366,145 375,136 375,319 366,328"/>
+            </g>
+            <text class="dark" x="345" y="241" text-anchor="middle" transform="rotate(-90 345 237)">N x H2 x W2 x D</text>
+
+            <!-- bottleneck, level 3 -->
+            <g class="blk t-teal" style="--d:4.1s">
+                <rect class="fc" x="418" y="283" width="42" height="183"/>
+                <polygon class="tp" points="418,283 427,274 469,274 460,283"/>
+                <polygon class="rt" points="460,283 469,274 469,457 460,466"/>
+            </g>
+            <text class="dark" x="439" y="379" text-anchor="middle" transform="rotate(-90 439 375)">N x H3 x W3 x D</text>
+
+            <g class="blk t-teal" style="--d:5.1s">
+                <rect class="fc" x="493" y="283" width="42" height="183"/>
+                <polygon class="tp" points="493,283 502,274 544,274 535,283"/>
+                <polygon class="rt" points="535,283 544,274 544,457 535,466"/>
+            </g>
+            <text class="dark" x="514" y="379" text-anchor="middle" transform="rotate(-90 514 375)">N x H3 x W3 x D</text>
+
+            <!-- concatenated features (dashed), level 2 -->
+            <g class="blk t-dash" style="--d:6.1s">
+                <rect class="fc dash" x="566" y="145" width="37" height="185"/>
+            </g>
+            <text class="rot" x="585" y="241" text-anchor="middle" transform="rotate(-90 585 237)">N x H2 x W2 x D</text>
+
+            <!-- decoder, level 2 -->
+            <g class="blk t-teal" style="--d:6.4s">
+                <rect class="fc" x="607" y="145" width="42" height="183"/>
+                <polygon class="tp" points="607,145 616,136 658,136 649,145"/>
+                <polygon class="rt" points="649,145 658,136 658,319 649,328"/>
+            </g>
+            <text class="dark" x="628" y="241" text-anchor="middle" transform="rotate(-90 628 237)">N x H2 x W2 x D</text>
+
+            <g class="blk t-teal" style="--d:8.1s">
+                <rect class="fc" x="682" y="145" width="42" height="183"/>
+                <polygon class="tp" points="682,145 691,136 733,136 724,145"/>
+                <polygon class="rt" points="724,145 733,136 733,319 724,328"/>
+            </g>
+            <text class="dark" x="703" y="241" text-anchor="middle" transform="rotate(-90 703 237)">N x H2 x W2 x D</text>
+
+            <!-- concatenated features (dashed), level 1 -->
+            <g class="blk t-dash" style="--d:9.1s">
+                <rect class="fc dash" x="759" y="16" width="36" height="185"/>
+            </g>
+            <text class="rot" x="777" y="113" text-anchor="middle" transform="rotate(-90 777 109)">N x H1 x W1 x D</text>
+
+            <!-- decoder, level 1 -->
+            <g class="blk t-teal" style="--d:9.4s">
+                <rect class="fc" x="802" y="18" width="42" height="183"/>
+                <polygon class="tp" points="802,18 811,9 853,9 844,18"/>
+                <polygon class="rt" points="844,18 853,9 853,192 844,201"/>
+            </g>
+            <text class="dark" x="823" y="114" text-anchor="middle" transform="rotate(-90 823 110)">N x H1 x W1 x D</text>
+
+            <g class="blk t-teal" style="--d:10.4s">
+                <rect class="fc" x="876" y="18" width="42" height="183"/>
+                <polygon class="tp" points="876,18 885,9 927,9 918,18"/>
+                <polygon class="rt" points="918,18 927,9 927,192 918,201"/>
+            </g>
+            <text class="dark" x="897" y="114" text-anchor="middle" transform="rotate(-90 897 110)">N x H1 x W1 x D</text>
+
+            <!-- conv 3x3 + ReLU triangles -->
+            <g class="blk t-conv" style="--d:.7s"><polygon class="fc" points="138,103 138,121 155,112"/></g>
+            <g class="blk t-conv" style="--d:2.7s"><polygon class="fc" points="301,227 301,245 318,236"/></g>
+            <g class="blk t-conv" style="--d:4.6s"><polygon class="fc" points="473,366 473,384 490,375"/></g>
+            <g class="blk t-conv" style="--d:7.7s"><polygon class="fc" points="662,227 662,245 679,236"/></g>
+            <g class="blk t-conv" style="--d:9.9s"><polygon class="fc" points="856,103 856,121 873,112"/></g>
+
+            <!-- max pooling triangles: centred on the horizontal run, directly in front of the next box -->
+            <g class="blk t-pool" style="--d:1.6s"><polygon class="fc" points="223,155 223,173 241,164"/></g>
+            <g class="blk t-pool" style="--d:3.6s"><polygon class="fc" points="395,294 395,312 413,303"/></g>
+
+            <!-- upsampling triangles -->
+            <g class="blk t-up" style="--d:6s"><polygon class="fc" points="623,349 641,349 632,331"/></g>
+            <g class="blk t-up" style="--d:9s"><polygon class="fc" points="819,222 837,222 828,204"/></g>
+
+            <!-- gated connection triangles -->
+            <g class="blk t-gate" style="--d:5.7s"><polygon class="fc" points="501,260 519,260 510,242"/></g>
+            <g class="blk t-gate" style="--d:8.7s"><polygon class="fc" points="691,132 709,132 700,114"/></g>
+
+            <!-- skip connection triangles -->
+            <g class="blk t-skip" style="--d:5.9s"><polygon class="fc" points="536,198 536,216 554,207"/></g>
+            <g class="blk t-skip" style="--d:9s"><polygon class="fc" points="727,71 727,89 745,80"/></g>
+
+            <!-- attention gates -->
+            <g class="blk t-attn" style="--d:6s"><circle class="fc" cx="510" cy="207" r="14"/></g>
+            <text x="510" y="211" text-anchor="middle">A</text>
+            <g class="blk t-attn" style="--d:8.9s"><circle class="fc" cx="700" cy="80" r="14"/></g>
+            <text x="700" y="84" text-anchor="middle">A</text>
+        </svg>
+        </div>
+
+        <ul class="arch-legend">
+            <li><i style="--f:#f2f2f2;--s:#9a9a9a"></i>Conv2D 3 x 3 + ReLU</li>
+            <li><i style="--f:#c98bb0;--s:#8d5576"></i>Max pooling by 2</li>
+            <li><i style="--f:#e0392b;--s:#a62318"></i>Upsampling by 2</li>
+            <li><i style="--f:#4f9a4f;--s:#2f6b2f"></i>Gated connection</li>
+            <li><i style="--f:#b9783a;--s:#7a4a1e"></i>Skip connection</li>
+            <li><i style="--f:#3b5b92;--s:#1d2c4d"></i>Attention gate</li>
+            <li><i style="--f:#ffffff;--s:#b8b8b8"></i>Feature map</li>
+        </ul>
+
+    </div>
+
 </div>
+
+<script>
+/* Research-only architecture animation. All queries and animation targets stay inside #radar_unet_publications.
+   Each pulse and each highlight starts exactly when it is due, so only a few things move at any moment.
+   Start times (seconds into the loop) come from the --d value on each element;
+   a pulse can set its own duration with --T (seconds), default 1.5s.
+   It stops completely while the diagram is off-screen or the tab is hidden. */
+(function () {
+    var radarUnetRoot = document.getElementById('radar_unet_publications');
+    var svg = radarUnetRoot && radarUnetRoot.querySelector('#radar-unet-architecture-svg');
+    if (!svg || !svg.animate) return;
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    var HOP  = 1500;    // ms per hop (default pulse duration)
+    var LOOP = 13000;   // ms per full loop: eight hops plus a 1s rest
+    var HOLD = 1100;    // ms a block or node stays highlighted
+
+    var flows = [].slice.call(svg.querySelectorAll('.flow'));
+    var lits  = [].slice.call(svg.querySelectorAll('.blk, .node'));
+    var lens  = flows.map(function (p) { return p.getTotalLength(); });
+
+    function at(el)  { return parseFloat(el.style.getPropertyValue('--d')) * 1000; }
+    function dur(el) {
+        var t = parseFloat(el.style.getPropertyValue('--T'));
+        return t ? t * 1000 : HOP;
+    }
+
+    var timers = [], playing = false, inView = true;
+
+    function pulse(i) {
+        flows[i].animate(
+            [ { strokeDashoffset: 20,       opacity: 1 },
+              { strokeDashoffset: -lens[i], opacity: 1 } ],
+            { duration: dur(flows[i]), easing: 'linear' }
+        );
+    }
+
+    function light(el) {
+        el.classList.add('on');
+        setTimeout(function () { el.classList.remove('on'); }, HOLD);
+    }
+
+    function cycle() {
+        timers = [];
+        flows.forEach(function (p, i) { timers.push(setTimeout(function () { pulse(i); }, at(p))); });
+        lits.forEach(function (el)   { timers.push(setTimeout(function () { light(el); }, at(el) + 300)); });
+        timers.push(setTimeout(cycle, LOOP));
+    }
+
+    function stop() {
+        playing = false;
+        timers.forEach(clearTimeout);
+        timers = [];
+        if (svg.getAnimations) {
+            svg.getAnimations({ subtree: true }).forEach(function (a) { a.cancel(); });
+        }
+        lits.forEach(function (el) { el.classList.remove('on'); });
+    }
+
+    function update() {
+        if (inView && !document.hidden) {
+            if (!playing) { playing = true; cycle(); }
+        } else {
+            stop();
+        }
+    }
+
+    if ('IntersectionObserver' in window) {
+        new IntersectionObserver(function (entries) {
+            inView = entries[0].isIntersecting;
+            update();
+        }).observe(svg);
+    } else {
+        update();
+    }
+    document.addEventListener('visibilitychange', update);
+})();
+</script>
 
 </section>
 
 
+
+
+
+
 <br>
 <br>
+
+
+
+
+
 
 
 
@@ -1491,7 +2603,7 @@ _____________________________    ____________________________    _______________
 
     
   position: relative;
-  width: 1180px;
+  width: 1145px;
   height: 600px;
   border-radius: 1em;
   margin: 0 auto;
@@ -2270,344 +3382,6 @@ _____________________________    ____________________________    _______________
 
 
 
-    
-<section id = "window" class ="container my-5">
-  <style>
-  
-      .terminal-container {
-          max-width: 1400px;
-          margin: 2rem auto;
-          background-color: #000000;
-          border-radius: 8px;
-          box-shadow: 0 0 20px rgba(0,255,0,0.1);
-          border: 0.01px solid #a1a1a1
-      }
-      
-      #terminal {
-          height: 600px;
-          padding: 20px;
-          overflow-y: auto;
-          font-family: 'Courier New', monospace;
-          font-size: 12px;
-          color: #ffffff;
-          
-
-
-          &::-webkit-scrollbar {
-          display: none;
-          }
-      }
-       
-      
-      .input-line {
-          display: flex;
-          align-items: center;
-          gap: 8px;
-          margin: 8px 0;
-      }
-      
-      .prompt {
-          color: #ffffff;
-      }
-      
-      #input {
-          background: none;
-          border: none;
-          color: inherit;
-          font-family: inherit;
-          font-size: inherit;
-          flex: 1;
-          outline: none;
-      }
-      
-      .terminal-output {
-          margin: 8px 0;
-          white-space: pre-wrap;
-      }
-      
-      #input::after {
-          content: "▋";
-          animation: blink 1s infinite;
-      }
-      
-      @keyframes blink {
-          0% { opacity: 1; }
-          50% { opacity: 0; }
-          100% { opacity: 1; }
-      }
-      
- 
-      .app-window {
-          max-width: 1400px;
-          margin: 2rem auto;
-          background: #000000;
-          border-radius: 8px;
-          box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08), 0 1px 1px rgba(0, 0, 0, 0.10);
-
-
-      }
-      
-      .title-bar {
-          display: flex;
-          align-items: center;
-          justify-content: space-between;
-          padding: 8px 12px;
-          background: #000000;
-          border-radius: 8px 8px 0 0;
-          border-bottom: 1px solid #1a1a1a;
-          border: 0.01px solid #a0a0a0
-      }
-      
-      .title-buttons {
-          display: flex;
-          gap: 8px;
-      }
-      
-      .title-button {
-          width: 12px;
-          height: 12px;
-          border-radius: 50%;
-          cursor: pointer;
-      }
-      
-      .close { background: #00ccff; }
-      .minimize { background: #ebf872; }
-      .maximize { background: #ff4545; }
-      
-      .title-text {
-          color: #ffffff;
-          font-family: Arial, sans-serif;
-          font-size: 12px;
-          opacity: 0.8;
-          flex-grow: 1;
-          text-align: center;
-          padding-right: 60px;
-      }
-      
-    
-      .app-window .terminal-container {
-          margin: 0;
-          border-radius: 0 0 8px 8px;
-          box-shadow: none;
-      }
-      </style>
-      <div class="app-window">
-          <div class="title-bar">
-              <div class="title-buttons">
-                  <div class="title-button close"></div>
-                  <div class="title-button minimize"></div>
-                  <div class="title-button maximize"></div>
-              </div>
-              <span class="title-text">Terminal</span>
-          </div>
-          
-         
-          <div class="terminal-container">
-              <div id="terminal"></div>
-          </div>
-      </div>
-
-
-  <script>
-     
-       const terminal = document.getElementById('terminal');
-      let currentDirectory = '~/BigDipper-';
-      const commands = {
-          "help": () => `Available commands:
-
- _______________________________________________________________________
-|[] Available commands                                            |F]|!"|
-|"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""|"|
-|- leetcode  launch leetcode profile                                  | |
-|- kg        launch kaggle profile                                    | |
-|- kg        launch kaggle profile                                    | |
-|- kg        launch kaggle profile                                    | |
-|- git       Open my GitHub profile                                   | |
-|- project   All projects worked on                                   | |
-|- launch    launch project (example - launch one)                    | |
-|- course    courses complted                                         | |
-|- ca        access certficate (example ca course_name)               | |
-|- contact   Contact information                                      | |
-|- clear     Clear the terminal                                       | |
-|- theme     Change terminal theme                                    | |
-|- type warmhole or spaceship                                         | |
-|_____________________________________________________________________|/|
-
-`,
-
-
-"wormhole": () => `            	
-
-    _____________________        
-   /                    /        
-  /     .  |  .        /              
- /     : \\ | / :      /               
-/       '-___-'      /              
-/____________________/  
-    ______| |____________
-   /      |_|		  /
-  /       F J          /               
- /       F   J        /                  
-/       '-___-'      /                   
-/____________________/ 
-
-
-          `,
-
-
-
-
-
-
-
-          "machine_learning_standford": () => {
-              window.open('https://drive.google.com/file/d/1MJ9AJYzY-_5-CCOLmdCgsptUwj7TUDvw/view?usp=drive_link', '_blank');
-              return "fetching . . ."}, 
-          "introducntion_to_quantum_computing_iit_madras": () => {
-              window.open('https://drive.google.com/file/d/1auO2o86XpGjNYTdQF4wsXrI4x4pdLfGT/view?usp=drive_link', '_blank');
-              return "fetching . . ."}, 
-          "kaist": () => {
-              window.open('https://drive.google.com/file/d/1AB5FcMU0Li5E4H7H6tnvheNd9H3_P4Uq/view?usp=drive_link', '_blank');
-              return "fetching . . ."}, 
-          "google_data_analytics": () => {
-              window.open('https://drive.google.com/file/d/1HJ3g_sLEZMSK0nVoZkMIcDfGPHM4ANki/view?usp=drive_link', '_blank');
-              return "fetching . . ."}, 
-
-
-          "spaceship": () => `            	
-                  }--O--{
-                    [^]
-                   /ooo\\
-   ______________:/o   o\:______________
-  |=|=|=|=|=|=|:A|":|||:"|A:|=|=|=|=|=|=|
-  ^""""""""""""""!::{o}::!""""""""""""""^
-                 \\     /
-                  \\.../
-         ____      "---"       ____
-     |\\/\\/|=======|*|=======|\\/\\/|
-       :----"       /-\\      "----:
-                   /ooo\\
-                  #|ooo|#
-                  \\___/
-                    ooo
-                    ooo
-                   / : \\
-                  / o0o \\
-            _____"~~~~~~~"_____
-           \\+###|U * * U|###+/
-            \\...!( >.< )!.../
-              ^^^^o|   |o^^^^
-          #+=====}:^^^^^:{=====+#
-           .____  .|!!!|.  ____.
-           |#####:/" " "\:#####|
-           |#####=|  O  |=#####|
-           |####>\\_____/<#####|
-            ^^^^^   | |   ^^^^^
-                    o o
-          \\_______ ooo _______/
-             |    \\|||/    |
-                   [+++]   
-                   ((I))
-                    /:\\
-                   \\:/    
-                   />.<\\
-        !----------|U.U|----------!
-        |__________\\ /___________|
-                     +
-          `,
-
-          
-
-          "course": () => `Machine learning standford\nintroducntion to quantum computing iit madras\nquantum computing ibm\nquantum computing by KAIST\nGoogle data analytics`,
-      
-          "project": () => `Project 1: Lunar Lander Simulator \nProject 2: Mushroom classifier {binary}`,
-          "contact": () => `Email: aditya.suman2564@email.com\nGitHub: github.com/yourusername\nLinkedIn: linkedin.com/in/yourprofile`,
-          "clear": () => { terminal.innerHTML = ''; return ''; },
-          "code": () => {
-              window.open('', '_blank');
-              return "Lauched Leetcode"}, 
-          "git": () => {
-              window.open('https://github.com/adityasuman10', '_blank');
-              return "Opening GitHub profile..."}, 
-          "kg": () => {
-              window.open('https://www.kaggle.com/aditya10k', '_blank');
-              return "Launced kaggle"}, 
-          "theme": (args) => {
-              const colors = {
-                  'matrix': { bg: '#1a1a1a', text: '#00ff00' },
-                  'dark': { bg: '#000000', text: '#ffffff' },
-                  'light': { bg: '#ffffff', text: '#000000' },
-                  'vampire': { bg: '#000000', text: '#ff0000' },
-                  'tron': { bg: '#000000', text: '#4DFFFF' },
-                  'newspaper': { bg: '#EAEAEA', text: '#000000' },
-                  
-              };
-              if (args[0] in colors) {
-                  terminal.style.backgroundColor = colors[args[0]].bg;
-                  terminal.style.color = colors[args[0]].text;
-                  return `Theme changed to ${args[0]}`;
-              }
-              return `Available themes: ${Object.keys(colors).join(', ')}`;
-          },
-          "sudo": () => "Nice try! ",
-        
-          
-      };
-      
-      function printPrompt() {
-  const line = document.createElement('div');
-  line.className = 'input-line';
-  line.innerHTML = `
-      <span class="prompt">${currentDirectory}$</span>
-      <input type="text" id="input" spellcheck="false">
-  `;
-  terminal.appendChild(line);
-  
-  const input = line.querySelector('#input');
-  input.focus({ preventScroll: true }); 
-  
-  input.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter') {
-          const command = input.value.trim();
-          input.disabled = true;
-          handleCommand(command);
-      }
-  });
-}
-      
-      function handleCommand(command) {
-          const [cmd, ...args] = command.split(' ');
-          const output = document.createElement('div');
-          output.className = 'terminal-output';
-          
-          if (commands[cmd]) {
-              const result = commands[cmd](args);
-              if (result) output.textContent = result;
-          } else {
-              output.textContent = `Command not found: ${cmd}. Type 'help' for available commands.`;
-          }
-          
-          terminal.appendChild(output);
-          printPrompt();
-          terminal.scrollTop = terminal.scrollHeight;
-      }
-      
-
-      terminal.innerHTML = `
-          <div class="terminal-output">>/  <br>Type -> 'help'</div>
-
-      `;
-      printPrompt();
-      </script>
-
-  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
-  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-
-</section>
-
-
-
 
 
 
@@ -3151,16 +3925,6 @@ color: #A6E22E;
 
 </section>
 
-
-
-
-
-
-
-<section></section>
-<div style="height: 60px;"></div> 
-<section></section>
-
 <section>
 
 <style>
@@ -3381,16 +4145,146 @@ color: #e2dedb;
 
    <form id="form" class="topBefore">
 
-       <input id="name" type="text" placeholder="NAME">
-       <input id="email" type="text" placeholder="E-MAIL">
-       <textarea id="message" type="text" placeholder="MESSAGE"></textarea>
-       <input id="submit" type="submit" value="send">
-
-
-
-
 
 </section>
+
+
+
+
+<!-- Contact section: paste anywhere inside your page's <body>. -->
+<!-- Styles are scoped to .cf-section and the script is wrapped, so nothing else on the page is affected. -->
+
+<section class="cf-section">
+  <form class="cf-form" novalidate>
+    <label class="cf-label">Name
+        <br>
+      <input class="cf-field" type="text" name="name" autocomplete="name" required>
+    </label>
+    <br>
+    <label class="cf-label">Email
+        <br>
+      <input class="cf-field" type="email" name="email" autocomplete="email" required>
+    </label>
+    <br>
+    <label class="cf-label">Message
+        <br>
+      <textarea class="cf-field cf-textarea" name="message" required></textarea>
+    </label>
+    <button class="cf-button" type="submit">Submit</button>
+    <div class="cf-done" role="status" hidden>Thanks, your message was sent.</div>
+  </form>
+</section>
+
+<style>
+  /* The section always takes the full row, even inside a flex or grid parent. */
+  section.cf-section {
+    --cf-bg: #000;
+    --cf-fg: #fff;
+    --cf-muted: rgba(255, 255, 255, .55);
+    --cf-line: #fff;
+    display: block;
+    float: none;
+    clear: both;
+    width: 600px;
+    max-width: none;
+    flex: 1 1 100%;
+    grid-column: 1 / -1;
+    margin: 0 auto;
+    padding: 64px 20px;
+    background: var(--cf-bg);
+    color: var(--cf-fg);
+    font-family: inherit;
+    font-weight: 300;
+    line-height: 1.4;
+    text-align: left;
+  }
+  .cf-section *, .cf-section *::before, .cf-section *::after { box-sizing: border-box; }
+
+  /* Everything inside is stacked vertically, in one column. */
+  .cf-section .cf-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+    padding: 0;
+    border: 0;
+    background: none;
+  }
+  .cf-section .cf-label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    margin: 0;
+    font-size: 14px;
+    color: var(--cf-muted);
+  }
+  .cf-section .cf-field {
+    display: block;
+    float: none;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 0;
+    background: transparent;
+    color: var(--cf-fg);
+    border: 1px solid var(--cf-line);
+    border-radius: 0;
+    padding: 14px 16px;
+    font: inherit;
+    font-size: 16px;
+    outline: none;
+    box-shadow: none;
+    -webkit-appearance: none;
+    appearance: none;
+  }
+  .cf-section .cf-textarea { min-height: 150px; resize: vertical; }
+  .cf-section .cf-field:focus-visible { outline: 1px solid var(--cf-line); outline-offset: 3px; }
+  .cf-section .cf-button {
+    display: block;
+    float: none;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    background: transparent;
+    color: var(--cf-fg);
+    border: 1px solid var(--cf-line);
+    border-radius: 0;
+    padding: 14px 16px;
+    font: inherit;
+    font-size: 16px;
+    text-transform: none;
+    letter-spacing: normal;
+    box-shadow: none;
+    cursor: pointer;
+    transition: background .2s, color .2s;
+  }
+  .cf-section .cf-button:hover,
+  .cf-section .cf-button:focus-visible { background: var(--cf-fg); color: var(--cf-bg); outline: none; }
+  .cf-section .cf-done { width: 100%; text-align: center; font-size: 16px; padding: 40px 0; border: 1px solid var(--cf-line); }
+  .cf-section [hidden] { display: none !important; }
+</style>
+
+<script>
+  (function () {
+    document.querySelectorAll('.cf-section').forEach(function (section) {
+      var form = section.querySelector('.cf-form');
+      var done = section.querySelector('.cf-done');
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (!form.checkValidity()) { form.reportValidity(); return; }
+        // Demo only: send the form data to your backend or form service here.
+        form.querySelectorAll('.cf-label, .cf-button').forEach(function (el) { el.hidden = true; });
+        done.hidden = false;
+      });
+    });
+  })();
+</script>
+
+
+
 
 
 
@@ -3469,26 +4363,397 @@ color: #e2dedb;
 </section>
 
 
+<section></section>
+<div style="height: 60px;"></div>
+<section></section>
 
 <section></section>
 <div style="height: 60px;"></div>
+<section></section>
+
+    
+<section id = "window" class ="container my-5">
+  <style>
+  
+      .terminal-container {
+          max-width: 1400px;
+          margin: 2rem auto;
+          background-color: #000000;
+          border-radius: 8px;
+          box-shadow: 0 0 20px rgba(0,255,0,0.1);
+          border: 0.01px solid #a1a1a1
+      }
+      
+      #terminal {
+          height: 600px;
+          padding: 20px;
+          overflow-y: auto;
+          font-family: 'Courier New', monospace;
+          font-size: 12px;
+          color: #ffffff;
+          
+
+
+          &::-webkit-scrollbar {
+          display: none;
+          }
+      }
+       
+      
+      .input-line {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          margin: 8px 0;
+      }
+      
+      .prompt {
+          color: #ffffff;
+      }
+      
+      #input {
+          background: none;
+          border: none;
+          color: inherit;
+          font-family: inherit;
+          font-size: inherit;
+          flex: 1;
+          outline: none;
+      }
+      
+      .terminal-output {
+          margin: 8px 0;
+          white-space: pre-wrap;
+      }
+      
+      #input::after {
+          content: "▋";
+          animation: blink 1s infinite;
+      }
+      
+      @keyframes blink {
+          0% { opacity: 1; }
+          50% { opacity: 0; }
+          100% { opacity: 1; }
+      }
+      
+ 
+      .app-window {
+          max-width: 1400px;
+          margin: 2rem auto;
+          background: #000000;
+          border-radius: 8px;
+          box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08), 0 1px 1px rgba(0, 0, 0, 0.10);
+
+
+      }
+      
+      .title-bar {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          padding: 8px 12px;
+          background: #000000;
+          border-radius: 8px 8px 0 0;
+          border-bottom: 1px solid #1a1a1a;
+          border: 0.01px solid #a0a0a0
+      }
+      
+      .title-buttons {
+          display: flex;
+          gap: 8px;
+      }
+      
+      .title-button {
+          width: 12px;
+          height: 12px;
+          border-radius: 50%;
+          cursor: pointer;
+      }
+      
+      .close { background: #00ccff; }
+      .minimize { background: #ebf872; }
+      .maximize { background: #ff4545; }
+      
+      .title-text {
+          color: #ffffff;
+          font-family: Arial, sans-serif;
+          font-size: 12px;
+          opacity: 0.8;
+          flex-grow: 1;
+          text-align: center;
+          padding-right: 60px;
+      }
+      
+    
+      .app-window .terminal-container {
+          margin: 0;
+          border-radius: 0 0 8px 8px;
+          box-shadow: none;
+      }
+      </style>
+      <div class="app-window">
+          <div class="title-bar">
+              <div class="title-buttons">
+                  <div class="title-button close"></div>
+                  <div class="title-button minimize"></div>
+                  <div class="title-button maximize"></div>
+              </div>
+              <span class="title-text">Terminal</span>
+          </div>
+          
+         
+          <div class="terminal-container">
+              <div id="terminal"></div>
+          </div>
+      </div>
+
+
+  <script>
+     
+       const terminal = document.getElementById('terminal');
+      let currentDirectory = '~/BigDipper-';
+      const commands = {
+          "help": () => `Available commands:
+
+ _______________________________________________________________________
+|[] Available commands                                            |F]|!"|
+|"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""|"|
+|- leetcode  launch leetcode profile                                  | |
+|- kg        launch kaggle profile                                    | |
+|- kg        launch kaggle profile                                    | |
+|- kg        launch kaggle profile                                    | |
+|- git       Open my GitHub profile                                   | |
+|- project   All projects worked on                                   | |
+|- launch    launch project (example - launch one)                    | |
+|- course    courses complted                                         | |
+|- ca        access certficate (example ca course_name)               | |
+|- contact   Contact information                                      | |
+|- clear     Clear the terminal                                       | |
+|- theme     Change terminal theme                                    | |
+|- type warmhole or spaceship                                         | |
+|_____________________________________________________________________|/|
+
+`,
+
+
+"wormhole": () => `            	
+
+    _____________________        
+   /                    /        
+  /     .  |  .        /              
+ /     : \\ | / :      /               
+/       '-___-'      /              
+/____________________/  
+    ______| |____________
+   /      |_|		  /
+  /       F J          /               
+ /       F   J        /                  
+/       '-___-'      /                   
+/____________________/ 
+
+
+          `,
+
+
+
+
+
+
+
+          "machine_learning_standford": () => {
+              window.open('https://drive.google.com/file/d/1MJ9AJYzY-_5-CCOLmdCgsptUwj7TUDvw/view?usp=drive_link', '_blank');
+              return "fetching . . ."}, 
+          "introducntion_to_quantum_computing_iit_madras": () => {
+              window.open('https://drive.google.com/file/d/1auO2o86XpGjNYTdQF4wsXrI4x4pdLfGT/view?usp=drive_link', '_blank');
+              return "fetching . . ."}, 
+          "kaist": () => {
+              window.open('https://drive.google.com/file/d/1AB5FcMU0Li5E4H7H6tnvheNd9H3_P4Uq/view?usp=drive_link', '_blank');
+              return "fetching . . ."}, 
+          "google_data_analytics": () => {
+              window.open('https://drive.google.com/file/d/1HJ3g_sLEZMSK0nVoZkMIcDfGPHM4ANki/view?usp=drive_link', '_blank');
+              return "fetching . . ."}, 
+
+
+          "spaceship": () => `            	
+                  }--O--{
+                    [^]
+                   /ooo\\
+   ______________:/o   o\:______________
+  |=|=|=|=|=|=|:A|":|||:"|A:|=|=|=|=|=|=|
+  ^""""""""""""""!::{o}::!""""""""""""""^
+                 \\     /
+                  \\.../
+         ____      "---"       ____
+     |\\/\\/|=======|*|=======|\\/\\/|
+       :----"       /-\\      "----:
+                   /ooo\\
+                  #|ooo|#
+                  \\___/
+                    ooo
+                    ooo
+                   / : \\
+                  / o0o \\
+            _____"~~~~~~~"_____
+           \\+###|U * * U|###+/
+            \\...!( >.< )!.../
+              ^^^^o|   |o^^^^
+          #+=====}:^^^^^:{=====+#
+           .____  .|!!!|.  ____.
+           |#####:/" " "\:#####|
+           |#####=|  O  |=#####|
+           |####>\\_____/<#####|
+            ^^^^^   | |   ^^^^^
+                    o o
+          \\_______ ooo _______/
+             |    \\|||/    |
+                   [+++]   
+                   ((I))
+                    /:\\
+                   \\:/    
+                   />.<\\
+        !----------|U.U|----------!
+        |__________\\ /___________|
+                     +
+          `,
+
+          
+
+          "course": () => `Machine learning standford\nintroducntion to quantum computing iit madras\nquantum computing ibm\nquantum computing by KAIST\nGoogle data analytics`,
+      
+          "project": () => `Project 1: Lunar Lander Simulator \nProject 2: Mushroom classifier {binary}`,
+          "contact": () => `Email: aditya.suman2564@email.com\nGitHub: github.com/yourusername\nLinkedIn: linkedin.com/in/yourprofile`,
+          "clear": () => { terminal.innerHTML = ''; return ''; },
+          "code": () => {
+              window.open('', '_blank');
+              return "Lauched Leetcode"}, 
+          "git": () => {
+              window.open('https://github.com/adityasuman10', '_blank');
+              return "Opening GitHub profile..."}, 
+          "kg": () => {
+              window.open('https://www.kaggle.com/aditya10k', '_blank');
+              return "Launced kaggle"}, 
+          "theme": (args) => {
+              const colors = {
+                  'matrix': { bg: '#1a1a1a', text: '#00ff00' },
+                  'dark': { bg: '#000000', text: '#ffffff' },
+                  'light': { bg: '#ffffff', text: '#000000' },
+                  'vampire': { bg: '#000000', text: '#ff0000' },
+                  'tron': { bg: '#000000', text: '#4DFFFF' },
+                  'newspaper': { bg: '#EAEAEA', text: '#000000' },
+                  
+              };
+              if (args[0] in colors) {
+                  terminal.style.backgroundColor = colors[args[0]].bg;
+                  terminal.style.color = colors[args[0]].text;
+                  return `Theme changed to ${args[0]}`;
+              }
+              return `Available themes: ${Object.keys(colors).join(', ')}`;
+          },
+          "sudo": () => "Nice try! ",
+        
+          
+      };
+      
+      function printPrompt() {
+  const line = document.createElement('div');
+  line.className = 'input-line';
+  line.innerHTML = `
+      <span class="prompt">${currentDirectory}$</span>
+      <input type="text" id="input" spellcheck="false">
+  `;
+  terminal.appendChild(line);
+  
+  const input = line.querySelector('#input');
+  input.focus({ preventScroll: true }); 
+  
+  input.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+          const command = input.value.trim();
+          input.disabled = true;
+          handleCommand(command);
+      }
+  });
+}
+      
+      function handleCommand(command) {
+          const [cmd, ...args] = command.split(' ');
+          const output = document.createElement('div');
+          output.className = 'terminal-output';
+          
+          if (commands[cmd]) {
+              const result = commands[cmd](args);
+              if (result) output.textContent = result;
+          } else {
+              output.textContent = `Command not found: ${cmd}. Type 'help' for available commands.`;
+          }
+          
+          terminal.appendChild(output);
+          printPrompt();
+          terminal.scrollTop = terminal.scrollHeight;
+      }
+      
+
+      terminal.innerHTML = `
+          <div class="terminal-output">>/  <br>Type -> 'help'</div>
+
+      `;
+      printPrompt();
+      </script>
+
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+</section>
 
 
 
 
 <section></section>
-
-
-
+<div style="height: 60px;"></div>
+<section></section>
 
 
 
 
 
 <section>
+<style>
+/* ===== ISOLATED FULL-WIDTH FOOTER FIX ===== */
+#footer {
+    width: 100vw !important;
+    max-width: 100vw !important;
+    margin-left: calc(50% - 50vw) !important;
+    margin-right: calc(50% - 50vw) !important;
+    box-sizing: border-box !important;
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+#footer,
+#footer * {
+    box-sizing: border-box;
+}
+
+#footer .footer-top {
+    width: 100%;
+    position: relative;
+}
+
+#footer #footer-wave {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+</style>
+
 <footer id="footer" style="position:relative;overflow:hidden;background:#000000;font-family:sans-serif;">
 
- 
   <canvas id="footer-wave" style="position:absolute;top:0;left:0;width:100%;height:100%;image-rendering:pixelated;opacity:0.6;mix-blend-mode:screen;z-index:0;"></canvas>
 
   <div class="footer-top" style="position:relative;z-index:2;padding:40px 0 20px;">
@@ -3503,7 +4768,6 @@ color: #e2dedb;
           </nav>
       </div>
   </div>
-
 
   <script>
   (function(){
@@ -3543,17 +4807,15 @@ color: #e2dedb;
     const AR = W/H;
     const wO=0.3, wMin=0.75, wMax=1.25, wS=2.0;
 
-    // time is driven by the real clock and accumulated a little each frame
-    // (not recalculated from scratch), so it's independent of frame rate
-    // and mx only changes the RATE going forward, never the past
+    // Time is driven by the real clock and accumulated frame-by-frame
     let tt = 0;
     let lastFrameTime = null;
-    const BASE_SPEED = 0.00035;   // wave speed with zero mouse interaction
-    const BOOST_SPEED = 0.00035;  // extra speed the further right the mouse sits
+    const BASE_SPEED = 0.00035;
+    const BOOST_SPEED = 0.00035;
 
     function draw(now){
       if (lastFrameTime === null) lastFrameTime = now;
-      const dt = Math.min(now - lastFrameTime, 100); // clamp big gaps (tab switches)
+      const dt = Math.min(now - lastFrameTime, 100);
       lastFrameTime = now;
 
       tt += dt * (BASE_SPEED + mx * BOOST_SPEED);
@@ -3619,5 +4881,7 @@ function main() {
   }
 main();
     </script>
+</section>
+
 </body>
 </html>
