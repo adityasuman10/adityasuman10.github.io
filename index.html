@@ -570,7 +570,7 @@ a.fa.fa-angle-down:hover{
               <li><a href="#quantum-repo" class="scroll-nav">Quantum Computing</a></li>
              
               <li><a href="#dor" class="scroll-nav">Resume</a></li>
-
+               <li><a href="#capiruss" class="scroll-nav">Capstone</a></li>
               <li>
 
                 <a href="#" class ="btn" onclick="openGmailCompose(event)">
@@ -869,7 +869,7 @@ _____________________________    ____________________________    _______________
 }
 </style>
 
-<h1>LeetCode / CodeForces</h1>
+<h1><span style="color: #FFD700;">*</span> LeetCode / CodeForces</h1>
 
 <div class="profiles">
 
@@ -999,7 +999,7 @@ _____________________________    ____________________________    _______________
     }
   </style>
 
-  <h2>Work Experience</h2>
+  <h2>* Work Experience</h2>
   <ul class="projects-list">
     <li class="list-item">
       <span class="time">Aug 2025 - Feb 2026</span>     
@@ -1346,7 +1346,7 @@ _____________________________    ____________________________    _______________
 }
 </style>
 
-<h1>Research Papers</h1>
+<h1><span style="color: #EF4444;">* </span>Research Papers</h1>
 
 <div class="paper-list">
 
@@ -2252,103 +2252,141 @@ _____________________________    ____________________________    _______________
 
 
 
-
-
-
+<!-- MathJax (same version as the lander page) renders the \[ ... \] equations -->
+<script async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML"></script>
 
 <section id="vanilla" class="container my-5">
 
 <style>
-#vanilla{
-    max-width:1200px;
-    margin:auto;
-}
-
-#vanilla h1{
-    margin-bottom:18px;
-}
+#vanilla{ max-width:1200px; margin:auto; }
+#vanilla h1{ margin-bottom:18px; }
 
 /* Project List */
-#vanilla .project-list{
-    border:1px solid #ffffff;
-}
+#vanilla .project-list{ border:1px solid #ffffff; }
 
-/* Each Row */
 #vanilla .project-item{
     display:grid;
     grid-template-columns:240px 1fr 170px;
     align-items:center;
     gap:18px;
-
     padding:12px 18px;
     border-bottom:1px solid #ffffff;
 }
+#vanilla .project-item:last-child{ border-bottom:none; }
+#vanilla .project-item.active{ background:rgba(202,61,61,.12); }
 
-#vanilla .project-item:last-child{
-    border-bottom:none;
-}
-
-/* Title */
-#vanilla .project-item strong{
-    color:#ffffff;
-    font-size:12px;
-    font-weight:600;
-}
-
-/* Description */
-#vanilla .project-item p{
-    margin:0;
-    color:#e6e6e6;
-    line-height:1.45;
-    font-size:12px;
-}
-
-#vanilla .project-item var{
-    font-style:normal;
-    color:#9d9d9d;
-}
+#vanilla .project-item strong{ color:#ffffff; font-size:12px; font-weight:600; }
+#vanilla .project-item p{ margin:0; color:#e6e6e6; line-height:1.45; font-size:12px; }
+#vanilla .project-item var{ font-style:normal; color:#9d9d9d; }
 
 /* Links */
-#vanilla .links{
-    display:flex;
-    justify-content:flex-end;
-    gap:12px;
-}
-
-#vanilla .links a{
+#vanilla .links{ display:flex; justify-content:flex-end; gap:12px; }
+#vanilla .links a,
+#vanilla .links .doc-btn{
     display:inline-block;
     color:rgb(202,61,61);
     text-decoration:none;
     font-size:12px;
     font-weight:500;
+    background:none;
+    border:none;
+    padding:0;
+    cursor:pointer;
+    font-family:inherit;
     transition:color .2s ease, text-decoration .2s ease;
 }
+#vanilla .links a:hover,
+#vanilla .links .doc-btn:hover{ color:#ffffff; text-decoration:underline; }
 
-#vanilla .links a:hover{
-    color:#ffffff;
-    text-decoration:underline;
+/* ---------- Documentation panel (Lunar Lander page format) ---------- */
+#vanilla .doc-panel{
+    display:none;
+    position:relative;
+    margin:0;
+    border-bottom:1px solid #ffffff;
+    background:#000000;
+    color:rgb(255,255,255);
+    font-family:'Times New Roman', Times, serif;
+    padding:24px 20px 36px;
+    animation:docFade .25s ease;
 }
+#vanilla .doc-panel:last-child{ border-bottom:none; }
+#vanilla .doc-panel.open{ display:block; }
+@keyframes docFade{ from{opacity:0; transform:translateY(-6px);} to{opacity:1; transform:none;} }
+
+#vanilla .doc-close{
+    position:absolute; top:14px; right:16px;
+    background:none; border:1px solid #fff; color:#fff;
+    font-size:12px; padding:4px 12px; cursor:pointer; font-family:inherit;
+    transition:background .2s, color .2s;
+}
+#vanilla .doc-close:hover{ background:#fff; color:#000; }
+#vanilla .doc-close:focus-visible{ outline:2px solid rgb(202,61,61); outline-offset:2px; }
+
+#vanilla .doc-panel h1,
+#vanilla .doc-panel h2{ text-align:center; margin:20px 0; color:#fff; }
+#vanilla .doc-panel h1{
+    font-size:2em;
+    border-bottom:1px solid #ccc;
+    padding-bottom:10px;
+    margin:20px 0;
+}
+#vanilla .doc-panel h2{ font-size:1.5em; font-weight:bold; }
+#vanilla .doc-panel h3{
+    font-size:1.17em; font-weight:bold; color:#fff;
+    text-transform:none; letter-spacing:normal;
+    max-width:800px; margin:18px auto 6px;
+}
+#vanilla .doc-panel p,
+#vanilla .doc-panel ol,
+#vanilla .doc-panel ul{
+    width:100%;
+    max-width:800px;
+    margin:10px auto;
+    text-align:justify;
+    line-height:1.6;
+    font-size:16px;
+    color:#fff;
+}
+#vanilla .doc-panel ol,
+#vanilla .doc-panel ul{ padding-left:30px; }
+#vanilla .doc-panel li{ margin:8px 0; font-size:16px; }
+#vanilla .doc-panel pre.ascii{
+    font-family:monospace; line-height:1.2; font-size:13px;
+    text-align:center; margin:10px auto; overflow-x:auto; color:#ffffff !important;
+    background:#000000 !important; border:0 !important; padding:0; box-shadow:none;
+}
+#vanilla .doc-panel .math{ overflow-x:auto; text-align:center; }
+#vanilla .doc-panel .video-wrap{ text-align:center; margin:10px auto 24px; }
+#vanilla .doc-panel .video-wrap video,
+#vanilla .doc-panel .video-wrap iframe{
+    width:100%; max-width:640px; aspect-ratio:16/9; border:0; background:#111;
+}
+#vanilla .doc-panel .no-video{
+    max-width:640px; aspect-ratio:16/9; margin:0 auto;
+    display:flex; align-items:center; justify-content:center;
+    border:1px solid #444; background:#111; color:#9d9d9d; font-size:14px;
+}
+#vanilla .doc-panel .doc-links{
+    max-width:800px; margin:20px auto 0; display:flex; gap:20px; justify-content:center;
+}
+#vanilla .doc-panel .doc-links a{ color:rgb(202,61,61); font-size:14px; text-decoration:none; }
+#vanilla .doc-panel .doc-links a:hover{ color:#fff; text-decoration:underline; }
 
 /* Responsive */
 @media(max-width:900px){
-
-    #vanilla .project-item{
-        grid-template-columns:1fr;
-        gap:8px;
-    }
-
-    #vanilla .links{
-        justify-content:flex-start;
-    }
-
+    #vanilla .project-item{ grid-template-columns:1fr; gap:8px; }
+    #vanilla .links{ justify-content:flex-start; }
+    #vanilla .doc-panel h1{ font-size:1.5em; padding-right:70px; }
 }
+@media (prefers-reduced-motion:reduce){ #vanilla .doc-panel{ animation:none; } }
 </style>
 
-<h1>Key Projects</h1>
+<h1><span style="color: #394be8;">* </span>Key Projects</h1>
 
 <div class="project-list">
 
-    <div class="project-item">
+    <div class="project-item" data-id="vit">
         <strong>Vision Transformer</strong>
         <p>
             Implemented Vision Transformer, Swin Transformer, and Global Context Vision Transformer from scratch for image classification.
@@ -2356,11 +2394,11 @@ _____________________________    ____________________________    _______________
         </p>
         <div class="links">
             <a href="https://github.com/adityasuman10/swim_transformer" target="_blank">GitHub</a>
-            <a href="">Documentation</a>
+            <button class="doc-btn" data-doc="vit">Documentation</button>
         </div>
     </div>
 
-    <div class="project-item">
+    <div class="project-item" data-id="motion">
         <strong>Predicting Objects Motion</strong>
         <p>
             Implemented Kalman Filter, Lucas-Kanade Optical Flow, YOLOv8n, and DeepSORT for real-time object motion prediction and tracking.
@@ -2368,11 +2406,11 @@ _____________________________    ____________________________    _______________
         </p>
         <div class="links">
             <a href="https://github.com/adityasuman10/Predicting-Objects-Motion" target="_blank">GitHub</a>
-            <a href="">Documentation</a>
+            <button class="doc-btn" data-doc="motion">Documentation</button>
         </div>
     </div>
 
-    <div class="project-item">
+    <div class="project-item" data-id="heart">
         <strong>Heart Disease Prediction</strong>
         <p>
             Built and deployed a machine learning pipeline with MLflow for experiment tracking, deployment, and monitoring.
@@ -2380,11 +2418,11 @@ _____________________________    ____________________________    _______________
         </p>
         <div class="links">
             <a href="https://github.com/adityasuman10/Heart-Disease-Prediction" target="_blank">GitHub</a>
-            <a href="">Documentation</a>
+            <button class="doc-btn" data-doc="heart">Documentation</button>
         </div>
     </div>
 
-    <div class="project-item">
+    <div class="project-item" data-id="lander">
         <strong>Lunar Lander Simulation</strong>
         <p>
             Implemented Deep Q-Network, Vanilla DQN, Rainbow DQN, and Monte Carlo methods for autonomous lunar lander control.
@@ -2392,11 +2430,11 @@ _____________________________    ____________________________    _______________
         </p>
         <div class="links">
             <a href="https://github.com/adityasuman10/LunarLander-RL" target="_blank">GitHub</a>
-            <a href="lander.html" target="_blank">Documentation</a>
+            <button class="doc-btn" data-doc="lander">Documentation</button>
         </div>
     </div>
 
-    <div class="project-item">
+    <div class="project-item" data-id="llm">
         <strong>Fine-Tuning LLMs</strong>
         <p>
             Fine-tuned large language models using Reinforcement Learning from Human Feedback (RLHF) and Direct Preference Optimization (DPO).
@@ -2404,11 +2442,11 @@ _____________________________    ____________________________    _______________
         </p>
         <div class="links">
             <a href="https://github.com/adityasuman10/Fine-tuning-LLMs-on-Human-Feedback-RLHF-DPO" target="_blank">GitHub</a>
-            <a href="">Documentation</a>
+            <button class="doc-btn" data-doc="llm">Documentation</button>
         </div>
     </div>
 
-    <div class="project-item">
+    <div class="project-item" data-id="cnn">
         <strong>Implementation of CNN</strong>
         <p>
             Implemented convolutional neural networks from scratch in C++ for image classification and feature extraction tasks.
@@ -2416,11 +2454,11 @@ _____________________________    ____________________________    _______________
         </p>
         <div class="links">
             <a href="https://github.com/adityasuman10/implementation-CNN" target="_blank">GitHub</a>
-            <a href="">Documentation</a>
+            <button class="doc-btn" data-doc="cnn">Documentation</button>
         </div>
     </div>
 
-    <div class="project-item">
+    <div class="project-item" data-id="sentiment">
         <strong>Sentiment Analysis</strong>
         <p>
             Fine-tuned BERT, RoBERTa, and LSTM models for accurate sentiment classification across diverse natural language datasets.
@@ -2428,11 +2466,11 @@ _____________________________    ____________________________    _______________
         </p>
         <div class="links">
             <a href="https://github.com/adityasuman10/Finetune-BERT-Sentiment-Analysis" target="_blank">GitHub</a>
-            <a href="">Documentation</a>
+            <button class="doc-btn" data-doc="sentiment">Documentation</button>
         </div>
     </div>
 
-    <div class="project-item">
+    <div class="project-item" data-id="unet">
         <strong>Image Denoising with U-Net</strong>
         <p>
             Implemented a U-Net encoder-decoder architecture for image denoising and high-quality image reconstruction from noisy inputs.
@@ -2440,14 +2478,374 @@ _____________________________    ____________________________    _______________
         </p>
         <div class="links">
             <a href="https://github.com/adityasuman10/Image-Denoising-with-UNet" target="_blank">GitHub</a>
-            <a href="">Documentation</a>
+            <button class="doc-btn" data-doc="unet">Documentation</button>
         </div>
     </div>
 
 </div>
 
+<script>
+(function(){
+    /* =====================================================
+       EDIT HERE: one entry per project. Every field is optional;
+       empty fields are hidden automatically.
+
+       - ascii:    array of text lines shown as ASCII art under the title
+       - video:    ONE main video (YouTube link or .mp4 path). "" = placeholder
+       - videos:   extra videos [{ label: "...", src: "..." }], each with a heading
+       - math:     equations [{ title: "...", tex: "LaTeX without \[ \]" }]
+       ===================================================== */
+    var DOCS = {
+        vit: {
+            title: "Vision Transformer",
+            category: "Computer Vision",
+            video: "",
+            overview: "Implemented Vision Transformer (ViT), Swin Transformer, and Global Context Vision Transformer (GC ViT) from scratch for image classification, so the differences between global, shifted-window, and global-context attention can be compared side by side.",
+            problem: "Convolutional networks dominated image classification for years. This project explores how transformer-based architectures treat images as sequences of patches and how newer variants reduce the cost of attention.",
+            math: [
+                { title: "Scaled Dot-Product Attention", tex: "\\mathrm{Attention}(Q,K,V) = \\mathrm{softmax}\\left(\\frac{QK^{T}}{\\sqrt{d_k}}\\right)V" }
+            ],
+            tech: ["Python", "PyTorch", "ViT", "Swin Transformer", "GC ViT"],
+            features: [
+                "Patch embedding and positional encoding built from scratch",
+                "Multi-head self-attention, including shifted-window attention for Swin",
+                "Global-context attention blocks for GC ViT",
+                "Unified training and evaluation pipeline for all three models"
+            ],
+            approach: [
+                "Split images into patches and embed them into tokens",
+                "Build transformer encoder blocks for each architecture",
+                "Train each model on the same dataset with the same settings",
+                "Compare accuracy, parameter count, and training cost"
+            ],
+            results: [],
+            github: "https://github.com/adityasuman10/swim_transformer",
+            extra: []
+        },
+        motion: {
+            title: "Predicting Objects Motion",
+            category: "Computer Vision",
+            video: "",
+            overview: "A real-time pipeline that detects, tracks, and predicts the motion of objects by combining classical estimation with modern deep learning.",
+            problem: "Detections alone flicker and lose identity between frames. Tracking needs motion models and data association to stay consistent.",
+            math: [
+                { title: "Kalman Filter: Predict Step", tex: "\\hat{x}_{k|k-1} = F\\,\\hat{x}_{k-1|k-1}, \\qquad P_{k|k-1} = F\\,P_{k-1|k-1}\\,F^{T} + Q" }
+            ],
+            tech: ["Python", "OpenCV", "YOLOv8n", "DeepSORT", "Kalman Filter", "Lucas-Kanade Optical Flow"],
+            features: [
+                "Kalman Filter for state estimation and next-position prediction",
+                "Lucas-Kanade optical flow for sparse motion estimation",
+                "YOLOv8n for fast object detection",
+                "DeepSORT for identity-preserving multi-object tracking"
+            ],
+            approach: [
+                "Detect objects in each frame with YOLOv8n",
+                "Associate detections across frames with DeepSORT",
+                "Predict motion with the Kalman Filter",
+                "Cross-check movement using optical flow"
+            ],
+            results: [],
+            github: "https://github.com/adityasuman10/Predicting-Objects-Motion",
+            extra: []
+        },
+        heart: {
+            title: "Heart Disease Prediction",
+            category: "Machine Learning / MLOps",
+            video: "",
+            overview: "An end-to-end machine learning pipeline for predicting heart disease, with experiment tracking, deployment, and monitoring handled through MLflow.",
+            problem: "Training a model once is easy; making it reproducible, deployable, and observable is the real challenge. This project focuses on the full ML lifecycle.",
+            math: [],
+            tech: ["Python", "scikit-learn", "MLflow", "Pandas"],
+            features: [
+                "Data preprocessing and feature engineering pipeline",
+                "Experiment tracking of parameters, metrics, and artifacts with MLflow",
+                "Model registry and deployment",
+                "Monitoring of the deployed model"
+            ],
+            approach: [
+                "Clean and prepare the clinical dataset",
+                "Train and compare several models, logging every run",
+                "Register the best model and deploy it",
+                "Monitor predictions after deployment"
+            ],
+            results: [],
+            github: "https://github.com/adityasuman10/Heart-Disease-Prediction",
+            extra: []
+        },
+        lander: {
+            title: "Lunar Lander Reinforcement Learning",
+            category: "Lunar Lander Deep Q-Learning (Reinforcement Learning)",
+            ascii: [
+                "_____________         .         _____________",
+                "|_|_|_|_|_|_|_|      _=|=_      |_|_|_|_|_|_|_|",
+                "|_|_|_|_|_|_|_|_____[_# # ]_____|_|_|_|_|_|_|_|",
+                "|_|_|_|_|_|_|_|    \\Я[_+_]R/    |_|_|_|_|_|_|_|",
+                "-[_I_I_]-",
+                "/[_[_|_]_]\\",
+                "/    \"|\"    \\"
+            ],
+            video: "",
+            overview: "DQN is an improvement over Q-Learning, a reinforcement learning (RL) algorithm used to train an agent to take optimal actions in an environment. Instead of using a Q-table, DQN uses a neural network to approximate the Q-values for each state-action pair.",
+            problem: "The environment has an 8-dimensional state space and 4 possible actions (fire left engine, fire right engine, fire main engine, do nothing). Landing smoothly between the flags with limited fuel requires learning a control policy through trial and error.",
+            math: [
+                { title: "Q-Function", tex: "Q^\\pi(s, a) = \\mathbb{E} \\left[ \\sum_{t=0}^{\\infty} \\gamma^t R(s_t, a_t) \\mid s_0 = s, a_0 = a \\right]" },
+                { title: "Bellman Equation for Q-Function", tex: "Q(s, a) = r + \\gamma \\max_{a'} Q(s', a')" },
+                { title: "Q-Learning Update", tex: "Q(s,a) \\leftarrow Q(s,a) + \\alpha \\left( r + \\gamma \\max_{a'} Q(s',a') - Q(s,a) \\right)" },
+                { title: "Optimal Q-Function", tex: "Q^*(s, a) = \\mathbb{E} \\left[ R(s, a) + \\gamma \\max_{a'} Q^*(s', a') \\right]" },
+                { title: "Loss Function", tex: "\\mathcal{L}(\\theta) = \\mathbb{E} \\left[ (y - Q_{\\theta}(s, a))^2 \\right]" }
+            ],
+           
+            features: [
+                "Deep Q-Network approximation: since a Q-table is infeasible for large state spaces, Q(s,a) is approximated by a neural network parameterized by θ that minimizes the Mean Squared Error between predicted and target Q-values",
+                "Epsilon-greedy policy to balance exploration and exploitation: the agent starts with random actions and exploits its learned knowledge later",
+                "Vanilla DQN and Rainbow DQN with its combined improvements",
+                "Monte Carlo methods for comparison"
+            ],
+            approach: [
+                "Set up the Lunar Lander environment",
+                "Start with random actions and learn through trial and error",
+                "Let rewards guide the agent toward soft landings",
+                "Over time the Q-network improves and the agent learns an optimal landing strategy",
+                "Compare stability and convergence across algorithms"
+            ],
+            results: [],
+            videos: [
+                { label: "Before Training: Crash", src: "crash-negate.mp4" },
+                { label: "DQN Model", src: "progeniter-negate.mp4" },
+                { label: "Vanilla DQN", src: "d9255b7d-d80d-4220-8ab1-246cf71f630c.mp4" },
+                { label: "Rainbow DQN, Landing With Least Impact", src: "softlanding-negate (1).mp4" },
+                { label: "Monte Carlo (Unstable)", src: "download-negate.mp4" }
+            ],
+           
+        },
+        llm: {
+            title: "Fine-Tuning LLMs",
+            category: "Large Language Models",
+            video: "",
+            overview: "Aligning large language models with human preferences using both RLHF and Direct Preference Optimization (DPO).",
+            problem: "Pretrained models predict text but do not necessarily follow what people prefer. Alignment methods close that gap.",
+            math: [
+                { title: "DPO Loss", tex: "\\mathcal{L}_{\\mathrm{DPO}} = -\\mathbb{E}\\left[ \\log \\sigma \\left( \\beta \\log \\frac{\\pi_\\theta(y_w \\mid x)}{\\pi_{\\mathrm{ref}}(y_w \\mid x)} - \\beta \\log \\frac{\\pi_\\theta(y_l \\mid x)}{\\pi_{\\mathrm{ref}}(y_l \\mid x)} \\right) \\right]" }
+            ],
+            tech: ["Python", "PyTorch", "Hugging Face", "RLHF", "DPO"],
+            features: [
+                "Reinforcement Learning from Human Feedback pipeline",
+                "Direct Preference Optimization without a separate reward model",
+                "Preference dataset handling",
+                "Side-by-side comparison of the two alignment approaches"
+            ],
+            approach: [
+                "Prepare preference data (chosen vs rejected responses)",
+                "Run the RLHF pipeline",
+                "Train the same model with DPO",
+                "Compare outputs and training complexity"
+            ],
+            results: [],
+            github: "https://github.com/adityasuman10/Fine-tuning-LLMs-on-Human-Feedback-RLHF-DPO",
+            extra: []
+        },
+        cnn: {
+            title: "Implementation of CNN",
+            category: "Neural Network Architecture",
+            video: "",
+            overview: "A convolutional neural network written from scratch in C++ for image classification and feature extraction, without deep learning frameworks.",
+            problem: "Frameworks hide how convolutions, pooling, and backpropagation actually work. Building them by hand shows what happens at every layer.",
+            math: [
+                { title: "Convolution", tex: "(I * K)(i,j) = \\sum_{m}\\sum_{n} I(i+m,\\, j+n)\\, K(m,n)" }
+            ],
+            tech: ["C++"],
+            features: [
+                "Convolution, pooling, and fully connected layers",
+                "Forward pass and backpropagation implemented manually",
+                "Feature extraction from intermediate layers",
+                "Image classification on a benchmark dataset"
+            ],
+            approach: [
+                "Implement the tensor and layer primitives",
+                "Write forward and backward passes for each layer",
+                "Train with gradient descent",
+                "Evaluate classification performance"
+            ],
+            results: [],
+            github: "https://github.com/adityasuman10/implementation-CNN",
+            extra: []
+        },
+        sentiment: {
+            title: "Sentiment Analysis",
+            category: "Encoder-only Architecture",
+            video: "",
+            overview: "Fine-tuned BERT, RoBERTa, and LSTM models for sentiment classification and compared them across diverse text datasets.",
+            problem: "Sentiment can be subtle. This project measures how much transformer encoders improve over a recurrent baseline.",
+            math: [
+                { title: "Cross-Entropy Loss", tex: "\\mathcal{L} = -\\sum_{c=1}^{C} y_c \\log \\hat{y}_c" }
+            ],
+            tech: ["Python", "PyTorch", "Hugging Face Transformers", "BERT", "RoBERTa", "LSTM"],
+            features: [
+                "Fine-tuning of BERT and RoBERTa",
+                "LSTM baseline for comparison",
+                "Evaluation across multiple datasets",
+                "Metrics such as accuracy and F1"
+            ],
+            approach: [
+                "Tokenize and prepare the datasets",
+                "Fine-tune each pretrained encoder",
+                "Train the LSTM baseline",
+                "Compare performance and cost"
+            ],
+            results: [],
+            github: "https://github.com/adityasuman10/Finetune-BERT-Sentiment-Analysis",
+            extra: []
+        },
+        unet: {
+            title: "Image Denoising with U-Net",
+            category: "Convolutional Autoencoder",
+            video: "",
+            overview: "A U-Net encoder-decoder that removes noise from images and reconstructs clean, high-quality outputs.",
+            problem: "Noise destroys fine detail. A U-Net's skip connections let the decoder recover that detail while the encoder captures context.",
+            math: [
+                { title: "Reconstruction Loss (MSE)", tex: "\\mathcal{L} = \\frac{1}{N} \\sum_{i=1}^{N} \\left\\| f_\\theta(\\tilde{x}_i) - x_i \\right\\|^2" }
+            ],
+            tech: ["Python", "PyTorch", "U-Net", "Convolutional Autoencoder"],
+            features: [
+                "Encoder-decoder with skip connections",
+                "Synthetic noise added to clean images for training pairs",
+                "Reconstruction loss training",
+                "Quality evaluation with PSNR / SSIM"
+            ],
+            approach: [
+                "Add noise to clean images to create training pairs",
+                "Train the U-Net to map noisy to clean",
+                "Evaluate reconstructions on held-out images",
+                "Compare against the noisy inputs"
+            ],
+            results: [],
+            github: "https://github.com/adityasuman10/Image-Denoising-with-UNet",
+            extra: []
+        }
+    };
+
+    // One panel, moved to sit right under the clicked project row
+    var panel = document.createElement('div');
+    panel.className = 'doc-panel';
+    panel.id = 'docPanel';
+    panel.setAttribute('aria-live', 'polite');
+    var openId = null;
+
+    function esc(s){
+        return String(s).replace(/[&<>"]/g, function(c){
+            return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];
+        });
+    }
+
+    function list(tag, items){
+        return '<' + tag + '>' + items.map(function(i){ return '<li>' + esc(i) + '</li>'; }).join('') + '</' + tag + '>';
+    }
+
+    function videoHTML(url, withPlaceholder){
+        if(!url){
+            return withPlaceholder ? '<div class="video-wrap"><div class="no-video">Project video coming soon</div></div>' : '';
+        }
+        var yt = url.match(/(?:youtube\.com\/(?:watch\?v=|embed\/)|youtu\.be\/)([\w-]{11})/);
+        if(yt){
+            return '<div class="video-wrap"><iframe src="https://www.youtube.com/embed/' + yt[1] +
+                   '" title="Project video" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>';
+        }
+        return '<div class="video-wrap"><video controls preload="metadata"><source src="' + esc(url) +
+               '" type="video/mp4">Your browser does not support the video tag.</video></div>';
+    }
+
+    function render(id){
+        var d = DOCS[id];
+        var n = 0;
+        function head(t){ n++; return '<p><strong>' + n + '. ' + esc(t) + '</strong></p>'; }
+
+        var html = '<button class="doc-close" type="button">Close ✕</button>';
+        html += '<h1>' + esc(d.title) + '</h1>';
+        if(d.ascii && d.ascii.length) html += '<pre class="ascii">' + esc(d.ascii.join('\n')) + '</pre>';
+        html += '<h2>' + esc(d.category) + '</h2>';
+
+        if(d.overview) html += '<p>' + esc(d.overview) + '</p>';
+        html += videoHTML(d.video, !(d.videos && d.videos.length));
+
+        if(d.problem) html += head('Problem') + '<p>' + esc(d.problem) + '</p>';
+
+        if(d.math && d.math.length){
+            html += head('Mathematical Foundation');
+            d.math.forEach(function(m){
+                html += '<h3>' + esc(m.title) + '</h3><p class="math">\\[' + esc(m.tex) + '\\]</p>';
+            });
+        }
+
+        if(d.features && d.features.length) html += head('Key Features') + list('ol', d.features);
+        if(d.approach && d.approach.length) html += head('Approach') + list('ol', d.approach);
+        if(d.results && d.results.length)   html += head('Results') + list('ol', d.results);
+
+        if(d.videos && d.videos.length){
+            html += head('Model Demonstrations');
+            d.videos.forEach(function(v){
+                html += '<h2>' + esc(v.label) + '</h2>' + videoHTML(v.src, true);
+            });
+        }
+
+        if(d.tech && d.tech.length) html += head('Tech Stack') + '<p>' + d.tech.map(esc).join(', ') + '</p>';
+
+        var links = '';
+        (d.extra || []).forEach(function(l){
+            links += '<a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.label) + '</a>';
+        });
+        if(links) html += '<div class="doc-links">' + links + '</div>';
+
+        panel.innerHTML = html;
+        panel.querySelector('.doc-close').addEventListener('click', close);
+
+        // Typeset the equations once the panel is in the page
+        if(window.MathJax && MathJax.Hub){
+            MathJax.Hub.Queue(['Typeset', MathJax.Hub, panel]);
+        }
+    }
+
+    function setActive(id){
+        document.querySelectorAll('#vanilla .project-item').forEach(function(row){
+            row.classList.toggle('active', row.getAttribute('data-id') === id);
+        });
+    }
+
+    function open(id){
+        openId = id;
+        var row = document.querySelector('#vanilla .project-item[data-id="' + id + '"]');
+        row.after(panel);          // place the panel directly below this project
+        render(id);
+        panel.classList.add('open');
+        setActive(id);
+        panel.scrollIntoView({ behavior:'smooth', block:'nearest' });
+    }
+
+    function close(){
+        openId = null;
+        panel.classList.remove('open');
+        panel.innerHTML = '';      // also stops any playing video
+        panel.remove();
+        setActive(null);
+    }
+
+    document.querySelectorAll('#vanilla .doc-btn').forEach(function(btn){
+        btn.addEventListener('click', function(){
+            var id = btn.getAttribute('data-doc');
+            if(openId === id){ close(); } else { open(id); }
+        });
+    });
+
+    document.addEventListener('keydown', function(e){
+        if(e.key === 'Escape' && openId) close();
+    });
+})();
+</script>
+
 </section>
-    
+
+
+
+
 
 
     <section></section>
@@ -3714,74 +4112,117 @@ color: #A6E22E;
 <br>
 
 
-
 <section id="quantum" class="container my-5">
-  <style>
-      #quantum {
-          background: #070707;
-          padding: 2rem;
-          max-width: 1200px;
-          margin: 0 auto;
-          border-radius: 15px; 
-          box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.2); 
-      }
+ 
+<style>
+    #quantum {
+        background: #F4F1EA;
+        color: #303030;
+        padding: 3rem;
+        max-width: 1200px;
+        margin: 0 auto;
+        border-radius: 4px;
+        box-shadow: 0px 8px 30px rgba(0, 0, 0, 0.3);
+        box-sizing: border-box;
+        font-family: Georgia, "Times New Roman", serif;
+    }
 
-      #quantum h1 {
-      column-span: all;
-      font-size: 8vw; 
-      margin: 0.5rem 0 2rem 0;
-      text-align: center;
-      text-transform: uppercase;
-      border-bottom: 0.5rem solid rgb(255, 255, 255);
-      font-weight: 900;
-      }
+    #quantum h1 {
+        column-span: all;
+        font-size: 8vw;
+        margin: 0.5rem 0 2.5rem 0;
+        text-align: center;
+        text-transform: uppercase;
+        border-bottom: 2px solid #C9C2B5;
+        padding-bottom: 1.5rem;
+        font-weight: 900;
+        color: #171717;
+        letter-spacing: -1.5px;
+        line-height: 1.1;
+    }
 
-      @media screen and (min-width: 1200px) {
-      #quantum h1 {
-      font-size: 80px; 
-      }
-      }
+    @media screen and (min-width: 1200px) {
+        #quantum h1 {
+            font-size: 80px;
+        }
+    }
 
-      #quantum h2 {
-          color: rgb(240, 63, 63);
-          font-size: 2rem;
-          line-height: 100%;
-      }
+    #quantum h2 {
+        color: #9B343B;
+        font-size: 1.8rem;
+        line-height: 1.3;
+        margin-bottom: 1rem;
+        font-weight: 700;
+    }
 
-      #quantum p {
-          margin: 0 0 1.5rem 0;
-      }
+    #quantum p {
+        margin: 0 0 1.5rem 0;
+        color: #303030;
+        font-size: 1.05rem;
+        line-height: 1.85;
+        text-align: left;
+        overflow-wrap: break-word;
+        hyphens: auto;
+    }
 
-      #quantum h1 + p::first-letter,
-      #quantum h2 + p::first-letter {
-          color: beige;
-          background-color: black;
-          border-radius: 4px;
-          box-shadow: 3px 3px 0 rgb(99, 84, 236);
-          font-size: 250%;
-          padding: 0 0.5rem;
-          margin-right: 0.75rem;
-          float: left;
-          transition: 1s;
-      }
+    #quantum h1 + p::first-letter,
+    #quantum h2 + p::first-letter {
+        color: #F4F1EA;
+        background-color: #252525;
+        border-radius: 2px;
+        box-shadow: 3px 3px 0 #9B343B;
+        font-size: 250%;
+        padding: 0 0.5rem;
+        margin-right: 0.75rem;
+        float: left;
+        transition: 1s;
+    }
 
-      #quantum h2 + p {
-          margin-top: 1rem;
-      }
+    #quantum h2 + p {
+        margin-top: 1rem;
+    }
 
-      #quantum article {
-          columns: 25ch auto;
-          gap: 1rem;
-         
-          padding-bottom: 2rem;
-      }
+    #quantum article {
+        columns: 25ch auto;
+        gap: 2.5rem;
+        padding-bottom: 2rem;
+        column-fill: balance;
+    }
 
-      #quantum aside {
-          font-size: 0.8rem;
-          font-style: italic;
-          margin-left: 1rem;
-      }
-  </style>
+    #quantum aside {
+        font-size: 0.85rem;
+        font-style: italic;
+        margin-left: 1rem;
+        color: #777166;
+        line-height: 1.6;
+    }
+
+    @media screen and (max-width: 768px) {
+        #quantum {
+            padding: 1.5rem;
+        }
+
+        #quantum h1 {
+            font-size: 9vw;
+            margin-bottom: 1.5rem;
+        }
+
+        #quantum h2 {
+            font-size: 1.5rem;
+        }
+
+        #quantum p {
+            font-size: 1rem;
+            line-height: 1.75;
+        }
+
+        #quantum article {
+            columns: 1;
+            gap: 1rem;
+        }
+    }
+</style>
+
   
   <article>
   <h1>QUANTUM COMPUTING</h1>
