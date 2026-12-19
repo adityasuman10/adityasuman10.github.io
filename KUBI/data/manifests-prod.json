@@ -1,0 +1,4243 @@
+[
+  {
+    "apiVersion": "v1",
+    "kind": "Node",
+    "metadata": {
+      "name": "ip-10-42-1-23.ec2.internal",
+      "ageMin": 87840,
+      "labels": {
+        "kubernetes.io/hostname": "ip-10-42-1-23.ec2.internal",
+        "kubernetes.io/os": "linux",
+        "kubernetes.io/arch": "amd64",
+        "node.kubernetes.io/instance-type": "m6i.2xlarge",
+        "topology.kubernetes.io/zone": "us-east-1a",
+        "topology.kubernetes.io/region": "us-east-1",
+        "eks.amazonaws.com/nodegroup": "general-m6i",
+        "eks.amazonaws.com/capacityType": "ON_DEMAND"
+      }
+    },
+    "spec": { "providerID": "aws:///us-east-1a/i-00000000e5fd460d" },
+    "status": {
+      "capacity": {
+        "cpu": "8",
+        "memory": "32Gi",
+        "pods": "58",
+        "ephemeral-storage": "104845292Ki"
+      },
+      "allocatable": { "cpu": "7910m", "memory": "30146Mi", "pods": "58" },
+      "conditions": [
+        {
+          "type": "MemoryPressure",
+          "status": "False",
+          "reason": "KubeletHasSufficientMemory",
+          "message": "kubelet has sufficient memory available"
+        },
+        {
+          "type": "DiskPressure",
+          "status": "False",
+          "reason": "KubeletHasNoDiskPressure",
+          "message": "kubelet has no disk pressure"
+        },
+        {
+          "type": "PIDPressure",
+          "status": "False",
+          "reason": "KubeletHasSufficientPID",
+          "message": "kubelet has sufficient PID available"
+        },
+        {
+          "type": "Ready",
+          "status": "True",
+          "reason": "KubeletReady",
+          "message": "kubelet is posting ready status"
+        }
+      ],
+      "addresses": [
+        { "type": "InternalIP", "address": "10.42.1.23" },
+        { "type": "Hostname", "address": "ip-10-42-1-23.ec2.internal" }
+      ],
+      "nodeInfo": {
+        "kubeletVersion": "v1.31.4-eks-aeac579",
+        "osImage": "Amazon Linux 2023.6.20241121",
+        "kernelVersion": "6.1.115-126.197.amzn2023.x86_64",
+        "containerRuntimeVersion": "containerd://1.7.23",
+        "architecture": "amd64"
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Node",
+    "metadata": {
+      "name": "ip-10-42-2-141.ec2.internal",
+      "ageMin": 87840,
+      "labels": {
+        "kubernetes.io/hostname": "ip-10-42-2-141.ec2.internal",
+        "kubernetes.io/os": "linux",
+        "kubernetes.io/arch": "amd64",
+        "node.kubernetes.io/instance-type": "m6i.2xlarge",
+        "topology.kubernetes.io/zone": "us-east-1b",
+        "topology.kubernetes.io/region": "us-east-1",
+        "eks.amazonaws.com/nodegroup": "general-m6i",
+        "eks.amazonaws.com/capacityType": "ON_DEMAND"
+      }
+    },
+    "spec": { "providerID": "aws:///us-east-1b/i-00000000f72f3c02" },
+    "status": {
+      "capacity": {
+        "cpu": "8",
+        "memory": "32Gi",
+        "pods": "58",
+        "ephemeral-storage": "104845292Ki"
+      },
+      "allocatable": { "cpu": "7910m", "memory": "30146Mi", "pods": "58" },
+      "conditions": [
+        {
+          "type": "MemoryPressure",
+          "status": "False",
+          "reason": "KubeletHasSufficientMemory",
+          "message": "kubelet has sufficient memory available"
+        },
+        {
+          "type": "DiskPressure",
+          "status": "False",
+          "reason": "KubeletHasNoDiskPressure",
+          "message": "kubelet has no disk pressure"
+        },
+        {
+          "type": "PIDPressure",
+          "status": "False",
+          "reason": "KubeletHasSufficientPID",
+          "message": "kubelet has sufficient PID available"
+        },
+        {
+          "type": "Ready",
+          "status": "True",
+          "reason": "KubeletReady",
+          "message": "kubelet is posting ready status"
+        }
+      ],
+      "addresses": [
+        { "type": "InternalIP", "address": "10.42.2.141" },
+        { "type": "Hostname", "address": "ip-10-42-2-141.ec2.internal" }
+      ],
+      "nodeInfo": {
+        "kubeletVersion": "v1.31.4-eks-aeac579",
+        "osImage": "Amazon Linux 2023.6.20241121",
+        "kernelVersion": "6.1.115-126.197.amzn2023.x86_64",
+        "containerRuntimeVersion": "containerd://1.7.23",
+        "architecture": "amd64"
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Node",
+    "metadata": {
+      "name": "ip-10-42-3-77.ec2.internal",
+      "ageMin": 87840,
+      "labels": {
+        "kubernetes.io/hostname": "ip-10-42-3-77.ec2.internal",
+        "kubernetes.io/os": "linux",
+        "kubernetes.io/arch": "amd64",
+        "node.kubernetes.io/instance-type": "m6i.2xlarge",
+        "topology.kubernetes.io/zone": "us-east-1c",
+        "topology.kubernetes.io/region": "us-east-1",
+        "eks.amazonaws.com/nodegroup": "general-m6i",
+        "eks.amazonaws.com/capacityType": "ON_DEMAND"
+      }
+    },
+    "spec": { "providerID": "aws:///us-east-1c/i-0000000035eebeda" },
+    "status": {
+      "capacity": {
+        "cpu": "8",
+        "memory": "32Gi",
+        "pods": "58",
+        "ephemeral-storage": "104845292Ki"
+      },
+      "allocatable": { "cpu": "7910m", "memory": "30146Mi", "pods": "58" },
+      "conditions": [
+        {
+          "type": "MemoryPressure",
+          "status": "False",
+          "reason": "KubeletHasSufficientMemory",
+          "message": "kubelet has sufficient memory available"
+        },
+        {
+          "type": "DiskPressure",
+          "status": "False",
+          "reason": "KubeletHasNoDiskPressure",
+          "message": "kubelet has no disk pressure"
+        },
+        {
+          "type": "PIDPressure",
+          "status": "False",
+          "reason": "KubeletHasSufficientPID",
+          "message": "kubelet has sufficient PID available"
+        },
+        {
+          "type": "Ready",
+          "status": "True",
+          "reason": "KubeletReady",
+          "message": "kubelet is posting ready status"
+        }
+      ],
+      "addresses": [
+        { "type": "InternalIP", "address": "10.42.3.77" },
+        { "type": "Hostname", "address": "ip-10-42-3-77.ec2.internal" }
+      ],
+      "nodeInfo": {
+        "kubeletVersion": "v1.31.4-eks-aeac579",
+        "osImage": "Amazon Linux 2023.6.20241121",
+        "kernelVersion": "6.1.115-126.197.amzn2023.x86_64",
+        "containerRuntimeVersion": "containerd://1.7.23",
+        "architecture": "amd64"
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Node",
+    "metadata": {
+      "name": "ip-10-42-4-208.ec2.internal",
+      "ageMin": 27360,
+      "labels": {
+        "kubernetes.io/hostname": "ip-10-42-4-208.ec2.internal",
+        "kubernetes.io/os": "linux",
+        "kubernetes.io/arch": "amd64",
+        "node.kubernetes.io/instance-type": "m6i.2xlarge",
+        "topology.kubernetes.io/zone": "us-east-1a",
+        "topology.kubernetes.io/region": "us-east-1",
+        "eks.amazonaws.com/nodegroup": "general-m6i",
+        "eks.amazonaws.com/capacityType": "ON_DEMAND"
+      }
+    },
+    "spec": { "providerID": "aws:///us-east-1a/i-0000000067990a5b" },
+    "status": {
+      "capacity": {
+        "cpu": "8",
+        "memory": "32Gi",
+        "pods": "58",
+        "ephemeral-storage": "104845292Ki"
+      },
+      "allocatable": { "cpu": "7910m", "memory": "30146Mi", "pods": "58" },
+      "conditions": [
+        {
+          "type": "MemoryPressure",
+          "status": "False",
+          "reason": "KubeletHasSufficientMemory",
+          "message": "kubelet has sufficient memory available"
+        },
+        {
+          "type": "DiskPressure",
+          "status": "False",
+          "reason": "KubeletHasNoDiskPressure",
+          "message": "kubelet has no disk pressure"
+        },
+        {
+          "type": "PIDPressure",
+          "status": "False",
+          "reason": "KubeletHasSufficientPID",
+          "message": "kubelet has sufficient PID available"
+        },
+        {
+          "type": "Ready",
+          "status": "True",
+          "reason": "KubeletReady",
+          "message": "kubelet is posting ready status"
+        }
+      ],
+      "addresses": [
+        { "type": "InternalIP", "address": "10.42.4.208" },
+        { "type": "Hostname", "address": "ip-10-42-4-208.ec2.internal" }
+      ],
+      "nodeInfo": {
+        "kubeletVersion": "v1.31.4-eks-aeac579",
+        "osImage": "Amazon Linux 2023.6.20241121",
+        "kernelVersion": "6.1.115-126.197.amzn2023.x86_64",
+        "containerRuntimeVersion": "containerd://1.7.23",
+        "architecture": "amd64"
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Node",
+    "metadata": {
+      "name": "ip-10-42-5-12.ec2.internal",
+      "ageMin": 27360,
+      "labels": {
+        "kubernetes.io/hostname": "ip-10-42-5-12.ec2.internal",
+        "kubernetes.io/os": "linux",
+        "kubernetes.io/arch": "amd64",
+        "node.kubernetes.io/instance-type": "m6i.2xlarge",
+        "topology.kubernetes.io/zone": "us-east-1b",
+        "topology.kubernetes.io/region": "us-east-1",
+        "eks.amazonaws.com/nodegroup": "general-m6i",
+        "eks.amazonaws.com/capacityType": "ON_DEMAND"
+      }
+    },
+    "spec": { "providerID": "aws:///us-east-1b/i-0000000036b5b20f" },
+    "status": {
+      "capacity": {
+        "cpu": "8",
+        "memory": "32Gi",
+        "pods": "58",
+        "ephemeral-storage": "104845292Ki"
+      },
+      "allocatable": { "cpu": "7910m", "memory": "30146Mi", "pods": "58" },
+      "conditions": [
+        {
+          "type": "MemoryPressure",
+          "status": "False",
+          "reason": "KubeletHasSufficientMemory",
+          "message": "kubelet has sufficient memory available"
+        },
+        {
+          "type": "DiskPressure",
+          "status": "False",
+          "reason": "KubeletHasNoDiskPressure",
+          "message": "kubelet has no disk pressure"
+        },
+        {
+          "type": "PIDPressure",
+          "status": "False",
+          "reason": "KubeletHasSufficientPID",
+          "message": "kubelet has sufficient PID available"
+        },
+        {
+          "type": "Ready",
+          "status": "True",
+          "reason": "KubeletReady",
+          "message": "kubelet is posting ready status"
+        }
+      ],
+      "addresses": [
+        { "type": "InternalIP", "address": "10.42.5.12" },
+        { "type": "Hostname", "address": "ip-10-42-5-12.ec2.internal" }
+      ],
+      "nodeInfo": {
+        "kubeletVersion": "v1.31.4-eks-aeac579",
+        "osImage": "Amazon Linux 2023.6.20241121",
+        "kernelVersion": "6.1.115-126.197.amzn2023.x86_64",
+        "containerRuntimeVersion": "containerd://1.7.23",
+        "architecture": "amd64"
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Node",
+    "metadata": {
+      "name": "ip-10-42-7-19.ec2.internal",
+      "ageMin": 8640,
+      "labels": {
+        "kubernetes.io/hostname": "ip-10-42-7-19.ec2.internal",
+        "kubernetes.io/os": "linux",
+        "kubernetes.io/arch": "amd64",
+        "node.kubernetes.io/instance-type": "m6i.2xlarge",
+        "topology.kubernetes.io/zone": "us-east-1c",
+        "topology.kubernetes.io/region": "us-east-1",
+        "eks.amazonaws.com/nodegroup": "general-m6i",
+        "eks.amazonaws.com/capacityType": "ON_DEMAND"
+      }
+    },
+    "spec": {
+      "providerID": "aws:///us-east-1c/i-000000000b6ea30c",
+      "taints": [
+        { "key": "node.kubernetes.io/unreachable", "effect": "NoSchedule" },
+        { "key": "node.kubernetes.io/unreachable", "effect": "NoExecute" }
+      ]
+    },
+    "status": {
+      "capacity": {
+        "cpu": "8",
+        "memory": "32Gi",
+        "pods": "58",
+        "ephemeral-storage": "104845292Ki"
+      },
+      "allocatable": { "cpu": "7910m", "memory": "30146Mi", "pods": "58" },
+      "conditions": [
+        {
+          "type": "MemoryPressure",
+          "status": "Unknown",
+          "reason": "NodeStatusUnknown",
+          "message": "Kubelet stopped posting node status."
+        },
+        {
+          "type": "DiskPressure",
+          "status": "Unknown",
+          "reason": "NodeStatusUnknown",
+          "message": "Kubelet stopped posting node status."
+        },
+        {
+          "type": "PIDPressure",
+          "status": "Unknown",
+          "reason": "NodeStatusUnknown",
+          "message": "Kubelet stopped posting node status."
+        },
+        {
+          "type": "Ready",
+          "status": "Unknown",
+          "reason": "NodeStatusUnknown",
+          "message": "Kubelet stopped posting node status."
+        }
+      ],
+      "addresses": [
+        { "type": "InternalIP", "address": "10.42.7.19" },
+        { "type": "Hostname", "address": "ip-10-42-7-19.ec2.internal" }
+      ],
+      "nodeInfo": {
+        "kubeletVersion": "v1.31.4-eks-aeac579",
+        "osImage": "Amazon Linux 2023.6.20241121",
+        "kernelVersion": "6.1.115-126.197.amzn2023.x86_64",
+        "containerRuntimeVersion": "containerd://1.7.23",
+        "architecture": "amd64"
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Node",
+    "metadata": {
+      "name": "ip-10-42-8-54.ec2.internal",
+      "ageMin": 47520,
+      "labels": {
+        "kubernetes.io/hostname": "ip-10-42-8-54.ec2.internal",
+        "kubernetes.io/os": "linux",
+        "kubernetes.io/arch": "amd64",
+        "node.kubernetes.io/instance-type": "r6i.2xlarge",
+        "topology.kubernetes.io/zone": "us-east-1a",
+        "topology.kubernetes.io/region": "us-east-1",
+        "eks.amazonaws.com/nodegroup": "memory-r6i",
+        "eks.amazonaws.com/capacityType": "ON_DEMAND",
+        "tallyway.dev/pool": "stateful"
+      }
+    },
+    "spec": {
+      "providerID": "aws:///us-east-1a/i-0000000049d00ae3",
+      "taints": [
+        { "key": "workload", "value": "stateful", "effect": "NoSchedule" }
+      ]
+    },
+    "status": {
+      "capacity": {
+        "cpu": "8",
+        "memory": "64Gi",
+        "pods": "58",
+        "ephemeral-storage": "104845292Ki"
+      },
+      "allocatable": { "cpu": "7910m", "memory": "60293Mi", "pods": "58" },
+      "conditions": [
+        {
+          "type": "MemoryPressure",
+          "status": "False",
+          "reason": "KubeletHasSufficientMemory",
+          "message": "kubelet has sufficient memory available"
+        },
+        {
+          "type": "DiskPressure",
+          "status": "False",
+          "reason": "KubeletHasNoDiskPressure",
+          "message": "kubelet has no disk pressure"
+        },
+        {
+          "type": "PIDPressure",
+          "status": "False",
+          "reason": "KubeletHasSufficientPID",
+          "message": "kubelet has sufficient PID available"
+        },
+        {
+          "type": "Ready",
+          "status": "True",
+          "reason": "KubeletReady",
+          "message": "kubelet is posting ready status"
+        }
+      ],
+      "addresses": [
+        { "type": "InternalIP", "address": "10.42.8.54" },
+        { "type": "Hostname", "address": "ip-10-42-8-54.ec2.internal" }
+      ],
+      "nodeInfo": {
+        "kubeletVersion": "v1.31.4-eks-aeac579",
+        "osImage": "Amazon Linux 2023.6.20241121",
+        "kernelVersion": "6.1.115-126.197.amzn2023.x86_64",
+        "containerRuntimeVersion": "containerd://1.7.23",
+        "architecture": "amd64"
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Node",
+    "metadata": {
+      "name": "ip-10-42-9-230.ec2.internal",
+      "ageMin": 47520,
+      "labels": {
+        "kubernetes.io/hostname": "ip-10-42-9-230.ec2.internal",
+        "kubernetes.io/os": "linux",
+        "kubernetes.io/arch": "amd64",
+        "node.kubernetes.io/instance-type": "r6i.2xlarge",
+        "topology.kubernetes.io/zone": "us-east-1b",
+        "topology.kubernetes.io/region": "us-east-1",
+        "eks.amazonaws.com/nodegroup": "memory-r6i",
+        "eks.amazonaws.com/capacityType": "ON_DEMAND",
+        "tallyway.dev/pool": "stateful"
+      }
+    },
+    "spec": {
+      "providerID": "aws:///us-east-1b/i-00000000baff151b",
+      "taints": [
+        { "key": "workload", "value": "stateful", "effect": "NoSchedule" }
+      ]
+    },
+    "status": {
+      "capacity": {
+        "cpu": "8",
+        "memory": "64Gi",
+        "pods": "58",
+        "ephemeral-storage": "104845292Ki"
+      },
+      "allocatable": { "cpu": "7910m", "memory": "60293Mi", "pods": "58" },
+      "conditions": [
+        {
+          "type": "MemoryPressure",
+          "status": "False",
+          "reason": "KubeletHasSufficientMemory",
+          "message": "kubelet has sufficient memory available"
+        },
+        {
+          "type": "DiskPressure",
+          "status": "False",
+          "reason": "KubeletHasNoDiskPressure",
+          "message": "kubelet has no disk pressure"
+        },
+        {
+          "type": "PIDPressure",
+          "status": "False",
+          "reason": "KubeletHasSufficientPID",
+          "message": "kubelet has sufficient PID available"
+        },
+        {
+          "type": "Ready",
+          "status": "True",
+          "reason": "KubeletReady",
+          "message": "kubelet is posting ready status"
+        }
+      ],
+      "addresses": [
+        { "type": "InternalIP", "address": "10.42.9.230" },
+        { "type": "Hostname", "address": "ip-10-42-9-230.ec2.internal" }
+      ],
+      "nodeInfo": {
+        "kubeletVersion": "v1.31.4-eks-aeac579",
+        "osImage": "Amazon Linux 2023.6.20241121",
+        "kernelVersion": "6.1.115-126.197.amzn2023.x86_64",
+        "containerRuntimeVersion": "containerd://1.7.23",
+        "architecture": "amd64"
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Node",
+    "metadata": {
+      "name": "ip-10-42-6-99.ec2.internal",
+      "ageMin": 87840,
+      "labels": {
+        "kubernetes.io/hostname": "ip-10-42-6-99.ec2.internal",
+        "kubernetes.io/os": "linux",
+        "kubernetes.io/arch": "amd64",
+        "node.kubernetes.io/instance-type": "m6i.2xlarge",
+        "topology.kubernetes.io/zone": "us-east-1c",
+        "topology.kubernetes.io/region": "us-east-1",
+        "eks.amazonaws.com/nodegroup": "general-m6i",
+        "eks.amazonaws.com/capacityType": "ON_DEMAND"
+      }
+    },
+    "spec": { "providerID": "aws:///us-east-1c/i-000000007b0b4e61" },
+    "status": {
+      "capacity": {
+        "cpu": "8",
+        "memory": "32Gi",
+        "pods": "58",
+        "ephemeral-storage": "104845292Ki"
+      },
+      "allocatable": { "cpu": "7910m", "memory": "30146Mi", "pods": "58" },
+      "conditions": [
+        {
+          "type": "MemoryPressure",
+          "status": "False",
+          "reason": "KubeletHasSufficientMemory",
+          "message": "kubelet has sufficient memory available"
+        },
+        {
+          "type": "DiskPressure",
+          "status": "False",
+          "reason": "KubeletHasNoDiskPressure",
+          "message": "kubelet has no disk pressure"
+        },
+        {
+          "type": "PIDPressure",
+          "status": "False",
+          "reason": "KubeletHasSufficientPID",
+          "message": "kubelet has sufficient PID available"
+        },
+        {
+          "type": "Ready",
+          "status": "True",
+          "reason": "KubeletReady",
+          "message": "kubelet is posting ready status"
+        }
+      ],
+      "addresses": [
+        { "type": "InternalIP", "address": "10.42.6.99" },
+        { "type": "Hostname", "address": "ip-10-42-6-99.ec2.internal" }
+      ],
+      "nodeInfo": {
+        "kubeletVersion": "v1.31.4-eks-aeac579",
+        "osImage": "Amazon Linux 2023.6.20241121",
+        "kernelVersion": "6.1.115-126.197.amzn2023.x86_64",
+        "containerRuntimeVersion": "containerd://1.7.23",
+        "architecture": "amd64"
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Namespace",
+    "metadata": {
+      "name": "kube-system",
+      "ageMin": 593280,
+      "labels": {
+        "kubernetes.io/metadata.name": "kube-system",
+        "pod-security.kubernetes.io/enforce": "privileged",
+        "tallyway.dev/team": "platform"
+      }
+    },
+    "spec": { "finalizers": ["kubernetes"] }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Namespace",
+    "metadata": {
+      "name": "platform",
+      "ageMin": 590400,
+      "labels": {
+        "kubernetes.io/metadata.name": "platform",
+        "pod-security.kubernetes.io/enforce": "baseline",
+        "tallyway.dev/team": "platform"
+      }
+    },
+    "spec": { "finalizers": ["kubernetes"] }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Namespace",
+    "metadata": {
+      "name": "cert-manager",
+      "ageMin": 590400,
+      "labels": {
+        "kubernetes.io/metadata.name": "cert-manager",
+        "pod-security.kubernetes.io/enforce": "baseline",
+        "tallyway.dev/team": "platform"
+      }
+    },
+    "spec": { "finalizers": ["kubernetes"] }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Namespace",
+    "metadata": {
+      "name": "monitoring",
+      "ageMin": 588960,
+      "labels": {
+        "kubernetes.io/metadata.name": "monitoring",
+        "pod-security.kubernetes.io/enforce": "privileged",
+        "tallyway.dev/team": "sre"
+      }
+    },
+    "spec": { "finalizers": ["kubernetes"] }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Namespace",
+    "metadata": {
+      "name": "payments",
+      "ageMin": 558720,
+      "labels": {
+        "kubernetes.io/metadata.name": "payments",
+        "pod-security.kubernetes.io/enforce": "restricted",
+        "tallyway.dev/team": "payments"
+      }
+    },
+    "spec": { "finalizers": ["kubernetes"] }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Namespace",
+    "metadata": {
+      "name": "checkout",
+      "ageMin": 534240,
+      "labels": {
+        "kubernetes.io/metadata.name": "checkout",
+        "pod-security.kubernetes.io/enforce": "baseline",
+        "tallyway.dev/team": "checkout"
+      }
+    },
+    "spec": { "finalizers": ["kubernetes"] }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Namespace",
+    "metadata": {
+      "name": "catalog",
+      "ageMin": 534240,
+      "labels": {
+        "kubernetes.io/metadata.name": "catalog",
+        "pod-security.kubernetes.io/enforce": "baseline",
+        "tallyway.dev/team": "catalog"
+      }
+    },
+    "spec": { "finalizers": ["kubernetes"] }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Namespace",
+    "metadata": {
+      "name": "search",
+      "ageMin": 293760,
+      "labels": {
+        "kubernetes.io/metadata.name": "search",
+        "pod-security.kubernetes.io/enforce": "baseline",
+        "tallyway.dev/team": "discovery"
+      }
+    },
+    "spec": { "finalizers": ["kubernetes"] }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Namespace",
+    "metadata": {
+      "name": "identity",
+      "ageMin": 518400,
+      "labels": {
+        "kubernetes.io/metadata.name": "identity",
+        "pod-security.kubernetes.io/enforce": "restricted",
+        "tallyway.dev/team": "identity"
+      }
+    },
+    "spec": { "finalizers": ["kubernetes"] }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Namespace",
+    "metadata": {
+      "name": "analytics",
+      "ageMin": 138240,
+      "labels": {
+        "kubernetes.io/metadata.name": "analytics",
+        "tallyway.dev/team": "data"
+      }
+    },
+    "spec": { "finalizers": ["kubernetes"] }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Namespace",
+    "metadata": {
+      "name": "ci",
+      "ageMin": 432000,
+      "labels": {
+        "kubernetes.io/metadata.name": "ci",
+        "tallyway.dev/team": "platform"
+      }
+    },
+    "spec": { "finalizers": ["kubernetes"] }
+  },
+  {
+    "apiVersion": "storage.k8s.io/v1",
+    "kind": "StorageClass",
+    "metadata": {
+      "name": "gp3",
+      "ageMin": 593280,
+      "annotations": { "storageclass.kubernetes.io/is-default-class": "true" }
+    },
+    "provisioner": "ebs.csi.aws.com",
+    "parameters": { "type": "gp3", "encrypted": "true" },
+    "reclaimPolicy": "Delete",
+    "volumeBindingMode": "WaitForFirstConsumer",
+    "allowVolumeExpansion": true
+  },
+  {
+    "apiVersion": "storage.k8s.io/v1",
+    "kind": "StorageClass",
+    "metadata": { "name": "gp3-retain", "ageMin": 547200 },
+    "provisioner": "ebs.csi.aws.com",
+    "parameters": { "type": "gp3", "encrypted": "true", "iops": "6000" },
+    "reclaimPolicy": "Retain",
+    "volumeBindingMode": "WaitForFirstConsumer",
+    "allowVolumeExpansion": true
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "DaemonSet",
+    "metadata": {
+      "name": "aws-node",
+      "ageMin": 593280,
+      "namespace": "kube-system",
+      "labels": { "app.kubernetes.io/name": "aws-node", "k8s-app": "aws-node" }
+    },
+    "spec": {
+      "selector": { "matchLabels": { "app.kubernetes.io/name": "aws-node" } },
+      "template": {
+        "metadata": { "labels": { "app.kubernetes.io/name": "aws-node" } },
+        "spec": {
+          "containers": [
+            {
+              "name": "aws-node",
+              "image": "602401143452.dkr.ecr.us-east-1.amazonaws.com/amazon-k8s-cni:v1.19.0-eksbuild.1",
+              "imagePullPolicy": "IfNotPresent",
+              "resources": { "requests": { "cpu": "25m", "memory": "64Mi" } },
+              "securityContext": { "privileged": true }
+            }
+          ],
+          "serviceAccountName": "aws-node",
+          "tolerations": [{ "operator": "Exists" }],
+          "hostNetwork": true,
+          "priorityClassName": "system-node-critical"
+        }
+      },
+      "updateStrategy": {
+        "type": "RollingUpdate",
+        "rollingUpdate": { "maxUnavailable": 1 }
+      }
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "DaemonSet",
+    "metadata": {
+      "name": "kube-proxy",
+      "ageMin": 593280,
+      "namespace": "kube-system",
+      "labels": {
+        "app.kubernetes.io/name": "kube-proxy",
+        "k8s-app": "kube-proxy"
+      }
+    },
+    "spec": {
+      "selector": { "matchLabels": { "app.kubernetes.io/name": "kube-proxy" } },
+      "template": {
+        "metadata": { "labels": { "app.kubernetes.io/name": "kube-proxy" } },
+        "spec": {
+          "containers": [
+            {
+              "name": "kube-proxy",
+              "image": "602401143452.dkr.ecr.us-east-1.amazonaws.com/eks/kube-proxy:v1.31.3-minimal-eksbuild.2",
+              "imagePullPolicy": "IfNotPresent",
+              "resources": { "requests": { "cpu": "100m", "memory": "64Mi" } },
+              "securityContext": { "privileged": true }
+            }
+          ],
+          "serviceAccountName": "kube-proxy",
+          "tolerations": [{ "operator": "Exists" }],
+          "hostNetwork": true,
+          "priorityClassName": "system-node-critical"
+        }
+      },
+      "updateStrategy": {
+        "type": "RollingUpdate",
+        "rollingUpdate": { "maxUnavailable": 1 }
+      }
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "DaemonSet",
+    "metadata": {
+      "name": "ebs-csi-node",
+      "ageMin": 432000,
+      "namespace": "kube-system",
+      "labels": { "app.kubernetes.io/name": "ebs-csi-node" }
+    },
+    "spec": {
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "ebs-csi-node" }
+      },
+      "template": {
+        "metadata": { "labels": { "app.kubernetes.io/name": "ebs-csi-node" } },
+        "spec": {
+          "containers": [
+            {
+              "name": "ebs-plugin",
+              "image": "public.ecr.aws/ebs-csi-driver/aws-ebs-csi-driver:v1.37.0",
+              "imagePullPolicy": "IfNotPresent",
+              "resources": {
+                "requests": { "cpu": "10m", "memory": "40Mi" },
+                "limits": { "memory": "256Mi" }
+              },
+              "securityContext": { "privileged": true }
+            }
+          ],
+          "serviceAccountName": "ebs-csi-node-sa",
+          "tolerations": [{ "operator": "Exists" }]
+        }
+      },
+      "updateStrategy": {
+        "type": "RollingUpdate",
+        "rollingUpdate": { "maxUnavailable": 1 }
+      }
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "Deployment",
+    "metadata": {
+      "name": "coredns",
+      "ageMin": 593280,
+      "namespace": "kube-system",
+      "labels": { "app.kubernetes.io/name": "coredns", "k8s-app": "kube-dns" }
+    },
+    "spec": {
+      "replicas": 2,
+      "revisionHistoryLimit": 10,
+      "progressDeadlineSeconds": 600,
+      "selector": { "matchLabels": { "app.kubernetes.io/name": "coredns" } },
+      "strategy": {
+        "type": "RollingUpdate",
+        "rollingUpdate": { "maxSurge": 1, "maxUnavailable": 0 }
+      },
+      "template": {
+        "metadata": { "labels": { "app.kubernetes.io/name": "coredns" } },
+        "spec": {
+          "containers": [
+            {
+              "name": "coredns",
+              "image": "registry.k8s.io/coredns/coredns:v1.11.3",
+              "imagePullPolicy": "IfNotPresent",
+              "ports": [
+                { "name": "http", "containerPort": 53, "protocol": "TCP" }
+              ],
+              "resources": {
+                "requests": { "cpu": "100m", "memory": "70Mi" },
+                "limits": { "memory": "170Mi" }
+              },
+              "securityContext": {
+                "runAsNonRoot": true,
+                "allowPrivilegeEscalation": false,
+                "readOnlyRootFilesystem": true,
+                "capabilities": { "drop": ["ALL"] }
+              }
+            }
+          ],
+          "serviceAccountName": "coredns",
+          "priorityClassName": "system-cluster-critical"
+        }
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Service",
+    "metadata": {
+      "name": "kube-dns",
+      "ageMin": 593280,
+      "namespace": "kube-system",
+      "labels": { "k8s-app": "kube-dns" }
+    },
+    "spec": {
+      "type": "ClusterIP",
+      "selector": { "app.kubernetes.io/name": "coredns" },
+      "ports": [
+        { "name": "tcp", "port": 53, "targetPort": 53, "protocol": "TCP" }
+      ],
+      "clusterIP": "172.20.0.10"
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "Deployment",
+    "metadata": {
+      "name": "metrics-server",
+      "ageMin": 432000,
+      "namespace": "kube-system",
+      "labels": { "app.kubernetes.io/name": "metrics-server" }
+    },
+    "spec": {
+      "replicas": 1,
+      "revisionHistoryLimit": 10,
+      "progressDeadlineSeconds": 600,
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "metrics-server" }
+      },
+      "strategy": {
+        "type": "RollingUpdate",
+        "rollingUpdate": { "maxSurge": 1, "maxUnavailable": 0 }
+      },
+      "template": {
+        "metadata": {
+          "labels": { "app.kubernetes.io/name": "metrics-server" }
+        },
+        "spec": {
+          "containers": [
+            {
+              "name": "metrics-server",
+              "image": "registry.k8s.io/metrics-server/metrics-server:v0.7.2",
+              "imagePullPolicy": "IfNotPresent",
+              "ports": [
+                { "name": "http", "containerPort": 10250, "protocol": "TCP" }
+              ],
+              "resources": { "requests": { "cpu": "100m", "memory": "200Mi" } },
+              "securityContext": {
+                "runAsNonRoot": true,
+                "allowPrivilegeEscalation": false,
+                "readOnlyRootFilesystem": true,
+                "capabilities": { "drop": ["ALL"] }
+              }
+            }
+          ],
+          "serviceAccountName": "metrics-server"
+        }
+      }
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "Deployment",
+    "metadata": {
+      "name": "ebs-csi-controller",
+      "ageMin": 432000,
+      "namespace": "kube-system",
+      "labels": { "app.kubernetes.io/name": "ebs-csi-controller" }
+    },
+    "spec": {
+      "replicas": 2,
+      "revisionHistoryLimit": 10,
+      "progressDeadlineSeconds": 600,
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "ebs-csi-controller" }
+      },
+      "strategy": {
+        "type": "RollingUpdate",
+        "rollingUpdate": { "maxSurge": 1, "maxUnavailable": 0 }
+      },
+      "template": {
+        "metadata": {
+          "labels": { "app.kubernetes.io/name": "ebs-csi-controller" }
+        },
+        "spec": {
+          "containers": [
+            {
+              "name": "ebs-plugin",
+              "image": "public.ecr.aws/ebs-csi-driver/aws-ebs-csi-driver:v1.37.0",
+              "imagePullPolicy": "IfNotPresent",
+              "resources": {
+                "requests": { "cpu": "10m", "memory": "40Mi" },
+                "limits": { "memory": "256Mi" }
+              },
+              "securityContext": {
+                "runAsNonRoot": true,
+                "allowPrivilegeEscalation": false,
+                "readOnlyRootFilesystem": true,
+                "capabilities": { "drop": ["ALL"] }
+              }
+            }
+          ],
+          "serviceAccountName": "ebs-csi-controller-sa"
+        }
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ServiceAccount",
+    "metadata": {
+      "name": "aws-node",
+      "ageMin": 593280,
+      "namespace": "kube-system"
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ServiceAccount",
+    "metadata": {
+      "name": "kube-proxy",
+      "ageMin": 593280,
+      "namespace": "kube-system"
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ServiceAccount",
+    "metadata": {
+      "name": "coredns",
+      "ageMin": 593280,
+      "namespace": "kube-system"
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ServiceAccount",
+    "metadata": {
+      "name": "metrics-server",
+      "ageMin": 593280,
+      "namespace": "kube-system"
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ServiceAccount",
+    "metadata": {
+      "name": "ebs-csi-controller-sa",
+      "ageMin": 593280,
+      "namespace": "kube-system"
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ServiceAccount",
+    "metadata": {
+      "name": "ebs-csi-node-sa",
+      "ageMin": 593280,
+      "namespace": "kube-system"
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "Deployment",
+    "metadata": {
+      "name": "ingress-nginx-controller",
+      "ageMin": 590400,
+      "namespace": "platform",
+      "labels": {
+        "app.kubernetes.io/name": "ingress-nginx",
+        "app.kubernetes.io/instance": "ingress-nginx",
+        "app.kubernetes.io/managed-by": "Helm",
+        "helm.sh/chart": "ingress-nginx-4.11.3"
+      },
+      "annotations": {
+        "meta.helm.sh/release-name": "ingress-nginx",
+        "meta.helm.sh/release-namespace": "platform"
+      }
+    },
+    "spec": {
+      "replicas": 3,
+      "revisionHistoryLimit": 10,
+      "progressDeadlineSeconds": 600,
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "ingress-nginx" }
+      },
+      "strategy": {
+        "type": "RollingUpdate",
+        "rollingUpdate": { "maxSurge": 1, "maxUnavailable": 0 }
+      },
+      "template": {
+        "metadata": { "labels": { "app.kubernetes.io/name": "ingress-nginx" } },
+        "spec": {
+          "containers": [
+            {
+              "name": "controller",
+              "image": "registry.k8s.io/ingress-nginx/controller:v1.11.3",
+              "imagePullPolicy": "IfNotPresent",
+              "ports": [
+                { "name": "https", "containerPort": 443, "protocol": "TCP" }
+              ],
+              "resources": {
+                "requests": { "cpu": "200m", "memory": "256Mi" },
+                "limits": { "memory": "512Mi" }
+              },
+              "securityContext": {
+                "runAsNonRoot": true,
+                "runAsUser": 101,
+                "allowPrivilegeEscalation": false,
+                "capabilities": { "drop": ["ALL"], "add": ["NET_BIND_SERVICE"] }
+              }
+            }
+          ],
+          "serviceAccountName": "ingress-nginx"
+        }
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Service",
+    "metadata": {
+      "name": "ingress-nginx-controller",
+      "ageMin": 590400,
+      "namespace": "platform",
+      "labels": {
+        "app.kubernetes.io/name": "ingress-nginx",
+        "app.kubernetes.io/instance": "ingress-nginx",
+        "app.kubernetes.io/managed-by": "Helm",
+        "helm.sh/chart": "ingress-nginx-4.11.3"
+      },
+      "annotations": {
+        "meta.helm.sh/release-name": "ingress-nginx",
+        "meta.helm.sh/release-namespace": "platform",
+        "service.beta.kubernetes.io/aws-load-balancer-type": "nlb",
+        "service.beta.kubernetes.io/aws-load-balancer-scheme": "internet-facing"
+      }
+    },
+    "spec": {
+      "type": "LoadBalancer",
+      "selector": { "app.kubernetes.io/name": "ingress-nginx" },
+      "ports": [
+        { "name": "tcp", "port": 443, "targetPort": 443, "protocol": "TCP" }
+      ],
+      "externalTrafficPolicy": "Local"
+    },
+    "status": {
+      "loadBalancer": {
+        "ingress": [
+          {
+            "hostname": "a3f1e0c9b2d84e7f9a1c-1f2e3d4c5b6a7980.elb.us-east-1.amazonaws.com"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ServiceAccount",
+    "metadata": {
+      "name": "ingress-nginx",
+      "ageMin": 590400,
+      "namespace": "platform",
+      "annotations": {
+        "meta.helm.sh/release-name": "ingress-nginx",
+        "meta.helm.sh/release-namespace": "platform"
+      }
+    }
+  },
+  {
+    "apiVersion": "policy/v1",
+    "kind": "PodDisruptionBudget",
+    "metadata": {
+      "name": "ingress-nginx-controller",
+      "ageMin": 590400,
+      "namespace": "platform",
+      "labels": {
+        "app.kubernetes.io/name": "ingress-nginx",
+        "app.kubernetes.io/instance": "ingress-nginx",
+        "app.kubernetes.io/managed-by": "Helm",
+        "helm.sh/chart": "ingress-nginx-4.11.3"
+      },
+      "annotations": {
+        "meta.helm.sh/release-name": "ingress-nginx",
+        "meta.helm.sh/release-namespace": "platform"
+      }
+    },
+    "spec": {
+      "minAvailable": 2,
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "ingress-nginx" }
+      }
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "Deployment",
+    "metadata": {
+      "name": "cert-manager",
+      "ageMin": 590400,
+      "namespace": "cert-manager",
+      "labels": {
+        "app.kubernetes.io/name": "cert-manager",
+        "app.kubernetes.io/instance": "cert-manager",
+        "app.kubernetes.io/managed-by": "Helm",
+        "helm.sh/chart": "cert-manager-v1.16.1"
+      },
+      "annotations": {
+        "meta.helm.sh/release-name": "cert-manager",
+        "meta.helm.sh/release-namespace": "cert-manager"
+      }
+    },
+    "spec": {
+      "replicas": 1,
+      "revisionHistoryLimit": 10,
+      "progressDeadlineSeconds": 600,
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "cert-manager" }
+      },
+      "strategy": {
+        "type": "RollingUpdate",
+        "rollingUpdate": { "maxSurge": 1, "maxUnavailable": 0 }
+      },
+      "template": {
+        "metadata": { "labels": { "app.kubernetes.io/name": "cert-manager" } },
+        "spec": {
+          "containers": [
+            {
+              "name": "controller",
+              "image": "quay.io/jetstack/cert-manager-controller:v1.16.1",
+              "imagePullPolicy": "IfNotPresent",
+              "resources": {
+                "requests": { "cpu": "10m", "memory": "32Mi" },
+                "limits": { "memory": "128Mi" }
+              },
+              "securityContext": {
+                "runAsNonRoot": true,
+                "allowPrivilegeEscalation": false,
+                "readOnlyRootFilesystem": true,
+                "capabilities": { "drop": ["ALL"] }
+              }
+            }
+          ],
+          "serviceAccountName": "cert-manager"
+        }
+      }
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "Deployment",
+    "metadata": {
+      "name": "cert-manager-cainjector",
+      "ageMin": 590400,
+      "namespace": "cert-manager",
+      "labels": {
+        "app.kubernetes.io/name": "cert-manager-cainjector",
+        "app.kubernetes.io/instance": "cert-manager",
+        "app.kubernetes.io/managed-by": "Helm",
+        "helm.sh/chart": "cert-manager-v1.16.1"
+      },
+      "annotations": {
+        "meta.helm.sh/release-name": "cert-manager",
+        "meta.helm.sh/release-namespace": "cert-manager"
+      }
+    },
+    "spec": {
+      "replicas": 1,
+      "revisionHistoryLimit": 10,
+      "progressDeadlineSeconds": 600,
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "cert-manager-cainjector" }
+      },
+      "strategy": {
+        "type": "RollingUpdate",
+        "rollingUpdate": { "maxSurge": 1, "maxUnavailable": 0 }
+      },
+      "template": {
+        "metadata": {
+          "labels": { "app.kubernetes.io/name": "cert-manager-cainjector" }
+        },
+        "spec": {
+          "containers": [
+            {
+              "name": "cainjector",
+              "image": "quay.io/jetstack/cert-manager-controller:v1.16.1",
+              "imagePullPolicy": "IfNotPresent",
+              "resources": {
+                "requests": { "cpu": "10m", "memory": "32Mi" },
+                "limits": { "memory": "128Mi" }
+              },
+              "securityContext": {
+                "runAsNonRoot": true,
+                "allowPrivilegeEscalation": false,
+                "readOnlyRootFilesystem": true,
+                "capabilities": { "drop": ["ALL"] }
+              }
+            }
+          ],
+          "serviceAccountName": "cert-manager"
+        }
+      }
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "Deployment",
+    "metadata": {
+      "name": "cert-manager-webhook",
+      "ageMin": 590400,
+      "namespace": "cert-manager",
+      "labels": {
+        "app.kubernetes.io/name": "cert-manager-webhook",
+        "app.kubernetes.io/instance": "cert-manager",
+        "app.kubernetes.io/managed-by": "Helm",
+        "helm.sh/chart": "cert-manager-v1.16.1"
+      },
+      "annotations": {
+        "meta.helm.sh/release-name": "cert-manager",
+        "meta.helm.sh/release-namespace": "cert-manager"
+      }
+    },
+    "spec": {
+      "replicas": 1,
+      "revisionHistoryLimit": 10,
+      "progressDeadlineSeconds": 600,
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "cert-manager-webhook" }
+      },
+      "strategy": {
+        "type": "RollingUpdate",
+        "rollingUpdate": { "maxSurge": 1, "maxUnavailable": 0 }
+      },
+      "template": {
+        "metadata": {
+          "labels": { "app.kubernetes.io/name": "cert-manager-webhook" }
+        },
+        "spec": {
+          "containers": [
+            {
+              "name": "webhook",
+              "image": "quay.io/jetstack/cert-manager-controller:v1.16.1",
+              "imagePullPolicy": "IfNotPresent",
+              "resources": {
+                "requests": { "cpu": "10m", "memory": "32Mi" },
+                "limits": { "memory": "128Mi" }
+              },
+              "securityContext": {
+                "runAsNonRoot": true,
+                "allowPrivilegeEscalation": false,
+                "readOnlyRootFilesystem": true,
+                "capabilities": { "drop": ["ALL"] }
+              }
+            }
+          ],
+          "serviceAccountName": "cert-manager"
+        }
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ServiceAccount",
+    "metadata": {
+      "name": "cert-manager",
+      "ageMin": 590400,
+      "namespace": "cert-manager",
+      "annotations": {
+        "meta.helm.sh/release-name": "cert-manager",
+        "meta.helm.sh/release-namespace": "cert-manager"
+      }
+    }
+  },
+  {
+    "apiVersion": "apiextensions.k8s.io/v1",
+    "kind": "CustomResourceDefinition",
+    "metadata": {
+      "name": "certificates.cert-manager.io",
+      "ageMin": 588960,
+      "labels": { "app.kubernetes.io/managed-by": "Helm" }
+    },
+    "spec": {
+      "group": "cert-manager.io",
+      "scope": "Namespaced",
+      "names": {
+        "kind": "Certificate",
+        "plural": "certificates",
+        "listKind": "CertificateList"
+      },
+      "versions": [{ "name": "v1", "served": true, "storage": true }]
+    }
+  },
+  {
+    "apiVersion": "apiextensions.k8s.io/v1",
+    "kind": "CustomResourceDefinition",
+    "metadata": {
+      "name": "clusterissuers.cert-manager.io",
+      "ageMin": 588960,
+      "labels": { "app.kubernetes.io/managed-by": "Helm" }
+    },
+    "spec": {
+      "group": "cert-manager.io",
+      "scope": "Cluster",
+      "names": {
+        "kind": "ClusterIssuer",
+        "plural": "clusterissuers",
+        "listKind": "ClusterIssuerList"
+      },
+      "versions": [{ "name": "v1", "served": true, "storage": true }]
+    }
+  },
+  {
+    "apiVersion": "apiextensions.k8s.io/v1",
+    "kind": "CustomResourceDefinition",
+    "metadata": {
+      "name": "issuers.cert-manager.io",
+      "ageMin": 588960,
+      "labels": { "app.kubernetes.io/managed-by": "Helm" }
+    },
+    "spec": {
+      "group": "cert-manager.io",
+      "scope": "Namespaced",
+      "names": {
+        "kind": "Issuer",
+        "plural": "issuers",
+        "listKind": "IssuerList"
+      },
+      "versions": [{ "name": "v1", "served": true, "storage": true }]
+    }
+  },
+  {
+    "apiVersion": "apiextensions.k8s.io/v1",
+    "kind": "CustomResourceDefinition",
+    "metadata": {
+      "name": "servicemonitors.monitoring.coreos.com",
+      "ageMin": 588960,
+      "labels": { "app.kubernetes.io/managed-by": "Helm" }
+    },
+    "spec": {
+      "group": "monitoring.coreos.com",
+      "scope": "Namespaced",
+      "names": {
+        "kind": "ServiceMonitor",
+        "plural": "servicemonitors",
+        "listKind": "ServiceMonitorList"
+      },
+      "versions": [{ "name": "v1", "served": true, "storage": true }]
+    }
+  },
+  {
+    "apiVersion": "apiextensions.k8s.io/v1",
+    "kind": "CustomResourceDefinition",
+    "metadata": {
+      "name": "prometheusrules.monitoring.coreos.com",
+      "ageMin": 588960,
+      "labels": { "app.kubernetes.io/managed-by": "Helm" }
+    },
+    "spec": {
+      "group": "monitoring.coreos.com",
+      "scope": "Namespaced",
+      "names": {
+        "kind": "PrometheusRule",
+        "plural": "prometheusrules",
+        "listKind": "PrometheusRuleList"
+      },
+      "versions": [{ "name": "v1", "served": true, "storage": true }]
+    }
+  },
+  {
+    "apiVersion": "cert-manager.io/v1",
+    "kind": "Certificate",
+    "metadata": {
+      "name": "tallyway-com-tls",
+      "ageMin": 432000,
+      "namespace": "checkout"
+    },
+    "spec": {
+      "secretName": "tallyway-com-tls",
+      "dnsNames": ["tallyway.com", "www.tallyway.com"],
+      "issuerRef": { "kind": "ClusterIssuer", "name": "letsencrypt-prod" },
+      "renewBefore": "360h"
+    },
+    "status": {
+      "notAfterDays": 61,
+      "notBeforeDays": -29,
+      "conditions": [
+        {
+          "type": "Ready",
+          "status": "True",
+          "reason": "Ready",
+          "message": "Certificate is up to date and has not expired"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "cert-manager.io/v1",
+    "kind": "Certificate",
+    "metadata": {
+      "name": "api-tallyway-com-tls",
+      "ageMin": 432000,
+      "namespace": "payments"
+    },
+    "spec": {
+      "secretName": "api-tallyway-com-tls",
+      "dnsNames": ["api.tallyway.com"],
+      "issuerRef": { "kind": "ClusterIssuer", "name": "letsencrypt-prod" },
+      "renewBefore": "360h"
+    },
+    "status": {
+      "notAfterDays": 47,
+      "notBeforeDays": -43,
+      "conditions": [
+        {
+          "type": "Ready",
+          "status": "True",
+          "reason": "Ready",
+          "message": "Certificate is up to date and has not expired"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "cert-manager.io/v1",
+    "kind": "Certificate",
+    "metadata": {
+      "name": "catalog-tallyway-com-tls",
+      "ageMin": 432000,
+      "namespace": "catalog"
+    },
+    "spec": {
+      "secretName": "catalog-tallyway-com-tls",
+      "dnsNames": ["catalog.tallyway.com"],
+      "issuerRef": { "kind": "ClusterIssuer", "name": "letsencrypt-prod" },
+      "renewBefore": "360h"
+    },
+    "status": {
+      "notAfterDays": 9,
+      "notBeforeDays": -81,
+      "conditions": [
+        {
+          "type": "Ready",
+          "status": "True",
+          "reason": "Ready",
+          "message": "Certificate is up to date and has not expired"
+        },
+        {
+          "type": "Issuing",
+          "status": "False",
+          "reason": "Failed",
+          "message": "The certificate request has failed to complete and will be retried: Failed to wait for order resource \"catalog-tallyway-com-tls-1-2918406\" to become ready: order is in \"errored\" state: 429 urn:ietf:params:acme:error:rateLimited: too many certificates already issued for this exact set of domains in the last 168 hours"
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "StatefulSet",
+    "metadata": {
+      "name": "prometheus-k8s",
+      "ageMin": 588960,
+      "namespace": "monitoring",
+      "labels": {
+        "app.kubernetes.io/name": "prometheus",
+        "app.kubernetes.io/instance": "kube-prometheus-stack",
+        "app.kubernetes.io/managed-by": "Helm",
+        "helm.sh/chart": "kube-prometheus-stack-65.1.1",
+        "app.kubernetes.io/part-of": "kube-prometheus-stack"
+      },
+      "annotations": {
+        "meta.helm.sh/release-name": "kube-prometheus-stack",
+        "meta.helm.sh/release-namespace": "monitoring"
+      }
+    },
+    "spec": {
+      "replicas": 2,
+      "serviceName": "prometheus-k8s",
+      "podManagementPolicy": "OrderedReady",
+      "selector": { "matchLabels": { "app.kubernetes.io/name": "prometheus" } },
+      "template": {
+        "metadata": { "labels": { "app.kubernetes.io/name": "prometheus" } },
+        "spec": {
+          "containers": [
+            {
+              "name": "prometheus",
+              "image": "quay.io/prometheus/prometheus:v2.55.1",
+              "imagePullPolicy": "IfNotPresent",
+              "ports": [
+                { "name": "http", "containerPort": 9090, "protocol": "TCP" }
+              ],
+              "resources": {
+                "requests": { "cpu": "500m", "memory": "4Gi" },
+                "limits": { "memory": "6Gi" }
+              },
+              "readinessProbe": {
+                "httpGet": { "path": "/healthz", "port": 9090 },
+                "periodSeconds": 10
+              },
+              "securityContext": { "runAsNonRoot": true, "runAsUser": 65534 },
+              "volumeMounts": [{ "name": "data", "mountPath": "/prometheus" }]
+            }
+          ],
+          "serviceAccountName": "prometheus-k8s",
+          "tolerations": [
+            {
+              "key": "workload",
+              "operator": "Equal",
+              "value": "stateful",
+              "effect": "NoSchedule"
+            }
+          ],
+          "nodeSelector": { "tallyway.dev/pool": "stateful" }
+        }
+      },
+      "updateStrategy": { "type": "RollingUpdate" },
+      "volumeClaimTemplates": [
+        {
+          "metadata": { "name": "data" },
+          "spec": {
+            "accessModes": ["ReadWriteOnce"],
+            "storageClassName": "gp3",
+            "resources": { "requests": { "storage": "200Gi" } }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "DaemonSet",
+    "metadata": {
+      "name": "node-exporter",
+      "ageMin": 588960,
+      "namespace": "monitoring",
+      "labels": {
+        "app.kubernetes.io/name": "node-exporter",
+        "app.kubernetes.io/instance": "kube-prometheus-stack",
+        "app.kubernetes.io/managed-by": "Helm",
+        "helm.sh/chart": "kube-prometheus-stack-65.1.1",
+        "app.kubernetes.io/part-of": "kube-prometheus-stack"
+      },
+      "annotations": {
+        "meta.helm.sh/release-name": "kube-prometheus-stack",
+        "meta.helm.sh/release-namespace": "monitoring"
+      }
+    },
+    "spec": {
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "node-exporter" }
+      },
+      "template": {
+        "metadata": { "labels": { "app.kubernetes.io/name": "node-exporter" } },
+        "spec": {
+          "containers": [
+            {
+              "name": "node-exporter",
+              "image": "quay.io/prometheus/node-exporter:v1.8.2",
+              "imagePullPolicy": "IfNotPresent",
+              "ports": [
+                { "name": "metrics", "containerPort": 9100, "protocol": "TCP" }
+              ],
+              "resources": {
+                "requests": { "cpu": "10m", "memory": "24Mi" },
+                "limits": { "memory": "64Mi" }
+              },
+              "securityContext": { "privileged": true, "runAsUser": 0 }
+            }
+          ],
+          "serviceAccountName": "node-exporter",
+          "tolerations": [{ "operator": "Exists" }],
+          "hostNetwork": true,
+          "hostPID": true
+        }
+      },
+      "updateStrategy": {
+        "type": "RollingUpdate",
+        "rollingUpdate": { "maxUnavailable": 1 }
+      }
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "Deployment",
+    "metadata": {
+      "name": "grafana",
+      "ageMin": 588960,
+      "namespace": "monitoring",
+      "labels": {
+        "app.kubernetes.io/name": "grafana",
+        "app.kubernetes.io/instance": "kube-prometheus-stack",
+        "app.kubernetes.io/managed-by": "Helm",
+        "helm.sh/chart": "kube-prometheus-stack-65.1.1",
+        "app.kubernetes.io/part-of": "kube-prometheus-stack"
+      },
+      "annotations": {
+        "meta.helm.sh/release-name": "kube-prometheus-stack",
+        "meta.helm.sh/release-namespace": "monitoring"
+      }
+    },
+    "spec": {
+      "replicas": 1,
+      "revisionHistoryLimit": 10,
+      "progressDeadlineSeconds": 600,
+      "selector": { "matchLabels": { "app.kubernetes.io/name": "grafana" } },
+      "strategy": {
+        "type": "RollingUpdate",
+        "rollingUpdate": { "maxSurge": 1, "maxUnavailable": 0 }
+      },
+      "template": {
+        "metadata": { "labels": { "app.kubernetes.io/name": "grafana" } },
+        "spec": {
+          "containers": [
+            {
+              "name": "grafana",
+              "image": "grafana/grafana:11.3.0",
+              "imagePullPolicy": "IfNotPresent",
+              "ports": [
+                { "name": "http", "containerPort": 3000, "protocol": "TCP" }
+              ],
+              "env": [
+                {
+                  "name": "GF_SECURITY_ADMIN_PASSWORD",
+                  "valueFrom": {
+                    "secretKeyRef": {
+                      "name": "grafana-admin",
+                      "key": "admin-password"
+                    }
+                  }
+                }
+              ],
+              "resources": {
+                "requests": { "cpu": "100m", "memory": "160Mi" },
+                "limits": { "memory": "512Mi" }
+              },
+              "readinessProbe": {
+                "httpGet": { "path": "/healthz", "port": 3000 },
+                "periodSeconds": 10
+              },
+              "securityContext": { "runAsNonRoot": true, "runAsUser": 472 }
+            }
+          ],
+          "serviceAccountName": "grafana"
+        }
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Service",
+    "metadata": {
+      "name": "grafana",
+      "ageMin": 588960,
+      "namespace": "monitoring",
+      "labels": {
+        "app.kubernetes.io/name": "grafana",
+        "app.kubernetes.io/instance": "kube-prometheus-stack",
+        "app.kubernetes.io/managed-by": "Helm",
+        "helm.sh/chart": "kube-prometheus-stack-65.1.1",
+        "app.kubernetes.io/part-of": "kube-prometheus-stack"
+      },
+      "annotations": {
+        "meta.helm.sh/release-name": "kube-prometheus-stack",
+        "meta.helm.sh/release-namespace": "monitoring"
+      }
+    },
+    "spec": {
+      "type": "LoadBalancer",
+      "selector": { "app.kubernetes.io/name": "grafana" },
+      "ports": [
+        { "name": "http", "port": 80, "targetPort": 3000, "protocol": "TCP" }
+      ]
+    },
+    "status": {
+      "loadBalancer": {
+        "ingress": [
+          {
+            "hostname": "k8s-monitori-grafana-7e1d02c4a9-1832764019.us-east-1.elb.amazonaws.com"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Service",
+    "metadata": {
+      "name": "prometheus-k8s",
+      "ageMin": 588960,
+      "namespace": "monitoring",
+      "labels": {
+        "app.kubernetes.io/name": "prometheus",
+        "app.kubernetes.io/instance": "kube-prometheus-stack",
+        "app.kubernetes.io/managed-by": "Helm",
+        "helm.sh/chart": "kube-prometheus-stack-65.1.1",
+        "app.kubernetes.io/part-of": "kube-prometheus-stack"
+      },
+      "annotations": {
+        "meta.helm.sh/release-name": "kube-prometheus-stack",
+        "meta.helm.sh/release-namespace": "monitoring"
+      }
+    },
+    "spec": {
+      "type": "ClusterIP",
+      "selector": { "app.kubernetes.io/name": "prometheus" },
+      "ports": [
+        { "name": "tcp", "port": 9090, "targetPort": 9090, "protocol": "TCP" }
+      ]
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Secret",
+    "metadata": {
+      "name": "grafana-admin",
+      "ageMin": 588960,
+      "namespace": "monitoring",
+      "labels": {
+        "app.kubernetes.io/name": "kube-prometheus-stack",
+        "app.kubernetes.io/instance": "kube-prometheus-stack",
+        "app.kubernetes.io/managed-by": "Helm",
+        "helm.sh/chart": "kube-prometheus-stack-65.1.1",
+        "app.kubernetes.io/part-of": "kube-prometheus-stack"
+      },
+      "annotations": {
+        "meta.helm.sh/release-name": "kube-prometheus-stack",
+        "meta.helm.sh/release-namespace": "monitoring"
+      }
+    },
+    "type": "Opaque",
+    "data": {
+      "admin-user": "YWRtaW4=",
+      "admin-password": "VHctZ3JhZi04ZjNrMiE="
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ServiceAccount",
+    "metadata": {
+      "name": "prometheus-k8s",
+      "ageMin": 588960,
+      "namespace": "monitoring",
+      "annotations": {
+        "meta.helm.sh/release-name": "kube-prometheus-stack",
+        "meta.helm.sh/release-namespace": "monitoring"
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ServiceAccount",
+    "metadata": {
+      "name": "node-exporter",
+      "ageMin": 588960,
+      "namespace": "monitoring",
+      "annotations": {
+        "meta.helm.sh/release-name": "kube-prometheus-stack",
+        "meta.helm.sh/release-namespace": "monitoring"
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ServiceAccount",
+    "metadata": {
+      "name": "grafana",
+      "ageMin": 588960,
+      "namespace": "monitoring",
+      "annotations": {
+        "meta.helm.sh/release-name": "kube-prometheus-stack",
+        "meta.helm.sh/release-namespace": "monitoring"
+      }
+    }
+  },
+  {
+    "apiVersion": "rbac.authorization.k8s.io/v1",
+    "kind": "ClusterRole",
+    "metadata": {
+      "name": "prometheus-k8s",
+      "ageMin": 588960,
+      "labels": {
+        "app.kubernetes.io/name": "kube-prometheus-stack",
+        "app.kubernetes.io/instance": "kube-prometheus-stack",
+        "app.kubernetes.io/managed-by": "Helm",
+        "helm.sh/chart": "kube-prometheus-stack-65.1.1",
+        "app.kubernetes.io/part-of": "kube-prometheus-stack"
+      }
+    },
+    "rules": [
+      {
+        "apiGroups": [""],
+        "resources": [
+          "nodes",
+          "nodes/metrics",
+          "services",
+          "endpoints",
+          "pods"
+        ],
+        "verbs": ["get", "list", "watch"]
+      },
+      { "nonResourceURLs": ["/metrics"], "verbs": ["get"] }
+    ]
+  },
+  {
+    "apiVersion": "rbac.authorization.k8s.io/v1",
+    "kind": "ClusterRoleBinding",
+    "metadata": {
+      "name": "prometheus-k8s",
+      "ageMin": 588960,
+      "labels": {
+        "app.kubernetes.io/name": "kube-prometheus-stack",
+        "app.kubernetes.io/instance": "kube-prometheus-stack",
+        "app.kubernetes.io/managed-by": "Helm",
+        "helm.sh/chart": "kube-prometheus-stack-65.1.1",
+        "app.kubernetes.io/part-of": "kube-prometheus-stack"
+      }
+    },
+    "roleRef": {
+      "apiGroup": "rbac.authorization.k8s.io",
+      "kind": "ClusterRole",
+      "name": "prometheus-k8s"
+    },
+    "subjects": [
+      {
+        "kind": "ServiceAccount",
+        "name": "prometheus-k8s",
+        "namespace": "monitoring"
+      }
+    ]
+  },
+  {
+    "apiVersion": "monitoring.coreos.com/v1",
+    "kind": "ServiceMonitor",
+    "metadata": {
+      "name": "payment-gateway",
+      "ageMin": 288000,
+      "namespace": "payments",
+      "labels": { "release": "kube-prometheus-stack" }
+    },
+    "spec": {
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "payment-gateway" }
+      },
+      "endpoints": [{ "port": "http", "path": "/metrics", "interval": "30s" }]
+    }
+  },
+  {
+    "apiVersion": "monitoring.coreos.com/v1",
+    "kind": "ServiceMonitor",
+    "metadata": {
+      "name": "checkout-api",
+      "ageMin": 288000,
+      "namespace": "checkout",
+      "labels": { "release": "kube-prometheus-stack" }
+    },
+    "spec": {
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "checkout-api" }
+      },
+      "endpoints": [{ "port": "http", "path": "/metrics", "interval": "30s" }]
+    }
+  },
+  {
+    "apiVersion": "monitoring.coreos.com/v1",
+    "kind": "ServiceMonitor",
+    "metadata": {
+      "name": "ingress-nginx",
+      "ageMin": 288000,
+      "namespace": "platform",
+      "labels": { "release": "kube-prometheus-stack" }
+    },
+    "spec": {
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "ingress-nginx" }
+      },
+      "endpoints": [{ "port": "http", "path": "/metrics", "interval": "30s" }]
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "Deployment",
+    "metadata": {
+      "name": "ledger-writer",
+      "ageMin": 558720,
+      "namespace": "payments",
+      "labels": {
+        "app.kubernetes.io/name": "ledger-writer",
+        "app.kubernetes.io/instance": "ledger-writer",
+        "app.kubernetes.io/managed-by": "Helm",
+        "helm.sh/chart": "ledger-writer-3.2.0",
+        "app.kubernetes.io/part-of": "payments"
+      },
+      "annotations": {
+        "meta.helm.sh/release-name": "ledger-writer",
+        "meta.helm.sh/release-namespace": "payments",
+        "deployment.kubernetes.io/revision": "14"
+      }
+    },
+    "spec": {
+      "replicas": 3,
+      "revisionHistoryLimit": 10,
+      "progressDeadlineSeconds": 600,
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "ledger-writer" }
+      },
+      "strategy": {
+        "type": "RollingUpdate",
+        "rollingUpdate": { "maxSurge": 1, "maxUnavailable": 0 }
+      },
+      "template": {
+        "metadata": { "labels": { "app.kubernetes.io/name": "ledger-writer" } },
+        "spec": {
+          "containers": [
+            {
+              "name": "ledger-writer",
+              "image": "ghcr.io/tallyway/ledger-writer:2.8.0",
+              "imagePullPolicy": "IfNotPresent",
+              "ports": [
+                { "name": "http", "containerPort": 8080, "protocol": "TCP" }
+              ],
+              "env": [
+                {
+                  "name": "LEDGER_DSN",
+                  "valueFrom": {
+                    "secretKeyRef": {
+                      "name": "ledger-postgres-credentials",
+                      "key": "database-url"
+                    }
+                  }
+                },
+                {
+                  "name": "KAFKA_BROKERS",
+                  "value": "b-1.tallyway-msk.kafka.us-east-1.amazonaws.com:9098"
+                }
+              ],
+              "resources": {
+                "requests": { "cpu": "100m", "memory": "256Mi" },
+                "limits": { "memory": "384Mi" }
+              },
+              "readinessProbe": {
+                "httpGet": { "path": "/healthz", "port": 8080 },
+                "periodSeconds": 10
+              },
+              "securityContext": {
+                "runAsNonRoot": true,
+                "allowPrivilegeEscalation": false,
+                "readOnlyRootFilesystem": true,
+                "capabilities": { "drop": ["ALL"] }
+              }
+            }
+          ],
+          "serviceAccountName": "ledger-writer"
+        }
+      }
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "ReplicaSet",
+    "metadata": {
+      "name": "ledger-writer-6d9f7c5b48",
+      "ageMin": 17280,
+      "namespace": "payments",
+      "labels": { "app.kubernetes.io/name": "ledger-writer" },
+      "annotations": {
+        "deployment.kubernetes.io/revision": "13",
+        "tallyway.dev/owner": "Deployment/ledger-writer"
+      }
+    },
+    "spec": {
+      "replicas": 3,
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "ledger-writer" }
+      },
+      "template": {
+        "metadata": { "labels": { "app.kubernetes.io/name": "ledger-writer" } },
+        "spec": {
+          "containers": [
+            {
+              "name": "ledger-writer",
+              "image": "ghcr.io/tallyway/ledger-writer:2.7.3",
+              "imagePullPolicy": "IfNotPresent",
+              "ports": [
+                { "name": "http", "containerPort": 8080, "protocol": "TCP" }
+              ],
+              "env": [
+                {
+                  "name": "LEDGER_DSN",
+                  "valueFrom": {
+                    "secretKeyRef": {
+                      "name": "ledger-postgres-credentials",
+                      "key": "dsn"
+                    }
+                  }
+                },
+                {
+                  "name": "KAFKA_BROKERS",
+                  "value": "b-1.tallyway-msk.kafka.us-east-1.amazonaws.com:9098"
+                }
+              ],
+              "resources": {
+                "requests": { "cpu": "100m", "memory": "256Mi" },
+                "limits": { "memory": "384Mi" }
+              },
+              "readinessProbe": {
+                "httpGet": { "path": "/healthz", "port": 8080 },
+                "periodSeconds": 10
+              },
+              "securityContext": {
+                "runAsNonRoot": true,
+                "allowPrivilegeEscalation": false,
+                "readOnlyRootFilesystem": true,
+                "capabilities": { "drop": ["ALL"] }
+              }
+            }
+          ],
+          "serviceAccountName": "ledger-writer"
+        }
+      }
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "ReplicaSet",
+    "metadata": {
+      "name": "ledger-writer-84c7b9d5f6",
+      "ageMin": 38,
+      "namespace": "payments",
+      "labels": { "app.kubernetes.io/name": "ledger-writer" },
+      "annotations": {
+        "deployment.kubernetes.io/revision": "14",
+        "tallyway.dev/owner": "Deployment/ledger-writer"
+      }
+    },
+    "spec": {
+      "replicas": 1,
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "ledger-writer" }
+      },
+      "template": {
+        "metadata": { "labels": { "app.kubernetes.io/name": "ledger-writer" } },
+        "spec": {
+          "containers": [
+            {
+              "name": "ledger-writer",
+              "image": "ghcr.io/tallyway/ledger-writer:2.8.0",
+              "imagePullPolicy": "IfNotPresent",
+              "ports": [
+                { "name": "http", "containerPort": 8080, "protocol": "TCP" }
+              ],
+              "env": [
+                {
+                  "name": "LEDGER_DSN",
+                  "valueFrom": {
+                    "secretKeyRef": {
+                      "name": "ledger-postgres-credentials",
+                      "key": "database-url"
+                    }
+                  }
+                },
+                {
+                  "name": "KAFKA_BROKERS",
+                  "value": "b-1.tallyway-msk.kafka.us-east-1.amazonaws.com:9098"
+                }
+              ],
+              "resources": {
+                "requests": { "cpu": "100m", "memory": "256Mi" },
+                "limits": { "memory": "384Mi" }
+              },
+              "readinessProbe": {
+                "httpGet": { "path": "/healthz", "port": 8080 },
+                "periodSeconds": 10
+              },
+              "securityContext": {
+                "runAsNonRoot": true,
+                "allowPrivilegeEscalation": false,
+                "readOnlyRootFilesystem": true,
+                "capabilities": { "drop": ["ALL"] }
+              }
+            }
+          ],
+          "serviceAccountName": "ledger-writer"
+        }
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Service",
+    "metadata": {
+      "name": "ledger-writer",
+      "ageMin": 558720,
+      "namespace": "payments",
+      "labels": {
+        "app.kubernetes.io/name": "ledger-writer",
+        "app.kubernetes.io/instance": "ledger-writer",
+        "app.kubernetes.io/managed-by": "Helm",
+        "helm.sh/chart": "ledger-writer-3.2.0",
+        "app.kubernetes.io/part-of": "payments"
+      },
+      "annotations": {
+        "meta.helm.sh/release-name": "ledger-writer",
+        "meta.helm.sh/release-namespace": "payments"
+      }
+    },
+    "spec": {
+      "type": "ClusterIP",
+      "selector": { "app.kubernetes.io/name": "ledger-writer" },
+      "ports": [
+        { "name": "http", "port": 8080, "targetPort": 8080, "protocol": "TCP" }
+      ]
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ServiceAccount",
+    "metadata": {
+      "name": "ledger-writer",
+      "ageMin": 558720,
+      "namespace": "payments",
+      "annotations": {
+        "meta.helm.sh/release-name": "ledger-writer",
+        "meta.helm.sh/release-namespace": "payments",
+        "eks.amazonaws.com/role-arn": "arn:aws:iam::418272791345:role/ledger-writer-irsa"
+      }
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "Deployment",
+    "metadata": {
+      "name": "payment-gateway",
+      "ageMin": 558720,
+      "namespace": "payments",
+      "labels": {
+        "app.kubernetes.io/name": "payment-gateway",
+        "app.kubernetes.io/instance": "payment-gateway",
+        "app.kubernetes.io/managed-by": "Helm",
+        "helm.sh/chart": "payment-gateway-5.2.1",
+        "app.kubernetes.io/part-of": "payments"
+      },
+      "annotations": {
+        "meta.helm.sh/release-name": "payment-gateway",
+        "meta.helm.sh/release-namespace": "payments"
+      }
+    },
+    "spec": {
+      "replicas": 4,
+      "revisionHistoryLimit": 10,
+      "progressDeadlineSeconds": 600,
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "payment-gateway" }
+      },
+      "strategy": {
+        "type": "RollingUpdate",
+        "rollingUpdate": { "maxSurge": 1, "maxUnavailable": 0 }
+      },
+      "template": {
+        "metadata": {
+          "labels": { "app.kubernetes.io/name": "payment-gateway" }
+        },
+        "spec": {
+          "containers": [
+            {
+              "name": "gateway",
+              "image": "ghcr.io/tallyway/payment-gateway:5.2.1",
+              "imagePullPolicy": "IfNotPresent",
+              "ports": [
+                { "name": "https", "containerPort": 8443, "protocol": "TCP" }
+              ],
+              "env": [
+                {
+                  "name": "STRIPE_API_KEY",
+                  "valueFrom": {
+                    "secretKeyRef": {
+                      "name": "stripe-api-key",
+                      "key": "secret-key"
+                    }
+                  }
+                },
+                {
+                  "name": "LEDGER_URL",
+                  "value": "http://ledger-writer.payments:8080"
+                }
+              ],
+              "resources": {
+                "requests": { "cpu": "500m", "memory": "192Mi" },
+                "limits": { "memory": "384Mi" }
+              },
+              "readinessProbe": {
+                "httpGet": { "path": "/healthz", "port": 8443 },
+                "periodSeconds": 10
+              },
+              "securityContext": {
+                "runAsNonRoot": true,
+                "allowPrivilegeEscalation": false,
+                "readOnlyRootFilesystem": true,
+                "capabilities": { "drop": ["ALL"] }
+              }
+            }
+          ],
+          "serviceAccountName": "payment-gateway"
+        }
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Service",
+    "metadata": {
+      "name": "payment-gateway",
+      "ageMin": 558720,
+      "namespace": "payments",
+      "labels": {
+        "app.kubernetes.io/name": "payment-gateway",
+        "app.kubernetes.io/instance": "payment-gateway",
+        "app.kubernetes.io/managed-by": "Helm",
+        "helm.sh/chart": "payment-gateway-5.2.1",
+        "app.kubernetes.io/part-of": "payments"
+      },
+      "annotations": {
+        "meta.helm.sh/release-name": "payment-gateway",
+        "meta.helm.sh/release-namespace": "payments"
+      }
+    },
+    "spec": {
+      "type": "ClusterIP",
+      "selector": { "app.kubernetes.io/name": "payment-gateway" },
+      "ports": [
+        { "name": "tcp", "port": 8443, "targetPort": 8443, "protocol": "TCP" }
+      ]
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ServiceAccount",
+    "metadata": {
+      "name": "payment-gateway",
+      "ageMin": 558720,
+      "namespace": "payments",
+      "annotations": {
+        "meta.helm.sh/release-name": "payment-gateway",
+        "meta.helm.sh/release-namespace": "payments"
+      }
+    }
+  },
+  {
+    "apiVersion": "autoscaling/v2",
+    "kind": "HorizontalPodAutoscaler",
+    "metadata": {
+      "name": "payment-gateway",
+      "ageMin": 432000,
+      "namespace": "payments",
+      "labels": {
+        "app.kubernetes.io/name": "payment-gateway",
+        "app.kubernetes.io/instance": "payment-gateway",
+        "app.kubernetes.io/managed-by": "Helm",
+        "helm.sh/chart": "payment-gateway-5.2.1",
+        "app.kubernetes.io/part-of": "payments"
+      },
+      "annotations": {
+        "meta.helm.sh/release-name": "payment-gateway",
+        "meta.helm.sh/release-namespace": "payments"
+      }
+    },
+    "spec": {
+      "scaleTargetRef": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "payment-gateway"
+      },
+      "minReplicas": 4,
+      "maxReplicas": 12,
+      "metrics": [
+        {
+          "type": "Resource",
+          "resource": {
+            "name": "cpu",
+            "target": { "type": "Utilization", "averageUtilization": 70 }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "policy/v1",
+    "kind": "PodDisruptionBudget",
+    "metadata": {
+      "name": "payment-gateway",
+      "ageMin": 432000,
+      "namespace": "payments",
+      "labels": {
+        "app.kubernetes.io/name": "payment-gateway",
+        "app.kubernetes.io/instance": "payment-gateway",
+        "app.kubernetes.io/managed-by": "Helm",
+        "helm.sh/chart": "payment-gateway-5.2.1",
+        "app.kubernetes.io/part-of": "payments"
+      },
+      "annotations": {
+        "meta.helm.sh/release-name": "payment-gateway",
+        "meta.helm.sh/release-namespace": "payments"
+      }
+    },
+    "spec": {
+      "minAvailable": 3,
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "payment-gateway" }
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Secret",
+    "metadata": {
+      "name": "stripe-api-key",
+      "ageMin": 201600,
+      "namespace": "payments",
+      "labels": { "app.kubernetes.io/name": "payment-gateway" }
+    },
+    "type": "Opaque",
+    "data": {
+      "secret-key": "c2tfbGl2ZV81MU544oCi4oCi4oCi4oCicmVkYWN0ZWTigKLigKLigKLigKI=",
+      "webhook-secret": "d2hzZWNf4oCi4oCi4oCi4oCi"
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "StatefulSet",
+    "metadata": {
+      "name": "ledger-postgres",
+      "ageMin": 558720,
+      "namespace": "payments",
+      "labels": {
+        "app.kubernetes.io/name": "ledger-postgres",
+        "app.kubernetes.io/part-of": "payments"
+      }
+    },
+    "spec": {
+      "replicas": 3,
+      "serviceName": "ledger-postgres",
+      "podManagementPolicy": "OrderedReady",
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "ledger-postgres" }
+      },
+      "template": {
+        "metadata": {
+          "labels": { "app.kubernetes.io/name": "ledger-postgres" }
+        },
+        "spec": {
+          "containers": [
+            {
+              "name": "postgres",
+              "image": "postgres:16.4",
+              "imagePullPolicy": "IfNotPresent",
+              "ports": [
+                { "name": "postgres", "containerPort": 5432, "protocol": "TCP" }
+              ],
+              "env": [
+                {
+                  "name": "POSTGRES_PASSWORD",
+                  "valueFrom": {
+                    "secretKeyRef": {
+                      "name": "ledger-postgres-credentials",
+                      "key": "password"
+                    }
+                  }
+                },
+                { "name": "PGDATA", "value": "/var/lib/postgresql/data/pgdata" }
+              ],
+              "resources": {
+                "requests": { "cpu": "1", "memory": "2Gi" },
+                "limits": { "cpu": "2", "memory": "3Gi" }
+              },
+              "securityContext": { "runAsNonRoot": true, "runAsUser": 999 },
+              "volumeMounts": [
+                { "name": "data", "mountPath": "/var/lib/postgresql/data" }
+              ]
+            }
+          ],
+          "tolerations": [
+            {
+              "key": "workload",
+              "operator": "Equal",
+              "value": "stateful",
+              "effect": "NoSchedule"
+            }
+          ],
+          "nodeSelector": { "tallyway.dev/pool": "stateful" }
+        }
+      },
+      "updateStrategy": { "type": "RollingUpdate" },
+      "volumeClaimTemplates": [
+        {
+          "metadata": { "name": "data" },
+          "spec": {
+            "accessModes": ["ReadWriteOnce"],
+            "storageClassName": "gp3-retain",
+            "resources": { "requests": { "storage": "500Gi" } }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Service",
+    "metadata": {
+      "name": "ledger-postgres",
+      "ageMin": 558720,
+      "namespace": "payments",
+      "labels": { "app.kubernetes.io/name": "ledger-postgres" }
+    },
+    "spec": {
+      "type": "ClusterIP",
+      "selector": { "app.kubernetes.io/name": "ledger-postgres" },
+      "ports": [
+        { "name": "tcp", "port": 5432, "targetPort": 5432, "protocol": "TCP" }
+      ],
+      "clusterIP": "None"
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Secret",
+    "metadata": {
+      "name": "ledger-postgres-credentials",
+      "ageMin": 558720,
+      "namespace": "payments",
+      "labels": { "app.kubernetes.io/name": "ledger-postgres" }
+    },
+    "type": "Opaque",
+    "data": {
+      "username": "bGVkZ2Vy",
+      "password": "cGctOVF4Ny12VDJtLUxyNA==",
+      "dsn": "cG9zdGdyZXM6Ly9sZWRnZXI6cGctOVF4Ny12VDJtLUxyNEBsZWRnZXItcG9zdGdyZXMucGF5bWVudHM6NTQzMi9sZWRnZXI/c3NsbW9kZT1yZXF1aXJl"
+    }
+  },
+  {
+    "apiVersion": "policy/v1",
+    "kind": "PodDisruptionBudget",
+    "metadata": {
+      "name": "ledger-postgres",
+      "ageMin": 432000,
+      "namespace": "payments"
+    },
+    "spec": {
+      "maxUnavailable": 1,
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "ledger-postgres" }
+      }
+    }
+  },
+  {
+    "apiVersion": "batch/v1",
+    "kind": "CronJob",
+    "metadata": {
+      "name": "settlement-batch",
+      "ageMin": 288000,
+      "namespace": "payments",
+      "labels": { "app.kubernetes.io/name": "settlement-batch" }
+    },
+    "spec": {
+      "schedule": "0 2 * * *",
+      "timeZone": "America/New_York",
+      "concurrencyPolicy": "Forbid",
+      "successfulJobsHistoryLimit": 3,
+      "failedJobsHistoryLimit": 1,
+      "jobTemplate": {
+        "spec": {
+          "backoffLimit": 2,
+          "template": {
+            "metadata": {
+              "labels": { "app.kubernetes.io/name": "settlement-batch" }
+            },
+            "spec": {
+              "restartPolicy": "Never",
+              "serviceAccountName": "ledger-writer",
+              "containers": [
+                {
+                  "name": "settle",
+                  "image": "ghcr.io/tallyway/settlement-batch:1.9.0",
+                  "imagePullPolicy": "IfNotPresent",
+                  "resources": {
+                    "requests": { "cpu": "250m", "memory": "256Mi" },
+                    "limits": { "memory": "512Mi" }
+                  },
+                  "securityContext": {
+                    "runAsNonRoot": true,
+                    "allowPrivilegeEscalation": false,
+                    "readOnlyRootFilesystem": true,
+                    "capabilities": { "drop": ["ALL"] }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "status": { "lastScheduleMin": 1180, "lastSuccessfulMin": 1162 }
+  },
+  {
+    "apiVersion": "networking.k8s.io/v1",
+    "kind": "NetworkPolicy",
+    "metadata": {
+      "name": "default-deny-ingress",
+      "ageMin": 547200,
+      "namespace": "payments"
+    },
+    "spec": { "podSelector": {}, "policyTypes": ["Ingress"] }
+  },
+  {
+    "apiVersion": "networking.k8s.io/v1",
+    "kind": "NetworkPolicy",
+    "metadata": {
+      "name": "allow-ingress-to-gateway",
+      "ageMin": 547200,
+      "namespace": "payments"
+    },
+    "spec": {
+      "podSelector": {
+        "matchLabels": { "app.kubernetes.io/name": "payment-gateway" }
+      },
+      "policyTypes": ["Ingress"],
+      "ingress": [
+        {
+          "from": [
+            {
+              "namespaceSelector": {
+                "matchLabels": { "kubernetes.io/metadata.name": "platform" }
+              }
+            },
+            {
+              "namespaceSelector": {
+                "matchLabels": { "kubernetes.io/metadata.name": "checkout" }
+              }
+            }
+          ],
+          "ports": [{ "port": 8443 }]
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "networking.k8s.io/v1",
+    "kind": "NetworkPolicy",
+    "metadata": {
+      "name": "allow-ledger-to-postgres",
+      "ageMin": 547200,
+      "namespace": "payments"
+    },
+    "spec": {
+      "podSelector": {
+        "matchLabels": { "app.kubernetes.io/name": "ledger-postgres" }
+      },
+      "policyTypes": ["Ingress"],
+      "ingress": [
+        {
+          "from": [
+            {
+              "podSelector": {
+                "matchLabels": { "app.kubernetes.io/name": "ledger-writer" }
+              }
+            }
+          ],
+          "ports": [{ "port": 5432 }]
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "networking.k8s.io/v1",
+    "kind": "NetworkPolicy",
+    "metadata": {
+      "name": "allow-gateway-to-ledger",
+      "ageMin": 547200,
+      "namespace": "payments"
+    },
+    "spec": {
+      "podSelector": {
+        "matchLabels": { "app.kubernetes.io/name": "ledger-writer" }
+      },
+      "policyTypes": ["Ingress"],
+      "ingress": [
+        {
+          "from": [
+            {
+              "podSelector": {
+                "matchLabels": { "app.kubernetes.io/name": "payment-gateway" }
+              }
+            }
+          ],
+          "ports": [{ "port": 8080 }]
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "rbac.authorization.k8s.io/v1",
+    "kind": "Role",
+    "metadata": {
+      "name": "payments-deployer",
+      "ageMin": 432000,
+      "namespace": "payments"
+    },
+    "rules": [
+      {
+        "apiGroups": ["apps"],
+        "resources": ["deployments", "replicasets"],
+        "verbs": ["get", "list", "watch", "patch", "update"]
+      },
+      {
+        "apiGroups": [""],
+        "resources": ["pods", "pods/log"],
+        "verbs": ["get", "list", "watch"]
+      },
+      { "apiGroups": [""], "resources": ["pods/exec"], "verbs": ["create"] }
+    ]
+  },
+  {
+    "apiVersion": "rbac.authorization.k8s.io/v1",
+    "kind": "RoleBinding",
+    "metadata": {
+      "name": "payments-deployers",
+      "ageMin": 432000,
+      "namespace": "payments"
+    },
+    "roleRef": {
+      "apiGroup": "rbac.authorization.k8s.io",
+      "kind": "Role",
+      "name": "payments-deployer"
+    },
+    "subjects": [
+      {
+        "kind": "Group",
+        "name": "tallyway:payments-team",
+        "apiGroup": "rbac.authorization.k8s.io"
+      },
+      {
+        "kind": "User",
+        "name": "dana.okafor@tallyway.com",
+        "apiGroup": "rbac.authorization.k8s.io"
+      }
+    ]
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ResourceQuota",
+    "metadata": {
+      "name": "payments-quota",
+      "ageMin": 432000,
+      "namespace": "payments"
+    },
+    "spec": {
+      "hard": {
+        "requests.cpu": "24",
+        "requests.memory": "48Gi",
+        "limits.memory": "64Gi",
+        "pods": "60"
+      }
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "Deployment",
+    "metadata": {
+      "name": "checkout-api",
+      "ageMin": 534240,
+      "namespace": "checkout",
+      "labels": {
+        "app.kubernetes.io/name": "checkout-api",
+        "app.kubernetes.io/instance": "checkout-api",
+        "app.kubernetes.io/managed-by": "Helm",
+        "helm.sh/chart": "checkout-api-4.13.0",
+        "app.kubernetes.io/part-of": "checkout"
+      },
+      "annotations": {
+        "meta.helm.sh/release-name": "checkout-api",
+        "meta.helm.sh/release-namespace": "checkout",
+        "deployment.kubernetes.io/revision": "58"
+      }
+    },
+    "spec": {
+      "replicas": 6,
+      "revisionHistoryLimit": 10,
+      "progressDeadlineSeconds": 600,
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "checkout-api" }
+      },
+      "strategy": {
+        "type": "RollingUpdate",
+        "rollingUpdate": { "maxSurge": "25%", "maxUnavailable": "25%" }
+      },
+      "template": {
+        "metadata": { "labels": { "app.kubernetes.io/name": "checkout-api" } },
+        "spec": {
+          "containers": [
+            {
+              "name": "api",
+              "image": "ghcr.io/tallyway/checkout-api:4.13.0",
+              "imagePullPolicy": "IfNotPresent",
+              "ports": [
+                { "name": "http", "containerPort": 8080, "protocol": "TCP" }
+              ],
+              "env": [
+                { "name": "NODE_ENV", "value": "production" },
+                { "name": "CART_URL", "value": "http://cart-service:8080" },
+                {
+                  "name": "PAYMENTS_URL",
+                  "value": "https://payment-gateway.payments:8443"
+                },
+                {
+                  "name": "FEATURE_FLAGS",
+                  "valueFrom": {
+                    "configMapKeyRef": {
+                      "name": "checkout-flags",
+                      "key": "flags.json"
+                    }
+                  }
+                }
+              ],
+              "resources": {
+                "requests": { "cpu": "500m", "memory": "384Mi" },
+                "limits": { "memory": "768Mi" }
+              },
+              "readinessProbe": {
+                "httpGet": { "path": "/healthz", "port": 8080 },
+                "periodSeconds": 10
+              },
+              "securityContext": {
+                "runAsNonRoot": true,
+                "runAsUser": 1000,
+                "allowPrivilegeEscalation": false
+              }
+            }
+          ],
+          "serviceAccountName": "checkout-api"
+        }
+      }
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "ReplicaSet",
+    "metadata": {
+      "name": "checkout-api-5f8d6c7b9",
+      "ageMin": 12960,
+      "namespace": "checkout",
+      "labels": { "app.kubernetes.io/name": "checkout-api" },
+      "annotations": {
+        "deployment.kubernetes.io/revision": "57",
+        "tallyway.dev/owner": "Deployment/checkout-api"
+      }
+    },
+    "spec": {
+      "replicas": 6,
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "checkout-api" }
+      },
+      "template": {
+        "metadata": { "labels": { "app.kubernetes.io/name": "checkout-api" } },
+        "spec": {
+          "containers": [
+            {
+              "name": "api",
+              "image": "ghcr.io/tallyway/checkout-api:4.12.0",
+              "imagePullPolicy": "IfNotPresent",
+              "ports": [
+                { "name": "http", "containerPort": 8080, "protocol": "TCP" }
+              ],
+              "env": [
+                { "name": "NODE_ENV", "value": "production" },
+                { "name": "CART_URL", "value": "http://cart-service:8080" },
+                {
+                  "name": "PAYMENTS_URL",
+                  "value": "https://payment-gateway.payments:8443"
+                },
+                {
+                  "name": "FEATURE_FLAGS",
+                  "valueFrom": {
+                    "configMapKeyRef": {
+                      "name": "checkout-flags",
+                      "key": "flags.json"
+                    }
+                  }
+                }
+              ],
+              "resources": {
+                "requests": { "cpu": "500m", "memory": "384Mi" },
+                "limits": { "memory": "768Mi" }
+              },
+              "readinessProbe": {
+                "httpGet": { "path": "/healthz", "port": 8080 },
+                "periodSeconds": 10
+              },
+              "securityContext": {
+                "runAsNonRoot": true,
+                "runAsUser": 1000,
+                "allowPrivilegeEscalation": false
+              }
+            }
+          ],
+          "serviceAccountName": "checkout-api"
+        }
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Service",
+    "metadata": {
+      "name": "checkout-api",
+      "ageMin": 534240,
+      "namespace": "checkout",
+      "labels": {
+        "app.kubernetes.io/name": "checkout-api",
+        "app.kubernetes.io/instance": "checkout-api",
+        "app.kubernetes.io/managed-by": "Helm",
+        "helm.sh/chart": "checkout-api-4.13.0",
+        "app.kubernetes.io/part-of": "checkout"
+      },
+      "annotations": {
+        "meta.helm.sh/release-name": "checkout-api",
+        "meta.helm.sh/release-namespace": "checkout"
+      }
+    },
+    "spec": {
+      "type": "ClusterIP",
+      "selector": { "app.kubernetes.io/name": "checkout-api" },
+      "ports": [
+        { "name": "http", "port": 8080, "targetPort": 8080, "protocol": "TCP" }
+      ]
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ServiceAccount",
+    "metadata": {
+      "name": "checkout-api",
+      "ageMin": 534240,
+      "namespace": "checkout",
+      "annotations": {
+        "meta.helm.sh/release-name": "checkout-api",
+        "meta.helm.sh/release-namespace": "checkout"
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ConfigMap",
+    "metadata": {
+      "name": "checkout-flags",
+      "ageMin": 534240,
+      "namespace": "checkout",
+      "labels": {
+        "app.kubernetes.io/name": "checkout-api",
+        "app.kubernetes.io/instance": "checkout-api",
+        "app.kubernetes.io/managed-by": "Helm",
+        "helm.sh/chart": "checkout-api-4.13.0",
+        "app.kubernetes.io/part-of": "checkout"
+      },
+      "annotations": {
+        "meta.helm.sh/release-name": "checkout-api",
+        "meta.helm.sh/release-namespace": "checkout"
+      }
+    },
+    "data": {
+      "flags.json": "{\n  \"expressPay\": true,\n  \"addressAutocomplete\": true,\n  \"splitShipments\": false\n}"
+    }
+  },
+  {
+    "apiVersion": "autoscaling/v2",
+    "kind": "HorizontalPodAutoscaler",
+    "metadata": {
+      "name": "checkout-api",
+      "ageMin": 432000,
+      "namespace": "checkout",
+      "labels": {
+        "app.kubernetes.io/name": "checkout-api",
+        "app.kubernetes.io/instance": "checkout-api",
+        "app.kubernetes.io/managed-by": "Helm",
+        "helm.sh/chart": "checkout-api-4.13.0",
+        "app.kubernetes.io/part-of": "checkout"
+      },
+      "annotations": {
+        "meta.helm.sh/release-name": "checkout-api",
+        "meta.helm.sh/release-namespace": "checkout"
+      }
+    },
+    "spec": {
+      "scaleTargetRef": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "checkout-api"
+      },
+      "minReplicas": 4,
+      "maxReplicas": 6,
+      "metrics": [
+        {
+          "type": "Resource",
+          "resource": {
+            "name": "cpu",
+            "target": { "type": "Utilization", "averageUtilization": 65 }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "Deployment",
+    "metadata": {
+      "name": "cart-service",
+      "ageMin": 534240,
+      "namespace": "checkout",
+      "labels": {
+        "app.kubernetes.io/name": "cart-service",
+        "app.kubernetes.io/part-of": "checkout"
+      }
+    },
+    "spec": {
+      "replicas": 3,
+      "revisionHistoryLimit": 10,
+      "progressDeadlineSeconds": 600,
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "cart-service" }
+      },
+      "strategy": {
+        "type": "RollingUpdate",
+        "rollingUpdate": { "maxSurge": 1, "maxUnavailable": 0 }
+      },
+      "template": {
+        "metadata": { "labels": { "app.kubernetes.io/name": "cart-service" } },
+        "spec": {
+          "containers": [
+            {
+              "name": "cart",
+              "image": "ghcr.io/tallyway/cart-service:3.4.2",
+              "imagePullPolicy": "IfNotPresent",
+              "ports": [
+                { "name": "http", "containerPort": 8080, "protocol": "TCP" }
+              ],
+              "env": [{ "name": "REDIS_ADDR", "value": "cart-redis:6379" }],
+              "resources": {
+                "requests": { "cpu": "100m", "memory": "128Mi" },
+                "limits": { "memory": "256Mi" }
+              },
+              "readinessProbe": {
+                "httpGet": { "path": "/healthz", "port": 8080 },
+                "periodSeconds": 10
+              },
+              "securityContext": {
+                "runAsNonRoot": true,
+                "allowPrivilegeEscalation": false,
+                "readOnlyRootFilesystem": true,
+                "capabilities": { "drop": ["ALL"] }
+              }
+            }
+          ],
+          "serviceAccountName": "default"
+        }
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Service",
+    "metadata": {
+      "name": "cart-service",
+      "ageMin": 534240,
+      "namespace": "checkout",
+      "labels": { "app.kubernetes.io/name": "cart-service" }
+    },
+    "spec": {
+      "type": "ClusterIP",
+      "selector": { "app.kubernetes.io/name": "cart-service" },
+      "ports": [
+        { "name": "http", "port": 8080, "targetPort": 8080, "protocol": "TCP" }
+      ]
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "StatefulSet",
+    "metadata": {
+      "name": "cart-redis",
+      "ageMin": 534240,
+      "namespace": "checkout",
+      "labels": { "app.kubernetes.io/name": "cart-redis" }
+    },
+    "spec": {
+      "replicas": 1,
+      "serviceName": "cart-redis",
+      "podManagementPolicy": "OrderedReady",
+      "selector": { "matchLabels": { "app.kubernetes.io/name": "cart-redis" } },
+      "template": {
+        "metadata": { "labels": { "app.kubernetes.io/name": "cart-redis" } },
+        "spec": {
+          "containers": [
+            {
+              "name": "redis",
+              "image": "redis:7.4.1-alpine",
+              "imagePullPolicy": "IfNotPresent",
+              "ports": [
+                { "name": "redis", "containerPort": 6379, "protocol": "TCP" }
+              ],
+              "resources": {
+                "requests": { "cpu": "100m", "memory": "256Mi" },
+                "limits": { "memory": "512Mi" }
+              },
+              "securityContext": { "runAsNonRoot": true, "runAsUser": 999 },
+              "volumeMounts": [{ "name": "data", "mountPath": "/data" }]
+            }
+          ]
+        }
+      },
+      "updateStrategy": { "type": "RollingUpdate" },
+      "volumeClaimTemplates": [
+        {
+          "metadata": { "name": "data" },
+          "spec": {
+            "accessModes": ["ReadWriteOnce"],
+            "storageClassName": "gp3",
+            "resources": { "requests": { "storage": "20Gi" } }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Service",
+    "metadata": {
+      "name": "cart-redis",
+      "ageMin": 534240,
+      "namespace": "checkout",
+      "labels": { "app.kubernetes.io/name": "cart-redis" }
+    },
+    "spec": {
+      "type": "ClusterIP",
+      "selector": { "app.kubernetes.io/name": "cart-redis" },
+      "ports": [
+        { "name": "tcp", "port": 6379, "targetPort": 6379, "protocol": "TCP" }
+      ],
+      "clusterIP": "None"
+    }
+  },
+  {
+    "apiVersion": "networking.k8s.io/v1",
+    "kind": "Ingress",
+    "metadata": {
+      "name": "storefront",
+      "ageMin": 534240,
+      "namespace": "checkout",
+      "annotations": { "cert-manager.io/cluster-issuer": "letsencrypt-prod" }
+    },
+    "spec": {
+      "ingressClassName": "nginx",
+      "tls": [
+        {
+          "hosts": ["tallyway.com", "www.tallyway.com"],
+          "secretName": "tallyway-com-tls"
+        }
+      ],
+      "rules": [
+        {
+          "host": "tallyway.com",
+          "http": {
+            "paths": [
+              {
+                "path": "/api/checkout",
+                "pathType": "Prefix",
+                "backend": {
+                  "service": {
+                    "name": "checkout-api",
+                    "port": { "number": 8080 }
+                  }
+                }
+              },
+              {
+                "path": "/api/cart",
+                "pathType": "Prefix",
+                "backend": {
+                  "service": {
+                    "name": "cart-service",
+                    "port": { "number": 8080 }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ServiceAccount",
+    "metadata": { "name": "default", "ageMin": 534240, "namespace": "checkout" }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "Deployment",
+    "metadata": {
+      "name": "catalog-api",
+      "ageMin": 534240,
+      "namespace": "catalog",
+      "labels": {
+        "app.kubernetes.io/name": "catalog-api",
+        "app.kubernetes.io/part-of": "catalog"
+      }
+    },
+    "spec": {
+      "replicas": 3,
+      "revisionHistoryLimit": 10,
+      "progressDeadlineSeconds": 600,
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "catalog-api" }
+      },
+      "strategy": {
+        "type": "RollingUpdate",
+        "rollingUpdate": { "maxSurge": 1, "maxUnavailable": 0 }
+      },
+      "template": {
+        "metadata": { "labels": { "app.kubernetes.io/name": "catalog-api" } },
+        "spec": {
+          "containers": [
+            {
+              "name": "api",
+              "image": "ghcr.io/tallyway/catalog-api:1.31.0",
+              "imagePullPolicy": "IfNotPresent",
+              "ports": [
+                { "name": "http", "containerPort": 8080, "protocol": "TCP" }
+              ],
+              "env": [
+                {
+                  "name": "ERP_TOKEN",
+                  "valueFrom": {
+                    "secretKeyRef": {
+                      "name": "erp-credentials",
+                      "key": "token"
+                    }
+                  }
+                },
+                { "name": "SPRING_PROFILES_ACTIVE", "value": "prod" }
+              ],
+              "resources": {
+                "requests": { "cpu": "250m", "memory": "512Mi" },
+                "limits": { "memory": "1Gi" }
+              },
+              "readinessProbe": {
+                "httpGet": { "path": "/healthz", "port": 8080 },
+                "periodSeconds": 10
+              },
+              "securityContext": { "runAsNonRoot": true, "runAsUser": 1001 }
+            }
+          ],
+          "serviceAccountName": "default"
+        }
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Service",
+    "metadata": {
+      "name": "catalog-api",
+      "ageMin": 534240,
+      "namespace": "catalog",
+      "labels": { "app.kubernetes.io/name": "catalog-api" }
+    },
+    "spec": {
+      "type": "ClusterIP",
+      "selector": { "app.kubernetes.io/name": "catalog-api" },
+      "ports": [
+        { "name": "http", "port": 8080, "targetPort": 8080, "protocol": "TCP" }
+      ]
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "Deployment",
+    "metadata": {
+      "name": "product-images",
+      "ageMin": 534240,
+      "namespace": "catalog",
+      "labels": {
+        "app.kubernetes.io/name": "product-images",
+        "app.kubernetes.io/part-of": "catalog"
+      }
+    },
+    "spec": {
+      "replicas": 2,
+      "revisionHistoryLimit": 10,
+      "progressDeadlineSeconds": 600,
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "product-images" }
+      },
+      "strategy": {
+        "type": "RollingUpdate",
+        "rollingUpdate": { "maxSurge": 1, "maxUnavailable": 0 }
+      },
+      "template": {
+        "metadata": {
+          "labels": { "app.kubernetes.io/name": "product-images" }
+        },
+        "spec": {
+          "containers": [
+            {
+              "name": "nginx",
+              "image": "ghcr.io/tallyway/product-images:latest",
+              "imagePullPolicy": "IfNotPresent",
+              "ports": [
+                { "name": "http", "containerPort": 8080, "protocol": "TCP" }
+              ],
+              "resources": { "requests": { "cpu": "50m", "memory": "32Mi" } },
+              "readinessProbe": {
+                "httpGet": { "path": "/healthz", "port": 8080 },
+                "periodSeconds": 10
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Service",
+    "metadata": {
+      "name": "product-images",
+      "ageMin": 534240,
+      "namespace": "catalog",
+      "labels": { "app.kubernetes.io/name": "product-images" }
+    },
+    "spec": {
+      "type": "ClusterIP",
+      "selector": { "app.kubernetes.io/name": "product-images" },
+      "ports": [
+        { "name": "http", "port": 80, "targetPort": 8080, "protocol": "TCP" }
+      ]
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Secret",
+    "metadata": {
+      "name": "erp-credentials",
+      "ageMin": 534240,
+      "namespace": "catalog"
+    },
+    "type": "Opaque",
+    "data": { "token": "ZXJwX3Rva183NzgxYTBjMmQ54oCi4oCi4oCi4oCi" }
+  },
+  {
+    "apiVersion": "networking.k8s.io/v1",
+    "kind": "Ingress",
+    "metadata": {
+      "name": "catalog",
+      "ageMin": 534240,
+      "namespace": "catalog",
+      "annotations": { "cert-manager.io/cluster-issuer": "letsencrypt-prod" }
+    },
+    "spec": {
+      "ingressClassName": "nginx",
+      "tls": [
+        {
+          "hosts": ["catalog.tallyway.com"],
+          "secretName": "catalog-tallyway-com-tls"
+        }
+      ],
+      "rules": [
+        {
+          "host": "catalog.tallyway.com",
+          "http": {
+            "paths": [
+              {
+                "path": "/",
+                "pathType": "Prefix",
+                "backend": {
+                  "service": {
+                    "name": "catalog-api",
+                    "port": { "number": 8080 }
+                  }
+                }
+              },
+              {
+                "path": "/img",
+                "pathType": "Prefix",
+                "backend": {
+                  "service": {
+                    "name": "product-images",
+                    "port": { "number": 80 }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ServiceAccount",
+    "metadata": { "name": "default", "ageMin": 534240, "namespace": "catalog" }
+  },
+  {
+    "apiVersion": "networking.k8s.io/v1",
+    "kind": "Ingress",
+    "metadata": {
+      "name": "api",
+      "ageMin": 558720,
+      "namespace": "payments",
+      "annotations": {
+        "cert-manager.io/cluster-issuer": "letsencrypt-prod",
+        "nginx.ingress.kubernetes.io/backend-protocol": "HTTPS"
+      }
+    },
+    "spec": {
+      "ingressClassName": "nginx",
+      "tls": [
+        { "hosts": ["api.tallyway.com"], "secretName": "api-tallyway-com-tls" }
+      ],
+      "rules": [
+        {
+          "host": "api.tallyway.com",
+          "http": {
+            "paths": [
+              {
+                "path": "/v1",
+                "pathType": "Prefix",
+                "backend": {
+                  "service": {
+                    "name": "payment-gateway",
+                    "port": { "number": 8443 }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "StatefulSet",
+    "metadata": {
+      "name": "opensearch",
+      "ageMin": 293760,
+      "namespace": "search",
+      "labels": { "app.kubernetes.io/name": "opensearch" }
+    },
+    "spec": {
+      "replicas": 3,
+      "serviceName": "opensearch",
+      "podManagementPolicy": "OrderedReady",
+      "selector": { "matchLabels": { "app.kubernetes.io/name": "opensearch" } },
+      "template": {
+        "metadata": { "labels": { "app.kubernetes.io/name": "opensearch" } },
+        "spec": {
+          "containers": [
+            {
+              "name": "opensearch",
+              "image": "opensearchproject/opensearch:2.17.1",
+              "imagePullPolicy": "IfNotPresent",
+              "ports": [
+                { "name": "http", "containerPort": 9200, "protocol": "TCP" }
+              ],
+              "env": [
+                { "name": "OPENSEARCH_JAVA_OPTS", "value": "-Xms4g -Xmx4g" },
+                { "name": "cluster.name", "value": "tallyway-search" }
+              ],
+              "resources": {
+                "requests": { "cpu": "1", "memory": "6Gi" },
+                "limits": { "memory": "8Gi" }
+              },
+              "securityContext": { "runAsNonRoot": true, "runAsUser": 1000 },
+              "volumeMounts": [
+                { "name": "data", "mountPath": "/usr/share/opensearch/data" }
+              ]
+            }
+          ],
+          "tolerations": [
+            {
+              "key": "workload",
+              "operator": "Equal",
+              "value": "stateful",
+              "effect": "NoSchedule"
+            }
+          ],
+          "nodeSelector": { "tallyway.dev/pool": "stateful" }
+        }
+      },
+      "updateStrategy": { "type": "RollingUpdate" },
+      "volumeClaimTemplates": [
+        {
+          "metadata": { "name": "data" },
+          "spec": {
+            "accessModes": ["ReadWriteOnce"],
+            "storageClassName": "gp3",
+            "resources": { "requests": { "storage": "300Gi" } }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Service",
+    "metadata": {
+      "name": "opensearch",
+      "ageMin": 293760,
+      "namespace": "search",
+      "labels": { "app.kubernetes.io/name": "opensearch" }
+    },
+    "spec": {
+      "type": "ClusterIP",
+      "selector": { "app.kubernetes.io/name": "opensearch" },
+      "ports": [
+        { "name": "tcp", "port": 9200, "targetPort": 9200, "protocol": "TCP" }
+      ],
+      "clusterIP": "None"
+    }
+  },
+  {
+    "apiVersion": "policy/v1",
+    "kind": "PodDisruptionBudget",
+    "metadata": {
+      "name": "opensearch",
+      "ageMin": 293760,
+      "namespace": "search"
+    },
+    "spec": {
+      "minAvailable": 2,
+      "selector": { "matchLabels": { "app.kubernetes.io/name": "opensearch" } }
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "Deployment",
+    "metadata": {
+      "name": "search-indexer",
+      "ageMin": 293760,
+      "namespace": "search",
+      "labels": {
+        "app.kubernetes.io/name": "search-indexer",
+        "app.kubernetes.io/part-of": "search"
+      },
+      "annotations": { "deployment.kubernetes.io/revision": "9" }
+    },
+    "spec": {
+      "replicas": 2,
+      "revisionHistoryLimit": 10,
+      "progressDeadlineSeconds": 600,
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "search-indexer" }
+      },
+      "strategy": {
+        "type": "RollingUpdate",
+        "rollingUpdate": { "maxSurge": 1, "maxUnavailable": 0 }
+      },
+      "template": {
+        "metadata": {
+          "labels": { "app.kubernetes.io/name": "search-indexer" }
+        },
+        "spec": {
+          "containers": [
+            {
+              "name": "worker",
+              "image": "ghcr.io/tallyway/search-indexer:2.3.0",
+              "imagePullPolicy": "IfNotPresent",
+              "env": [
+                { "name": "OPENSEARCH_URL", "value": "http://opensearch:9200" },
+                { "name": "BATCH_SIZE", "value": "1000" }
+              ],
+              "resources": {
+                "requests": { "cpu": "250m", "memory": "384Mi" },
+                "limits": { "memory": "512Mi" }
+              },
+              "securityContext": {
+                "runAsNonRoot": true,
+                "allowPrivilegeEscalation": false,
+                "readOnlyRootFilesystem": true,
+                "capabilities": { "drop": ["ALL"] }
+              }
+            }
+          ],
+          "serviceAccountName": "default"
+        }
+      }
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "ReplicaSet",
+    "metadata": {
+      "name": "search-indexer-7c9b5d4f8",
+      "ageMin": 2880,
+      "namespace": "search",
+      "labels": { "app.kubernetes.io/name": "search-indexer" },
+      "annotations": {
+        "deployment.kubernetes.io/revision": "9",
+        "tallyway.dev/owner": "Deployment/search-indexer"
+      }
+    },
+    "spec": {
+      "replicas": 2,
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "search-indexer" }
+      },
+      "template": {
+        "metadata": {
+          "labels": { "app.kubernetes.io/name": "search-indexer" }
+        },
+        "spec": {
+          "containers": [
+            {
+              "name": "worker",
+              "image": "ghcr.io/tallyway/search-indexer:2.3.0",
+              "imagePullPolicy": "IfNotPresent",
+              "env": [
+                { "name": "OPENSEARCH_URL", "value": "http://opensearch:9200" },
+                { "name": "BATCH_SIZE", "value": "1000" }
+              ],
+              "resources": {
+                "requests": { "cpu": "250m", "memory": "384Mi" },
+                "limits": { "memory": "512Mi" }
+              },
+              "securityContext": {
+                "runAsNonRoot": true,
+                "allowPrivilegeEscalation": false,
+                "readOnlyRootFilesystem": true,
+                "capabilities": { "drop": ["ALL"] }
+              }
+            }
+          ],
+          "serviceAccountName": "default"
+        }
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ServiceAccount",
+    "metadata": { "name": "default", "ageMin": 293760, "namespace": "search" }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "Deployment",
+    "metadata": {
+      "name": "auth-service",
+      "ageMin": 518400,
+      "namespace": "identity",
+      "labels": {
+        "app.kubernetes.io/name": "auth-service",
+        "app.kubernetes.io/part-of": "identity"
+      }
+    },
+    "spec": {
+      "replicas": 3,
+      "revisionHistoryLimit": 10,
+      "progressDeadlineSeconds": 600,
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "auth-service" }
+      },
+      "strategy": {
+        "type": "RollingUpdate",
+        "rollingUpdate": { "maxSurge": 1, "maxUnavailable": 0 }
+      },
+      "template": {
+        "metadata": { "labels": { "app.kubernetes.io/name": "auth-service" } },
+        "spec": {
+          "containers": [
+            {
+              "name": "auth",
+              "image": "ghcr.io/tallyway/auth-service:7.0.4",
+              "imagePullPolicy": "IfNotPresent",
+              "ports": [
+                { "name": "http", "containerPort": 8080, "protocol": "TCP" }
+              ],
+              "env": [
+                {
+                  "name": "JWT_SIGNING_KEY",
+                  "valueFrom": {
+                    "secretKeyRef": {
+                      "name": "jwt-signing-key",
+                      "key": "private.pem"
+                    }
+                  }
+                }
+              ],
+              "resources": {
+                "requests": { "cpu": "200m", "memory": "192Mi" },
+                "limits": { "memory": "320Mi" }
+              },
+              "readinessProbe": {
+                "httpGet": { "path": "/healthz", "port": 8080 },
+                "periodSeconds": 10
+              },
+              "securityContext": {
+                "runAsNonRoot": true,
+                "allowPrivilegeEscalation": false,
+                "readOnlyRootFilesystem": true,
+                "capabilities": { "drop": ["ALL"] }
+              }
+            }
+          ],
+          "serviceAccountName": "auth-service"
+        }
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Service",
+    "metadata": {
+      "name": "auth-service",
+      "ageMin": 518400,
+      "namespace": "identity",
+      "labels": { "app.kubernetes.io/name": "auth-service" }
+    },
+    "spec": {
+      "type": "ClusterIP",
+      "selector": { "app.kubernetes.io/name": "auth-service" },
+      "ports": [
+        { "name": "http", "port": 8080, "targetPort": 8080, "protocol": "TCP" }
+      ]
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Secret",
+    "metadata": {
+      "name": "jwt-signing-key",
+      "ageMin": 37440,
+      "namespace": "identity"
+    },
+    "type": "Opaque",
+    "data": {
+      "private.pem": "LS0tLS1CRUdJTiBFQyBQUklWQVRFIEtFWS0tLS0tCk1IY0NBUUVFSeKAouKAouKAouKAogotLS0tLUVORCBFQyBQUklWQVRFIEtFWS0tLS0t",
+      "kid": "MjAyNi0xMC1h"
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ServiceAccount",
+    "metadata": {
+      "name": "auth-service",
+      "ageMin": 518400,
+      "namespace": "identity"
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ServiceAccount",
+    "metadata": {
+      "name": "vault-sync",
+      "ageMin": 302400,
+      "namespace": "identity"
+    }
+  },
+  {
+    "apiVersion": "rbac.authorization.k8s.io/v1",
+    "kind": "Role",
+    "metadata": {
+      "name": "secret-manager",
+      "ageMin": 302400,
+      "namespace": "identity"
+    },
+    "rules": [{ "apiGroups": [""], "resources": ["secrets"], "verbs": ["*"] }]
+  },
+  {
+    "apiVersion": "rbac.authorization.k8s.io/v1",
+    "kind": "RoleBinding",
+    "metadata": {
+      "name": "vault-sync-secrets",
+      "ageMin": 302400,
+      "namespace": "identity"
+    },
+    "roleRef": {
+      "apiGroup": "rbac.authorization.k8s.io",
+      "kind": "Role",
+      "name": "secret-manager"
+    },
+    "subjects": [
+      {
+        "kind": "ServiceAccount",
+        "name": "vault-sync",
+        "namespace": "identity"
+      }
+    ]
+  },
+  {
+    "apiVersion": "networking.k8s.io/v1",
+    "kind": "NetworkPolicy",
+    "metadata": {
+      "name": "default-deny",
+      "ageMin": 518400,
+      "namespace": "identity"
+    },
+    "spec": { "podSelector": {}, "policyTypes": ["Ingress", "Egress"] }
+  },
+  {
+    "apiVersion": "networking.k8s.io/v1",
+    "kind": "NetworkPolicy",
+    "metadata": {
+      "name": "allow-auth-ingress",
+      "ageMin": 518400,
+      "namespace": "identity"
+    },
+    "spec": {
+      "podSelector": {
+        "matchLabels": { "app.kubernetes.io/name": "auth-service" }
+      },
+      "policyTypes": ["Ingress"],
+      "ingress": [
+        { "from": [{ "namespaceSelector": {} }], "ports": [{ "port": 8080 }] }
+      ]
+    }
+  },
+  {
+    "apiVersion": "apps/v1",
+    "kind": "Deployment",
+    "metadata": {
+      "name": "clickstream-ingest",
+      "ageMin": 138240,
+      "namespace": "analytics",
+      "labels": {
+        "app.kubernetes.io/name": "clickstream-ingest",
+        "app.kubernetes.io/part-of": "analytics"
+      }
+    },
+    "spec": {
+      "replicas": 2,
+      "revisionHistoryLimit": 10,
+      "progressDeadlineSeconds": 600,
+      "selector": {
+        "matchLabels": { "app.kubernetes.io/name": "clickstream-ingest" }
+      },
+      "strategy": {
+        "type": "RollingUpdate",
+        "rollingUpdate": { "maxSurge": 1, "maxUnavailable": 0 }
+      },
+      "template": {
+        "metadata": {
+          "labels": { "app.kubernetes.io/name": "clickstream-ingest" }
+        },
+        "spec": {
+          "containers": [
+            {
+              "name": "ingest",
+              "image": "ghcr.io/tallyway/clickstream-ingest:0.18.1",
+              "imagePullPolicy": "IfNotPresent",
+              "ports": [
+                { "name": "http", "containerPort": 8080, "protocol": "TCP" }
+              ],
+              "env": [
+                { "name": "STREAM", "value": "tallyway-clickstream" },
+                { "name": "AWS_REGION", "value": "us-east-1" }
+              ],
+              "resources": { "requests": { "cpu": "500m", "memory": "320Mi" } },
+              "readinessProbe": {
+                "httpGet": { "path": "/healthz", "port": 8080 },
+                "periodSeconds": 10
+              }
+            }
+          ],
+          "serviceAccountName": "default"
+        }
+      }
+    }
+  },
+  {
+    "apiVersion": "batch/v1",
+    "kind": "Job",
+    "metadata": {
+      "name": "backfill-orders-2026-10",
+      "ageMin": 52,
+      "namespace": "analytics",
+      "labels": { "app.kubernetes.io/name": "backfill-orders" }
+    },
+    "spec": {
+      "completions": 1,
+      "parallelism": 1,
+      "backoffLimit": 4,
+      "template": {
+        "metadata": {
+          "labels": { "app.kubernetes.io/name": "backfill-orders" }
+        },
+        "spec": {
+          "restartPolicy": "Never",
+          "containers": [
+            {
+              "name": "spark",
+              "image": "ghcr.io/tallyway/orders-backfill:2026.10.2",
+              "imagePullPolicy": "IfNotPresent",
+              "resources": {
+                "requests": { "cpu": "12", "memory": "24Gi" },
+                "limits": { "memory": "32Gi" }
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "PersistentVolumeClaim",
+    "metadata": {
+      "name": "warehouse-scratch",
+      "ageMin": 52,
+      "namespace": "analytics"
+    },
+    "spec": {
+      "accessModes": ["ReadWriteOnce"],
+      "storageClassName": "io2-fast",
+      "resources": { "requests": { "storage": "1Ti" } }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ResourceQuota",
+    "metadata": {
+      "name": "analytics-quota",
+      "ageMin": 138240,
+      "namespace": "analytics"
+    },
+    "spec": {
+      "hard": { "requests.cpu": "16", "requests.memory": "64Gi", "pods": "30" }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "LimitRange",
+    "metadata": {
+      "name": "analytics-defaults",
+      "ageMin": 138240,
+      "namespace": "analytics"
+    },
+    "spec": {
+      "limits": [
+        {
+          "type": "Container",
+          "default": { "cpu": "1", "memory": "1Gi" },
+          "defaultRequest": { "cpu": "250m", "memory": "256Mi" },
+          "max": { "cpu": "16", "memory": "48Gi" }
+        }
+      ]
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ServiceAccount",
+    "metadata": {
+      "name": "default",
+      "ageMin": 138240,
+      "namespace": "analytics"
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "ServiceAccount",
+    "metadata": {
+      "name": "deployer",
+      "ageMin": 432000,
+      "namespace": "ci",
+      "annotations": {
+        "tallyway.dev/used-by": "github-actions OIDC (tallyway/infra)"
+      }
+    }
+  },
+  {
+    "apiVersion": "v1",
+    "kind": "Secret",
+    "metadata": {
+      "name": "deployer-token",
+      "ageMin": 432000,
+      "namespace": "ci",
+      "annotations": { "kubernetes.io/service-account.name": "deployer" }
+    },
+    "type": "kubernetes.io/service-account-token",
+    "data": {
+      "token": "ZXlKaGJHY2lPaUpTVXpJMU5pSXNJbXRwWkNJNuKAouKAouKAouKAog==",
+      "ca.crt": "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0t4oCi4oCi4oCi4oCi"
+    }
+  },
+  {
+    "apiVersion": "rbac.authorization.k8s.io/v1",
+    "kind": "ClusterRoleBinding",
+    "metadata": { "name": "ci-deployer-admin", "ageMin": 432000 },
+    "roleRef": {
+      "apiGroup": "rbac.authorization.k8s.io",
+      "kind": "ClusterRole",
+      "name": "cluster-admin"
+    },
+    "subjects": [
+      { "kind": "ServiceAccount", "name": "deployer", "namespace": "ci" }
+    ]
+  },
+  {
+    "apiVersion": "rbac.authorization.k8s.io/v1",
+    "kind": "ClusterRole",
+    "metadata": {
+      "name": "cluster-admin",
+      "ageMin": 593280,
+      "labels": { "kubernetes.io/bootstrapping": "rbac-defaults" }
+    },
+    "rules": [
+      { "apiGroups": ["*"], "resources": ["*"], "verbs": ["*"] },
+      { "nonResourceURLs": ["*"], "verbs": ["*"] }
+    ]
+  },
+  {
+    "apiVersion": "rbac.authorization.k8s.io/v1",
+    "kind": "ClusterRole",
+    "metadata": {
+      "name": "admin",
+      "ageMin": 593280,
+      "labels": { "kubernetes.io/bootstrapping": "rbac-defaults" }
+    },
+    "rules": [
+      {
+        "apiGroups": [
+          "",
+          "apps",
+          "batch",
+          "autoscaling",
+          "networking.k8s.io",
+          "policy"
+        ],
+        "resources": ["*"],
+        "verbs": ["*"]
+      },
+      {
+        "apiGroups": ["rbac.authorization.k8s.io"],
+        "resources": ["roles", "rolebindings"],
+        "verbs": ["*"]
+      }
+    ]
+  },
+  {
+    "apiVersion": "rbac.authorization.k8s.io/v1",
+    "kind": "ClusterRole",
+    "metadata": {
+      "name": "edit",
+      "ageMin": 593280,
+      "labels": { "kubernetes.io/bootstrapping": "rbac-defaults" }
+    },
+    "rules": [
+      {
+        "apiGroups": [
+          "",
+          "apps",
+          "batch",
+          "autoscaling",
+          "networking.k8s.io",
+          "policy"
+        ],
+        "resources": [
+          "pods",
+          "pods/exec",
+          "pods/log",
+          "deployments",
+          "replicasets",
+          "statefulsets",
+          "daemonsets",
+          "jobs",
+          "cronjobs",
+          "services",
+          "configmaps",
+          "secrets",
+          "persistentvolumeclaims",
+          "ingresses",
+          "horizontalpodautoscalers"
+        ],
+        "verbs": ["get", "list", "watch", "create", "update", "patch", "delete"]
+      }
+    ]
+  },
+  {
+    "apiVersion": "rbac.authorization.k8s.io/v1",
+    "kind": "ClusterRole",
+    "metadata": {
+      "name": "view",
+      "ageMin": 593280,
+      "labels": { "kubernetes.io/bootstrapping": "rbac-defaults" }
+    },
+    "rules": [
+      {
+        "apiGroups": [
+          "",
+          "apps",
+          "batch",
+          "autoscaling",
+          "networking.k8s.io",
+          "policy"
+        ],
+        "resources": [
+          "pods",
+          "pods/log",
+          "deployments",
+          "replicasets",
+          "statefulsets",
+          "daemonsets",
+          "jobs",
+          "cronjobs",
+          "services",
+          "configmaps",
+          "persistentvolumeclaims",
+          "ingresses",
+          "horizontalpodautoscalers",
+          "events",
+          "namespaces"
+        ],
+        "verbs": ["get", "list", "watch"]
+      }
+    ]
+  },
+  {
+    "apiVersion": "rbac.authorization.k8s.io/v1",
+    "kind": "ClusterRoleBinding",
+    "metadata": {
+      "name": "cluster-admin",
+      "ageMin": 593280,
+      "labels": { "kubernetes.io/bootstrapping": "rbac-defaults" }
+    },
+    "roleRef": {
+      "apiGroup": "rbac.authorization.k8s.io",
+      "kind": "ClusterRole",
+      "name": "cluster-admin"
+    },
+    "subjects": [
+      {
+        "kind": "Group",
+        "name": "system:masters",
+        "apiGroup": "rbac.authorization.k8s.io"
+      }
+    ]
+  },
+  {
+    "apiVersion": "rbac.authorization.k8s.io/v1",
+    "kind": "ClusterRole",
+    "metadata": { "name": "tallyway-oncall", "ageMin": 547200 },
+    "rules": [
+      {
+        "apiGroups": ["*"],
+        "resources": ["*"],
+        "verbs": ["get", "list", "watch"]
+      },
+      {
+        "apiGroups": [""],
+        "resources": ["pods/exec", "pods/portforward"],
+        "verbs": ["create"]
+      },
+      {
+        "apiGroups": ["apps"],
+        "resources": ["deployments", "statefulsets"],
+        "verbs": ["patch"]
+      },
+      { "apiGroups": [""], "resources": ["nodes"], "verbs": ["patch"] },
+      { "apiGroups": [""], "resources": ["pods"], "verbs": ["delete"] }
+    ]
+  },
+  {
+    "apiVersion": "rbac.authorization.k8s.io/v1",
+    "kind": "ClusterRoleBinding",
+    "metadata": { "name": "tallyway-oncall", "ageMin": 547200 },
+    "roleRef": {
+      "apiGroup": "rbac.authorization.k8s.io",
+      "kind": "ClusterRole",
+      "name": "tallyway-oncall"
+    },
+    "subjects": [
+      {
+        "kind": "Group",
+        "name": "tallyway:sre",
+        "apiGroup": "rbac.authorization.k8s.io"
+      }
+    ]
+  },
+  {
+    "apiVersion": "rbac.authorization.k8s.io/v1",
+    "kind": "ClusterRoleBinding",
+    "metadata": { "name": "engineering-view", "ageMin": 547200 },
+    "roleRef": {
+      "apiGroup": "rbac.authorization.k8s.io",
+      "kind": "ClusterRole",
+      "name": "view"
+    },
+    "subjects": [
+      {
+        "kind": "Group",
+        "name": "tallyway:engineering",
+        "apiGroup": "rbac.authorization.k8s.io"
+      }
+    ]
+  }
+]

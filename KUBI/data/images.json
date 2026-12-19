@@ -1,0 +1,448 @@
+[
+  {
+    "image": "ghcr.io/tallyway/ledger-writer",
+    "tags": ["2.7.1", "2.7.3", "2.8.0"],
+    "cpu": 0.09,
+    "mem": 212,
+    "memPeak": 268,
+    "startSeconds": 4,
+    "shell": "none",
+    "os": "Distroless (gcr.io/distroless/static-debian12)",
+    "process": "/ledger-writer",
+    "user": "nonroot",
+    "logs": [
+      "{\"level\":\"info\",\"msg\":\"journal batch committed\",\"entries\":{n:12-180},\"lsn\":\"0/{hex}\",\"took_ms\":{n:3-41}}",
+      "{\"level\":\"info\",\"msg\":\"consumer lag\",\"topic\":\"payments.captured\",\"partition\":{n:0-11},\"lag\":{n:0-40}}",
+      "{\"level\":\"debug\",\"msg\":\"idempotency key reused\",\"key\":\"idk_{hex}\",\"outcome\":\"replayed\"}",
+      "{\"level\":\"info\",\"msg\":\"ledger balanced\",\"account\":\"acct_{hex}\",\"delta_minor\":{n:-90000-90000}}",
+      "{\"level\":\"warn\",\"msg\":\"slow commit\",\"took_ms\":{n:240-900},\"pool_in_use\":{n:14-20},\"pool_max\":20}"
+    ],
+    "dying": []
+  },
+  {
+    "image": "ghcr.io/tallyway/payment-gateway",
+    "tags": ["5.1.8", "5.2.1"],
+    "cpu": 0.34,
+    "mem": 148,
+    "memPeak": 190,
+    "startSeconds": 3,
+    "shell": "sh",
+    "os": "Alpine Linux v3.20",
+    "process": "/usr/local/bin/gateway serve",
+    "user": "gateway",
+    "logs": [
+      "{ip} - - \"POST /v1/{charges|refunds|payment_intents} HTTP/1.1\" {200|200|200|201|402|409} {n:120-2400} {n:8-140}ms req={hex}",
+      "{ip} - - \"GET /v1/payment_intents/pi_{hex} HTTP/1.1\" 200 {n:300-900} {n:2-30}ms req={hex}",
+      "level=info msg=\"upstream healthy\" provider={stripe|adyen} p99_ms={n:80-320}",
+      "level=warn msg=\"retrying upstream\" provider={stripe|adyen} attempt=2 err=\"context deadline exceeded\""
+    ],
+    "dying": []
+  },
+  {
+    "image": "ghcr.io/tallyway/checkout-api",
+    "tags": ["4.11.2", "4.12.0", "4.13.0"],
+    "cpu": 0.42,
+    "mem": 318,
+    "memPeak": 400,
+    "startSeconds": 9,
+    "shell": "sh",
+    "os": "Debian GNU/Linux 12 (bookworm)",
+    "process": "node --enable-source-maps dist/server.js",
+    "user": "node",
+    "logs": [
+      "{\"level\":30,\"msg\":\"request completed\",\"method\":\"{GET|POST|POST|PUT}\",\"url\":\"/api/{cart|checkout/session|checkout/confirm|shipping/quote}\",\"statusCode\":{200|200|200|201|422},\"responseTime\":{n:9-260}}",
+      "{\"level\":30,\"msg\":\"order placed\",\"orderId\":\"ord_{hex}\",\"items\":{n:1-7},\"total\":\"{n:12-480}.{n:10-99} USD\"}",
+      "{\"level\":40,\"msg\":\"tax provider slow\",\"provider\":\"avalara\",\"ms\":{n:800-2100}}",
+      "{\"level\":30,\"msg\":\"cache\",\"hit\":{true|true|false},\"key\":\"quote:{hex}\"}"
+    ],
+    "dying": []
+  },
+  {
+    "image": "ghcr.io/tallyway/cart-service",
+    "tags": ["3.4.2"],
+    "cpu": 0.12,
+    "mem": 96,
+    "memPeak": 120,
+    "startSeconds": 2,
+    "shell": "sh",
+    "os": "Alpine Linux v3.20",
+    "process": "/app/cart-service",
+    "user": "app",
+    "logs": [
+      "INFO  cart.update user=u_{hex} items={n:1-12} redis_ms={n:1-6}",
+      "INFO  cart.merge anonymous=a_{hex} user=u_{hex}",
+      "DEBUG redis pool active={n:2-30} idle={n:2-30}"
+    ],
+    "dying": []
+  },
+  {
+    "image": "ghcr.io/tallyway/catalog-api",
+    "tags": ["1.31.0"],
+    "cpu": 0.21,
+    "mem": 402,
+    "memPeak": 480,
+    "startSeconds": 14,
+    "shell": "bash",
+    "os": "Ubuntu 24.04.1 LTS",
+    "process": "java -XX:MaxRAMPercentage=75 -jar catalog-api.jar",
+    "user": "catalog",
+    "logs": [
+      "{ts} INFO  [http-nio-8080-exec-{n:1-40}] c.t.catalog.ProductController : GET /products/{n:10000-99999} 200 {n:4-60}ms",
+      "{ts} INFO  [scheduling-1] c.t.catalog.PriceSync : synced {n:40-400} prices from erp in {n:200-1900}ms",
+      "{ts} WARN  [http-nio-8080-exec-{n:1-40}] c.t.catalog.ImageResolver : missing image for sku TW-{n:1000-9999}"
+    ],
+    "dying": []
+  },
+  {
+    "image": "ghcr.io/tallyway/product-images",
+    "tags": ["latest"],
+    "cpu": 0.03,
+    "mem": 24,
+    "memPeak": 30,
+    "startSeconds": 1,
+    "shell": "sh",
+    "os": "Alpine Linux v3.20",
+    "process": "nginx: master process nginx -g daemon off;",
+    "user": "root",
+    "logs": [
+      "{ip} - - \"GET /img/{n:10000-99999}/{thumb|large|zoom}.webp HTTP/1.1\" {200|200|200|304} {n:2000-90000} \"-\" \"Mozilla/5.0\"",
+      "{ip} - - \"GET /healthz HTTP/1.1\" 200 2 \"-\" \"kube-probe/1.31\""
+    ],
+    "dying": []
+  },
+  {
+    "image": "ghcr.io/tallyway/search-indexer",
+    "tags": ["2.3.0"],
+    "cpu": 0.55,
+    "mem": 470,
+    "memPeak": 694,
+    "startSeconds": 6,
+    "shell": "sh",
+    "os": "Debian GNU/Linux 12 (bookworm)",
+    "process": "python -m indexer.worker",
+    "user": "indexer",
+    "logs": [
+      "INFO indexer.worker: indexed batch size={n:200-1000} took={n:300-2200}ms index=products-v7",
+      "INFO indexer.worker: queue depth={n:0-12000}",
+      "DEBUG indexer.embed: loaded model all-MiniLM-L6-v2 dims=384"
+    ],
+    "dying": [
+      "INFO indexer.worker: starting, batch_size=1000 index=products-v7",
+      "INFO indexer.embed: loading model all-MiniLM-L6-v2 into memory",
+      "INFO indexer.worker: indexed batch size=1000 took=2140ms index=products-v7",
+      "WARNING indexer.worker: rss=498Mi approaching limit"
+    ]
+  },
+  {
+    "image": "ghcr.io/tallyway/auth-service",
+    "tags": ["7.0.4"],
+    "cpu": 0.18,
+    "mem": 164,
+    "memPeak": 200,
+    "startSeconds": 5,
+    "shell": "sh",
+    "os": "Alpine Linux v3.20",
+    "process": "/srv/auth-service",
+    "user": "auth",
+    "logs": [
+      "time={ts} level=INFO msg=\"token issued\" client={web|ios|android|partner-api} sub=u_{hex} ttl=900",
+      "time={ts} level=INFO msg=\"jwks served\" kid=2026-10-a etag=\"{hex}\"",
+      "time={ts} level=WARN msg=\"login failed\" reason={bad_password|mfa_timeout|locked} ip={ip}"
+    ],
+    "dying": []
+  },
+  {
+    "image": "ghcr.io/tallyway/clickstream-ingest",
+    "tags": ["0.18.1"],
+    "cpu": 0.62,
+    "mem": 280,
+    "memPeak": 340,
+    "startSeconds": 3,
+    "shell": "sh",
+    "os": "Debian GNU/Linux 12 (bookworm)",
+    "process": "/opt/ingest/bin/ingest",
+    "user": "ingest",
+    "logs": [
+      "ingest flushed events={n:4000-26000} bytes={n:1-9}.{n:1-9}MB to s3://tallyway-clickstream/raw/dt=2026-10-26/",
+      "ingest kinesis shard=shardId-00000000000{n:0-7} behind_ms={n:0-1800}"
+    ],
+    "dying": []
+  },
+  {
+    "image": "ghcr.io/tallyway/orders-backfill",
+    "tags": ["2026.10.2"],
+    "cpu": 3.8,
+    "mem": 6100,
+    "memPeak": 7000,
+    "startSeconds": 12,
+    "shell": "bash",
+    "os": "Debian GNU/Linux 12 (bookworm)",
+    "process": "spark-submit --class Backfill orders.jar",
+    "user": "spark",
+    "logs": [
+      "26/10/26 {ts} INFO DAGScheduler: Job {n:1-40} finished: stage {n:1-90}, took {n:1-90}.{n:100-999} s"
+    ],
+    "dying": []
+  },
+  {
+    "image": "ghcr.io/tallyway/settlement-batch",
+    "tags": ["1.9.0"],
+    "cpu": 0.3,
+    "mem": 180,
+    "memPeak": 220,
+    "startSeconds": 2,
+    "shell": "sh",
+    "os": "Alpine Linux v3.20",
+    "process": "/app/settle --window=24h",
+    "user": "app",
+    "logs": [
+      "settle: matched {n:2000-9000} captures against {stripe|adyen} payout po_{hex}",
+      "settle: wrote settlement report s3://tallyway-finance/settlements/2026-10-26.csv"
+    ],
+    "dying": []
+  },
+  {
+    "image": "postgres",
+    "tags": ["16.4"],
+    "cpu": 0.28,
+    "mem": 1450,
+    "memPeak": 1700,
+    "startSeconds": 7,
+    "shell": "bash",
+    "os": "Debian GNU/Linux 12 (bookworm)",
+    "process": "postgres -c config_file=/etc/postgresql/postgresql.conf",
+    "user": "postgres",
+    "logs": [
+      "{ts} UTC [{n:100-9999}] LOG:  checkpoint complete: wrote {n:40-900} buffers ({n:0-3}.{n:0-9}%); 0 WAL file(s) added",
+      "{ts} UTC [{n:100-9999}] LOG:  duration: {n:200-1400}.{n:100-999} ms  statement: SELECT * FROM ledger_entries WHERE account_id = $1",
+      "{ts} UTC [{n:100-9999}] LOG:  automatic vacuum of table \"ledger.public.ledger_entries\": index scans: 1"
+    ],
+    "dying": []
+  },
+  {
+    "image": "redis",
+    "tags": ["7.4.1-alpine"],
+    "cpu": 0.05,
+    "mem": 210,
+    "memPeak": 240,
+    "startSeconds": 1,
+    "shell": "sh",
+    "os": "Alpine Linux v3.20",
+    "process": "redis-server *:6379",
+    "user": "redis",
+    "logs": [
+      "1:M {ts} * {n:100-1000} changes in 60 seconds. Saving...",
+      "1:M {ts} * Background saving terminated with success"
+    ],
+    "dying": []
+  },
+  {
+    "image": "opensearchproject/opensearch",
+    "tags": ["2.17.1"],
+    "cpu": 0.9,
+    "mem": 4300,
+    "memPeak": 4800,
+    "startSeconds": 40,
+    "shell": "bash",
+    "os": "Amazon Linux 2023",
+    "process": "/usr/share/opensearch/jdk/bin/java -Xms4g -Xmx4g",
+    "user": "opensearch",
+    "logs": [
+      "[{ts}][INFO ][o.o.c.r.a.AllocationService] [opensearch-{n:0-2}] Cluster health status changed from [YELLOW] to [GREEN]",
+      "[{ts}][INFO ][o.o.i.s.IndexShard] [opensearch-{n:0-2}] [products-v7][{n:0-5}] refresh took {n:20-400}ms"
+    ],
+    "dying": []
+  },
+  {
+    "image": "registry.k8s.io/ingress-nginx/controller",
+    "tags": ["v1.11.3"],
+    "cpu": 0.24,
+    "mem": 190,
+    "memPeak": 240,
+    "startSeconds": 5,
+    "shell": "bash",
+    "os": "Alpine Linux v3.20",
+    "process": "/nginx-ingress-controller --publish-service=platform/ingress-nginx-controller",
+    "user": "www-data",
+    "logs": [
+      "{ip} - - [{ts}] \"{GET|POST} /{api/checkout/session|v1/charges|products/{n:10000-99999}|api/cart} HTTP/2.0\" {200|200|200|201|404|502} {n:100-9000} \"-\" \"Mozilla/5.0\" {n:300-900} 0.0{n:10-99} [{checkout-checkout-api-8080|payments-payment-gateway-8443|catalog-catalog-api-8080}] [] 10.42.{n:1-9}.{n:2-250}:8080 {n:100-9000} 0.0{n:10-99} 200 {hex}"
+    ],
+    "dying": []
+  },
+  {
+    "image": "quay.io/jetstack/cert-manager-controller",
+    "tags": ["v1.16.1"],
+    "cpu": 0.02,
+    "mem": 64,
+    "memPeak": 90,
+    "startSeconds": 2,
+    "shell": "none",
+    "os": "Distroless (gcr.io/distroless/static-debian12)",
+    "process": "/app/cmd/controller/controller",
+    "user": "nonroot",
+    "logs": [
+      "I1026 {ts}       1 certificates.go:{n:100-400}] \"Certificate is up to date\" certificate=\"{checkout|payments|catalog}/{tallyway-com-tls|api-tallyway-com-tls|catalog-tallyway-com-tls}\""
+    ],
+    "dying": []
+  },
+  {
+    "image": "quay.io/prometheus/prometheus",
+    "tags": ["v2.55.1"],
+    "cpu": 0.7,
+    "mem": 3900,
+    "memPeak": 4600,
+    "startSeconds": 20,
+    "shell": "sh",
+    "os": "BusyBox v1.36.1",
+    "process": "/bin/prometheus --storage.tsdb.retention.time=15d",
+    "user": "nobody",
+    "logs": [
+      "ts={ts} caller=compact.go:{n:500-700} level=info component=tsdb msg=\"write block\" duration={n:200-2400}ms"
+    ],
+    "dying": []
+  },
+  {
+    "image": "quay.io/prometheus/node-exporter",
+    "tags": ["v1.8.2"],
+    "cpu": 0.02,
+    "mem": 22,
+    "memPeak": 30,
+    "startSeconds": 1,
+    "shell": "sh",
+    "os": "BusyBox v1.36.1",
+    "process": "/bin/node_exporter --path.rootfs=/host",
+    "user": "root",
+    "logs": [
+      "ts={ts} caller=node_exporter.go:{n:100-200} level=info collector={cpu|diskstats|filesystem|netdev|meminfo}"
+    ],
+    "dying": []
+  },
+  {
+    "image": "grafana/grafana",
+    "tags": ["11.3.0"],
+    "cpu": 0.06,
+    "mem": 140,
+    "memPeak": 180,
+    "startSeconds": 6,
+    "shell": "sh",
+    "os": "Alpine Linux v3.20",
+    "process": "grafana server --homepath=/usr/share/grafana",
+    "user": "grafana",
+    "logs": [
+      "logger=context userId={n:1-40} orgId=1 uname={admin|sre-bot|viewer} t={ts} level=info msg=\"Request Completed\" method=GET path=/api/ds/query status=200 duration={n:10-900}ms"
+    ],
+    "dying": []
+  },
+  {
+    "image": "602401143452.dkr.ecr.us-east-1.amazonaws.com/amazon-k8s-cni",
+    "tags": ["v1.19.0-eksbuild.1"],
+    "cpu": 0.03,
+    "mem": 48,
+    "memPeak": 60,
+    "startSeconds": 3,
+    "shell": "bash",
+    "os": "Amazon Linux 2023",
+    "process": "/app/aws-k8s-agent",
+    "user": "root",
+    "logs": [
+      "{\"level\":\"info\",\"ts\":\"{ts}\",\"caller\":\"ipamd/ipamd.go:{n:400-900}\",\"msg\":\"IP pool stats: Total IPs/Prefixes = {n:29-58}/0, AssignedIPs/CidrIPs = {n:4-29}/0\"}"
+    ],
+    "dying": []
+  },
+  {
+    "image": "602401143452.dkr.ecr.us-east-1.amazonaws.com/eks/kube-proxy",
+    "tags": ["v1.31.3-minimal-eksbuild.2"],
+    "cpu": 0.01,
+    "mem": 30,
+    "memPeak": 40,
+    "startSeconds": 1,
+    "shell": "none",
+    "os": "Distroless (gcr.io/distroless/static-debian12)",
+    "process": "kube-proxy --config=/var/lib/kube-proxy-config/config",
+    "user": "root",
+    "logs": [
+      "I1026 {ts}       1 proxier.go:{n:700-900}] \"SyncProxyRules complete\" elapsed=\"{n:10-90}.{n:100-999}ms\""
+    ],
+    "dying": []
+  },
+  {
+    "image": "registry.k8s.io/coredns/coredns",
+    "tags": ["v1.11.3"],
+    "cpu": 0.02,
+    "mem": 26,
+    "memPeak": 40,
+    "startSeconds": 1,
+    "shell": "none",
+    "os": "Distroless (gcr.io/distroless/static-debian12)",
+    "process": "/coredns -conf /etc/coredns/Corefile",
+    "user": "nonroot",
+    "logs": [
+      "[INFO] 10.42.{n:1-9}.{n:2-250}:{n:30000-60000} - {n:1000-65000} \"A IN {checkout-api.checkout|payment-gateway.payments|ledger-postgres.payments|redis.checkout}.svc.cluster.local. udp 64 false 512\" NOERROR qr,aa,rd 128 0.000{n:100-999}s"
+    ],
+    "dying": []
+  },
+  {
+    "image": "registry.k8s.io/metrics-server/metrics-server",
+    "tags": ["v0.7.2"],
+    "cpu": 0.01,
+    "mem": 34,
+    "memPeak": 50,
+    "startSeconds": 2,
+    "shell": "none",
+    "os": "Distroless (gcr.io/distroless/static-debian12)",
+    "process": "/metrics-server --kubelet-preferred-address-types=InternalIP",
+    "user": "nonroot",
+    "logs": [
+      "I1026 {ts}       1 server.go:{n:100-200}] \"Scraped nodes\" count=9 duration=\"{n:100-900}ms\""
+    ],
+    "dying": []
+  },
+  {
+    "image": "public.ecr.aws/ebs-csi-driver/aws-ebs-csi-driver",
+    "tags": ["v1.37.0"],
+    "cpu": 0.01,
+    "mem": 28,
+    "memPeak": 40,
+    "startSeconds": 2,
+    "shell": "sh",
+    "os": "Amazon Linux 2023",
+    "process": "/bin/aws-ebs-csi-driver node --endpoint=unix:/csi/csi.sock",
+    "user": "root",
+    "logs": [
+      "I1026 {ts}       1 node.go:{n:100-600}] \"NodeGetVolumeStats: called\" args=\"volume_id:vol-0{hex}\""
+    ],
+    "dying": []
+  },
+  {
+    "image": "gke.gcr.io/k8s-dns-kube-dns",
+    "tags": ["1.23.0-gke.9"],
+    "cpu": 0.02,
+    "mem": 30,
+    "memPeak": 40,
+    "startSeconds": 2,
+    "shell": "none",
+    "os": "Distroless (gcr.io/distroless/static-debian12)",
+    "process": "/kube-dns --domain=cluster.local.",
+    "user": "nonroot",
+    "logs": [
+      "I1026 {ts}       1 dns.go:{n:100-300}] Updated services: {n:30-60}"
+    ],
+    "dying": []
+  },
+  {
+    "image": "gke.gcr.io/fluent-bit",
+    "tags": ["v1.8.12-gke.31"],
+    "cpu": 0.04,
+    "mem": 40,
+    "memPeak": 60,
+    "startSeconds": 1,
+    "shell": "sh",
+    "os": "Debian GNU/Linux 12 (bookworm)",
+    "process": "/fluent-bit/bin/fluent-bit -c /fluent-bit/etc/fluent-bit.conf",
+    "user": "root",
+    "logs": [
+      "[{ts}] [ info] [output:stackdriver:stackdriver.0] flushed {n:100-4000} records"
+    ],
+    "dying": []
+  }
+]
